@@ -1,0 +1,229 @@
+{
+  "mode": "STUB",
+  "banner": "STUB / DEMO MODE - output is deterministic fixture data, NOT from trained or evaluated models.",
+  "contract_version": "1.0.0-draft",
+  "review_policy_status": "PROPOSED",
+  "listing_id": "DEMO-FAIL-CV",
+  "evidence_flags": [
+    "COLOR_PROVIDER_FAILURE",
+    "CV_PROVIDER_FAILURE",
+    "NLP_STUB_NO_FIXTURE",
+    "PRODUCT_TYPE_PROVIDER_FAILURE"
+  ],
+  "execution": {
+    "request_id": "demo-req-0001",
+    "contract_version": "1.0.0-draft",
+    "mode": "STUB",
+    "duration_ms": 0.0,
+    "steps": [
+      {
+        "name": "validate_input",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      },
+      {
+        "name": "cv",
+        "status": "FAILED",
+        "duration_ms": 0.0,
+        "error_code": "CV_PROVIDER_UNAVAILABLE"
+      },
+      {
+        "name": "nlp",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      },
+      {
+        "name": "mismatch",
+        "status": "SKIPPED",
+        "duration_ms": null,
+        "error_code": null
+      },
+      {
+        "name": "policy",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      },
+      {
+        "name": "suggestions",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      }
+    ]
+  },
+  "provider_status": {
+    "cv": {
+      "status": "FAILED",
+      "mode": "STUB",
+      "is_stub": true,
+      "error_code": "CV_PROVIDER_UNAVAILABLE"
+    },
+    "nlp": {
+      "status": "OK",
+      "mode": "STUB",
+      "is_stub": true,
+      "error_code": null
+    },
+    "mismatch": {
+      "status": "NOT_RUN",
+      "mode": "STUB",
+      "is_stub": true,
+      "error_code": null
+    }
+  },
+  "policy": {
+    "policy_id": "INTERIM-PROPOSED-0",
+    "policy_status": "PROPOSED",
+    "rules_applied": [
+      {
+        "rule_id": "INV-PROVIDER-FAILURE-NEVER-READY",
+        "category": "APPROVED_INVARIANT",
+        "effect": "review required"
+      },
+      {
+        "rule_id": "INV-UNKNOWN-OR-LOW-CONFIDENCE-NEVER-READY",
+        "category": "APPROVED_INVARIANT",
+        "effect": "review required"
+      }
+    ]
+  },
+  "visual_evidence": null,
+  "text_claims": {
+    "listing_id": "DEMO-FAIL-CV",
+    "claimed_type": null,
+    "claimed_color": null,
+    "source_spans": [],
+    "language_tag": "unknown",
+    "extraction_flags": [
+      "STUB_NO_FIXTURE"
+    ],
+    "provider_meta": {
+      "provider_name": "mock_nlp",
+      "mode": "STUB",
+      "is_stub": true,
+      "note": "STUB: deterministic fixture, not an NLP model"
+    }
+  },
+  "mismatch_report": {
+    "listing_id": "DEMO-FAIL-CV",
+    "attributes": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "UNDETERMINED",
+        "reason_code": "PROVIDER_FAILURE",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": null
+      },
+      {
+        "name": "COLOR",
+        "status": "UNDETERMINED",
+        "reason_code": "PROVIDER_FAILURE",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": null
+      }
+    ],
+    "rule_version": "STUB-FALLBACK-0",
+    "provider_meta": {
+      "provider_name": "assessment_fallback",
+      "mode": "STUB",
+      "is_stub": true,
+      "note": "Fallback report produced because a provider failed"
+    }
+  },
+  "assessment": {
+    "listing_id": "DEMO-FAIL-CV",
+    "mismatch_report": {
+      "listing_id": "DEMO-FAIL-CV",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "PROVIDER_FAILURE",
+          "severity": "UNKNOWN",
+          "confidence": null,
+          "image_value": null,
+          "text_value": null
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "PROVIDER_FAILURE",
+          "severity": "UNKNOWN",
+          "confidence": null,
+          "image_value": null,
+          "text_value": null
+        }
+      ],
+      "rule_version": "STUB-FALLBACK-0",
+      "provider_meta": {
+        "provider_name": "assessment_fallback",
+        "mode": "STUB",
+        "is_stub": true,
+        "note": "Fallback report produced because a provider failed"
+      }
+    },
+    "overall_severity": "UNKNOWN",
+    "inconsistency_level": "UNDETERMINED",
+    "review_state": "NEEDS_REVIEW",
+    "evidence_flags": [
+      "COLOR_PROVIDER_FAILURE",
+      "CV_PROVIDER_FAILURE",
+      "NLP_STUB_NO_FIXTURE",
+      "PRODUCT_TYPE_PROVIDER_FAILURE"
+    ],
+    "assessed_at": "2026-11-16T10:00:00Z",
+    "mode": "STUB"
+  },
+  "suggested_fixes": [],
+  "provider_issues": [
+    {
+      "provider": "CV",
+      "code": "CV_PROVIDER_UNAVAILABLE",
+      "message": "CV provider failed to produce output"
+    }
+  ],
+  "suggestion_views": [],
+  "suggestion_skipped": [
+    {
+      "field": "COLOR",
+      "code": "FINDING_NOT_ACTIONABLE",
+      "detail": "finding undetermined (PROVIDER_FAILURE)"
+    },
+    {
+      "field": "PRODUCT_TYPE",
+      "code": "FINDING_NOT_ACTIONABLE",
+      "detail": "finding undetermined (PROVIDER_FAILURE)"
+    }
+  ],
+  "suggestion_issues": [],
+  "suggestion_policy": {
+    "config_id": "SUGGEST-INTERIM-0",
+    "status": "PROPOSED",
+    "min_confidence": 0.7,
+    "allow_type_replacement": false,
+    "suggest_missing_attribute": false,
+    "blocking_image_flags": [
+      "BLUR",
+      "BLURRY",
+      "IMAGE_BLUR",
+      "IMAGE_BLURRY",
+      "IMAGE_LOW_BRIGHTNESS",
+      "IMAGE_LOW_RESOLUTION",
+      "IMAGE_TOO_BRIGHT",
+      "IMAGE_UNREADABLE",
+      "LOW_BRIGHTNESS",
+      "LOW_RESOLUTION"
+    ]
+  },
+  "storage": {
+    "kind": "InMemoryStubRepository",
+    "durable": false
+  }
+}

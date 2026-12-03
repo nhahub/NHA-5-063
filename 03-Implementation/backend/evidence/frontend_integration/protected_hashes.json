@@ -1,0 +1,9 @@
+{
+  "unchanged_protected_files": 56,
+  "baseline_changed_files": [
+    "REVIEW_ME_FIRST.md",
+    "app/providers/catalog_nlp.py"
+  ],
+  "checkpoint_sha256": "ebf284f008c350ca5c307e907212eb536c1234278d8611efa74786d25c61569c",
+  "mapping_version": "cc89b9419c8d"
+}

@@ -1,0 +1,2709 @@
+[
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-001",
+      "product_id": "FIXTURE-001",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Blue shirt",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-001",
+      "claimed_type": "shirt",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-001",
+      "claimed_type": "apparel",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHIRT"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-001",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-002",
+      "product_id": "FIXTURE-002",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red dress",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-002",
+      "claimed_type": "dress",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 4,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-002",
+      "claimed_type": "apparel",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 4,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-002",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "footwear",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MISMATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-003",
+      "product_id": "FIXTURE-003",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Green jacket",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-003",
+      "claimed_type": "jacket",
+      "claimed_color": "green",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "jacket",
+          "start": 6,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Green",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-003",
+      "claimed_type": "apparel",
+      "claimed_color": "green",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "jacket",
+          "start": 6,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Green",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_JACKET"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-003",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "black",
+          "text_value": "green"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MISMATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-004",
+      "product_id": "FIXTURE-004",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "White sneakers",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-004",
+      "claimed_type": "sports shoes",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "sneakers",
+          "start": 6,
+          "end": 14,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "White",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-004",
+      "claimed_type": "footwear",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "sneakers",
+          "start": 6,
+          "end": 14,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "White",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SPORTS_SHOES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-004",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "footwear"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "white"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MISMATCH",
+      "color": "MISMATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-005",
+      "product_id": "FIXTURE-005",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Navy Blue shoes",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-005",
+      "claimed_type": "shoes",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shoes",
+          "start": 10,
+          "end": 15,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Navy Blue",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-005",
+      "claimed_type": "footwear",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shoes",
+          "start": 10,
+          "end": 15,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Navy Blue",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHOES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-005",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "footwear",
+          "text_value": "footwear"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-006",
+      "product_id": "FIXTURE-006",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Grey watch",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-006",
+      "claimed_type": "watches",
+      "claimed_color": "grey_silver",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "watch",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Grey",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-006",
+      "claimed_type": "accessories",
+      "claimed_color": "grey_silver",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "watch",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Grey",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_WATCHES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-006",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "accessories",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "grey_silver",
+          "text_value": "grey_silver"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-007",
+      "product_id": "FIXTURE-007",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Gold lipstick",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-007",
+      "claimed_type": "lipstick",
+      "claimed_color": "gold",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "lipstick",
+          "start": 5,
+          "end": 13,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Gold",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-007",
+      "claimed_type": "personal care",
+      "claimed_color": "gold",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "lipstick",
+          "start": 5,
+          "end": 13,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Gold",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_LIPSTICK"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-007",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "personal care",
+          "text_value": "personal care"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "gold",
+          "text_value": "gold"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-008",
+      "product_id": "FIXTURE-008",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red football",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-008",
+      "claimed_type": "footballs",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "football",
+          "start": 4,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-008",
+      "claimed_type": "other",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "football",
+          "start": 4,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_FOOTBALLS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-008",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "other",
+          "text_value": "other"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-009",
+      "product_id": "FIXTURE-009",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Blue t-shirt",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-009",
+      "claimed_type": "tshirt",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "t-shirt",
+          "start": 5,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-009",
+      "claimed_type": "tshirt",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "t-shirt",
+          "start": 5,
+          "end": 12,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "TYPE_AMBIGUOUS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-009",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "tshirt"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "UNDETERMINED",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-010",
+      "product_id": "FIXTURE-010",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red Blue dress",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-010",
+      "claimed_type": "dress",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 9,
+          "end": 14,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "COLOR_AMBIGUOUS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-010",
+      "claimed_type": "apparel",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 9,
+          "end": 14,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "COLOR_AMBIGUOUS",
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-010",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": null
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "UNDETERMINED",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-011",
+      "product_id": "FIXTURE-011",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Blue shirt jacket",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-011",
+      "claimed_type": null,
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "TYPE_AMBIGUOUS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-011",
+      "claimed_type": null,
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "TYPE_AMBIGUOUS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-011",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": null
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "UNDETERMINED",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-012",
+      "product_id": "FIXTURE-012",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Blue",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-012",
+      "claimed_type": null,
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-012",
+      "claimed_type": null,
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-012",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISSING",
+          "reason_code": "TEXT_CLAIM_ABSENT",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": null
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MISSING",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-013",
+      "product_id": "FIXTURE-013",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Summer shirt",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-013",
+      "claimed_type": "shirt",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 7,
+          "end": 12,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-013",
+      "claimed_type": "apparel",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 7,
+          "end": 12,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHIRT"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-013",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISSING",
+          "reason_code": "TEXT_CLAIM_ABSENT",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": null
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MISSING",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-014",
+      "product_id": "FIXTURE-014",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red spaceship",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-014",
+      "claimed_type": null,
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "TYPE_UNMAPPED"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-014",
+      "claimed_type": null,
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "TYPE_UNMAPPED"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-014",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "other",
+          "text_value": null
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "UNDETERMINED",
+      "color": "MATCH",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-015",
+      "product_id": "FIXTURE-015",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Color: chartreuse jacket",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-015",
+      "claimed_type": "jacket",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "jacket",
+          "start": 18,
+          "end": 24,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "COLOR_UNMAPPED"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-015",
+      "claimed_type": "apparel",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "jacket",
+          "start": 18,
+          "end": 24,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "COLOR_UNMAPPED",
+        "DETAIL_TYPE_JACKET"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-015",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "green",
+          "text_value": null
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "UNDETERMINED",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-016",
+      "product_id": "FIXTURE-016",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Multicolor dress",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-016",
+      "claimed_type": "dress",
+      "claimed_color": "multi",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 11,
+          "end": 16,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Multicolor",
+          "start": 0,
+          "end": 10,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-016",
+      "claimed_type": "apparel",
+      "claimed_color": "multi",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 11,
+          "end": 16,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Multicolor",
+          "start": 0,
+          "end": 10,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "COLOR_AMBIGUOUS",
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-016",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "multi"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "UNDETERMINED",
+      "language": "en"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-017",
+      "product_id": "FIXTURE-017",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "فُسْتَان أَزْرَق",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-017",
+      "claimed_type": "dress",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "فُسْتَان",
+          "start": 0,
+          "end": 8,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أَزْرَق",
+          "start": 9,
+          "end": 16,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-017",
+      "claimed_type": "apparel",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "فُسْتَان",
+          "start": 0,
+          "end": 8,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أَزْرَق",
+          "start": 9,
+          "end": 16,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-017",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-018",
+      "product_id": "FIXTURE-018",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "حذاء أسود",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-018",
+      "claimed_type": "shoes",
+      "claimed_color": "black",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "حذاء",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أسود",
+          "start": 5,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-018",
+      "claimed_type": "footwear",
+      "claimed_color": "black",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "حذاء",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أسود",
+          "start": 5,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHOES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-018",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "footwear",
+          "text_value": "footwear"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "black",
+          "text_value": "black"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-019",
+      "product_id": "FIXTURE-019",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "ساعة حمراء",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-019",
+      "claimed_type": "watches",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "ساعة",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "حمراء",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-019",
+      "claimed_type": "accessories",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "ساعة",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "حمراء",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_WATCHES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-019",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "accessories",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-020",
+      "product_id": "FIXTURE-020",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "أحمر شفاه وردي",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-020",
+      "claimed_type": "lipstick",
+      "claimed_color": "pink",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "أحمر شفاه",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "وردي",
+          "start": 10,
+          "end": 14,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-020",
+      "claimed_type": "personal care",
+      "claimed_color": "pink",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "أحمر شفاه",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "وردي",
+          "start": 10,
+          "end": 14,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_LIPSTICK"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-020",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "personal care",
+          "text_value": "personal care"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "pink",
+          "text_value": "pink"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-021",
+      "product_id": "FIXTURE-021",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "أحمر شفاه",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-021",
+      "claimed_type": "lipstick",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "أحمر شفاه",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-021",
+      "claimed_type": "personal care",
+      "claimed_color": null,
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "أحمر شفاه",
+          "start": 0,
+          "end": 9,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_LIPSTICK"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-021",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "personal care",
+          "text_value": "personal care"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISSING",
+          "reason_code": "TEXT_CLAIM_ABSENT",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": null
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MISSING",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-022",
+      "product_id": "FIXTURE-022",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red فستان",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-022",
+      "claimed_type": "dress",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "فستان",
+          "start": 4,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-022",
+      "claimed_type": "apparel",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "فستان",
+          "start": 4,
+          "end": 9,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-022",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "mixed"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-023",
+      "product_id": "FIXTURE-023",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Blue جاكيت",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-023",
+      "claimed_type": "jacket",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "جاكيت",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-023",
+      "claimed_type": "apparel",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "جاكيت",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [
+        "DETAIL_TYPE_JACKET"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-023",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "footwear",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MISMATCH",
+      "color": "MISMATCH",
+      "language": "mixed"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-024",
+      "product_id": "FIXTURE-024",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Cream قميص",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-024",
+      "claimed_type": "shirt",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "قميص",
+          "start": 6,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Cream",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-024",
+      "claimed_type": "apparel",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "قميص",
+          "start": 6,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Cream",
+          "start": 0,
+          "end": 5,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "mixed",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHIRT"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-024",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "white",
+          "text_value": "white"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "mixed"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-025",
+      "product_id": "FIXTURE-025",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "هدية مجانية أبيض",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-025",
+      "claimed_type": "free gifts",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "هدية مجانية",
+          "start": 0,
+          "end": 11,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أبيض",
+          "start": 12,
+          "end": 16,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-025",
+      "claimed_type": "other",
+      "claimed_color": "white",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "هدية مجانية",
+          "start": 0,
+          "end": 11,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "أبيض",
+          "start": 12,
+          "end": 16,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "ar",
+      "extraction_flags": [
+        "DETAIL_TYPE_FREE_GIFTS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-025",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "other",
+          "text_value": "other"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "white",
+          "text_value": "white"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "ar"
+    }
+  },
+  {
+    "origin": "mock_fixture",
+    "visual_evidence_is_fixture": true,
+    "listing": {
+      "listing_id": "MOCK-026",
+      "product_id": "FIXTURE-026",
+      "image_path_or_upload_ref": "fixture.jpg",
+      "seller_title": "Red red dress",
+      "seller_description": null,
+      "seller_category": null
+    },
+    "raw_text_claims": {
+      "listing_id": "MOCK-026",
+      "claimed_type": "dress",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 8,
+          "end": 13,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "red",
+          "start": 4,
+          "end": 7,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "canonical_text_claims": {
+      "listing_id": "MOCK-026",
+      "claimed_type": "apparel",
+      "claimed_color": "red",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "dress",
+          "start": 8,
+          "end": 13,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Red",
+          "start": 0,
+          "end": 3,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "red",
+          "start": 4,
+          "end": 7,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "MOCK-026",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.95,
+          "image_value": "red",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "expected": {
+      "type": "MATCH",
+      "color": "MATCH",
+      "language": "en"
+    }
+  }
+]

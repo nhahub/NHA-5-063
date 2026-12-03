@@ -1,0 +1,71 @@
+{"contract_version": "1.0.0-draft", "duration_ms": 49.256, "error_codes": [], "event": "assessment_completed", "listing_id": "LST-QUALITY-SMOKE", "mode": "REAL", "policy_id": "M4-APPROVED-1", "policy_status": "M4_APPROVED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "f417a98f92b440a8", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+{"contract_version": "1.0.0-draft", "duration_ms": 18.611, "error_codes": [], "event": "assessment_completed", "listing_id": "LST-79cb12d258c2", "mode": "REAL", "policy_id": "M4-APPROVED-1", "policy_status": "M4_APPROVED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "8c741a7b24d74915", "review_state": "READY", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+{
+  "comparison": {
+    "original_listing_id": "LST-QUALITY-SMOKE",
+    "decision_id": "DEC-QUALITY-SMOKE",
+    "before_title": "Blue shirt",
+    "after_title": "Grey shirt",
+    "before_score": {
+      "lower": 50,
+      "upper": 50,
+      "confirmed": 1,
+      "mismatches": 1,
+      "unresolved": 0
+    },
+    "after_score": {
+      "lower": 100,
+      "upper": 100,
+      "confirmed": 2,
+      "mismatches": 0,
+      "unresolved": 0
+    },
+    "before_state": "NEEDS_REVIEW",
+    "after_state": "READY",
+    "new_listing_id": "LST-79cb12d258c2",
+    "after_findings": [
+      {
+        "attribute": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 0.9999,
+        "image_value": "apparel",
+        "text_value": "apparel"
+      },
+      {
+        "attribute": "COLOR",
+        "status": "MATCH",
+        "reason_code": "COLOR_MATCH",
+        "severity": "NONE",
+        "confidence": 0.8252,
+        "image_value": "grey_silver",
+        "text_value": "grey_silver"
+      }
+    ],
+    "after_provider_failure": false,
+    "after_mode": "REAL",
+    "published": false
+  },
+  "analytics": {
+    "mode": "REAL",
+    "durable": true,
+    "listings_assessed": 2,
+    "review_states": {
+      "NEEDS_REVIEW": 1,
+      "READY": 1
+    },
+    "attribute_statuses": {
+      "MATCH": 3,
+      "MISMATCH": 1
+    },
+    "seller_categories": {
+      "apparel": 2
+    },
+    "recorded_decisions": {
+      "ACCEPT": 1
+    }
+  },
+  "storage_reopen": "PASS"
+}
+PASS: REAL quality features smoke test (experimental readers disabled).

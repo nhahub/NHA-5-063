@@ -1,0 +1,17 @@
+{
+  "error": {
+    "code": "INVALID_SELLER_DECISION",
+    "message": "Request failed validation",
+    "details": [
+      {
+        "loc": [
+          "body"
+        ],
+        "msg": "Value error, EDIT requires edited_text",
+        "type": "value_error"
+      }
+    ],
+    "planned_for": null,
+    "request_id": "demo-req-0001"
+  }
+}

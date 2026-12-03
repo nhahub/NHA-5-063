@@ -1,0 +1,39 @@
+{
+  "rows": 44419,
+  "split_counts": {
+    "train": 31093,
+    "validation": 6663,
+    "test": 6663
+  },
+  "unique_product_ids": 44419,
+  "type_distribution": {
+    "train": {
+      "apparel": 14952,
+      "footwear": 6484,
+      "accessories": 7904,
+      "personal care": 1659,
+      "other": 94
+    },
+    "validation": {
+      "accessories": 1669,
+      "personal care": 345,
+      "apparel": 3254,
+      "footwear": 1375,
+      "other": 20
+    },
+    "test": {
+      "apparel": 3186,
+      "accessories": 1701,
+      "footwear": 1360,
+      "personal care": 399,
+      "other": 17
+    }
+  },
+  "issues": [],
+  "blocking_issues": 0,
+  "status": "PASS",
+  "notes": [
+    "No proof of split freeze/date, class approval, annotation quality, near-duplicate image leakage or test-set reuse from CSV alone.",
+    "Image checks only run when --image-root and image_path are supplied."
+  ]
+}

@@ -1,0 +1,27 @@
+# SmartListing Copilot — Day 6 integration report
+
+**Release checkpoint:** software integration PASS, full real-model release BLOCKED. Real deterministic NLP, canonical mismatch, SQLite and mock CV. No model metrics or final team approval asserted.
+
+## A–C. Source inventory, baseline and compatibility
+See `docs/DAY6_BASELINE_AUDIT.md` and `evidence/source_inventory.json` for exact sources, hashes, environment and component interfaces. Backend Day 5 is authoritative; seven archives independently inspected; no older backend replacement. Baseline 454/454 (12.62 s). Original tests retained unchanged (verified by hash). M2 migration retained, Hania QA separate, original M1 contribution preserved. The later team-confirmed master_5/color/title-only directions supersede older FRS text/description and detailed-category assumptions. Task plan v1.2 is provisional.
+
+## D–E. Files added and modified
+Exact complete inventory: `evidence/file_changes.json`. Principal additions: actual M1 providers/lexicons, canonical adapter, 83 targeted tests, audit and live smoke scripts, independent QA package, original M2 data, contribution originals, examples and evidence/docs. Principal changes: orchestrator, provider selection/settings, API mode and errors, schema whitespace handling, enums, SQLite repository/decision service, README and current guides. No original tests or migrations removed. Superseded guides retained as historical files.
+
+## F–G. Canonical and NLP integration
+Actual mapping version cc89b9419c8d; main labels apparel, footwear, accessories, personal care, other; 15 color families including uncertain multi/unknown. Detailed values normalized centrally; conflicting source mappings remain uncertain; no arbitrary unknown->other. Original offsets preserved for definite claims. M1 EN/AR exact lexicon parser and deterministic comparison reused, not trained ML. All five classes, missing, ambiguous, unknown, English/Arabic/mixed, spans, malformed/unavailable/low-confidence evidence tested. M1 source and integrated checks saved. Same-master detailed differences cannot be detected by the five-class model. See canonical/NLP guides.
+
+## H. SQLite
+Existing migration 0001 unchanged; FK and transactional behavior retained. Reproduced WAL initialization failure and fixed with bounded retry (50 rounds/300 concurrent operations passed). Atomic seller decision guard avoids conflicting concurrent commits; replay/stale/conflict checks. Original uploaded DB logically backed up with committed WAL data; integrity ok, no FK violations. Raw TextClaims/VisualEvidence not separately stored; persisted assessment/finding/flag/fix/decision history verified. No external publication.
+
+## I. Independent QA and dataset
+24 independent tests pass, unchanged package. Hania's regenerated manifest byte-identical; 44,419 unique IDs, 31,093/6,663/6,663, zero split overlaps. Class totals: apparel 21,392, accessories 11,274, footwear 9,219, personal care 2,403, other 131. Six composite mapping discrepancies in stricter audit, IDs in canonical guide. 9,765 synthetic cases (3,554 match, 6,211 mismatch) with unchanged provenance; blanks for ungenerated attrs are not invalid. 60 manual cases, all admission/final labels blank; source-label differences await independent adjudication (18 master_5, 12 canonical_group, 14 baseColour, 12 colour_family; counts may overlap). No relabel, resplit or test tuning. Real evaluation blocked. All evidence in evidence/ and qa/.
+
+## J–L. Tests and live endpoints
+Final `python -m pytest -q tests qa/evaluation`: **561 passed in 13.46 s** (454 original, 83 new, 24 independent). Standalone M6: 24 passed in 0.92 s; targeted: 83 passed in 0.95 s. Intermediate failures retained in evidence; not hidden. Legacy 17 example checks and 24 demo scenarios pass. Actual Uvicorn HTTP test: 15/15 assessments, 3/3 decisions, 3/3 post-restart checks; valid assessment 200, decision 201, conflict 409, invalid edit 422. 15 listings, 15 assessments, 30 findings, 5 fixes, 3 decisions; integrity ok, FK check empty. Every request/response/assertion in `evidence/day6_http_smoke.json`. No real image inference.
+
+## M–N. Remaining dependencies and decisions
+No verified CV implementation, weights, images, calibration or threshold freeze. M3 handoff in CV guide. No Streamlit code supplied. Real model metrics, NFR/UX verification and final approval pending. Q-01/Q-02, missing-claim routing, cross-master severity and 0.70 confidence remain provisional; FRS escalation differences expressly unresolved, not silently closed. Optional missing claims are MISSING but may be READY by existing policy; uncertainty never READY. No score, fuzzy expansion, new model, description extraction or external publishing. Full raw provider-object retention and UI decision-history presentation pending. See DECISION_REGISTER and KNOWN_LIMITATIONS.
+
+## O–P. Run and deliver
+PowerShell instructions in README (Linux execution only). Set REAL_NLP and SQLITE explicitly, run Uvicorn, test health/assess/queue/decisions, restart same DB, or use automated smoke. Exact tested core dependencies pinned. Archive: `smartlisting-copilot-day6-real-nlp-sqlite-qa-integrated.zip`. Original uploaded archives unchanged. Archive includes cumulative backend, source data, QA, tests, guides and evidence; excludes virtual environments, caches, credentials and raw image archives. The release is a tested integration checkpoint, not a certified production system or verified real multimodal model.

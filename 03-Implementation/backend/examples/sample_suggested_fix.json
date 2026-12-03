@@ -1,0 +1,10 @@
+{
+  "suggestion_id": "SUG-d3285651794547e71938",
+  "listing_id": "DEMO-LST-002",
+  "field": "COLOR",
+  "original_text": "DEMO Red Summer Dress",
+  "proposed_text": "DEMO Blue Summer Dress",
+  "reason_code": "COLOR_CONFLICT",
+  "template_id": "COLOR_CONFLICT_REPLACE_V1",
+  "status": "PROPOSED"
+}

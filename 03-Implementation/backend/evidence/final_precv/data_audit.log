@@ -1,0 +1,142 @@
+/mnt/data/final_work/smartlisting-copilot/backend/scripts/three_member_data_audit.py:40: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  gray=im.convert('L').resize((9,8),Image.Resampling.LANCZOS); vals=list(gray.getdata()); dh=''.join('1' if vals[y*9+x]>vals[y*9+x+1] else '0' for y in range(8) for x in range(8))
+{
+  "splits": {
+    "train": {
+      "original": 31093,
+      "clean": 30743,
+      "removed": 350,
+      "before_classes": {
+        "apparel": 14952,
+        "footwear": 6484,
+        "accessories": 7904,
+        "personal care": 1659,
+        "other": 94
+      },
+      "after_classes": {
+        "apparel": 14620,
+        "footwear": 6484,
+        "accessories": 7889,
+        "personal care": 1656,
+        "other": 94
+      },
+      "non_image_members": [
+        "train/desktop.ini"
+      ],
+      "decoded_and_hash_verified": 31093
+    },
+    "val": {
+      "original": 6663,
+      "clean": 6467,
+      "removed": 196,
+      "before_classes": {
+        "accessories": 1669,
+        "personal care": 345,
+        "apparel": 3254,
+        "footwear": 1375,
+        "other": 20
+      },
+      "after_classes": {
+        "accessories": 1663,
+        "personal care": 344,
+        "apparel": 3066,
+        "footwear": 1374,
+        "other": 20
+      },
+      "non_image_members": [
+        "val/desktop.ini"
+      ],
+      "decoded_and_hash_verified": 6663
+    },
+    "test": {
+      "original": 6663,
+      "clean": 6460,
+      "removed": 203,
+      "before_classes": {
+        "apparel": 3186,
+        "accessories": 1701,
+        "footwear": 1360,
+        "personal care": 399,
+        "other": 17
+      },
+      "after_classes": {
+        "apparel": 2995,
+        "accessories": 1693,
+        "footwear": 1359,
+        "personal care": 397,
+        "other": 16
+      },
+      "non_image_members": [
+        "test/desktop.ini"
+      ],
+      "decoded_and_hash_verified": 6663
+    }
+  },
+  "original_count": 44419,
+  "quarantine_count": 749,
+  "clean_count": 43670,
+  "original_exact_groups": 334,
+  "image_bytes_status": "PASS",
+  "mapping_gaps": [
+    {
+      "split": "val",
+      "id": "57699",
+      "candidates": [],
+      "existing": [
+        "personal care",
+        "skin"
+      ]
+    },
+    {
+      "split": "val",
+      "id": "43285",
+      "candidates": [],
+      "existing": [
+        "other",
+        "other - other"
+      ]
+    },
+    {
+      "split": "val",
+      "id": "40826",
+      "candidates": [],
+      "existing": [
+        "other",
+        "other - other"
+      ]
+    },
+    {
+      "split": "test",
+      "id": "44016",
+      "candidates": [],
+      "existing": [
+        "personal care",
+        "personal care - other"
+      ]
+    },
+    {
+      "split": "test",
+      "id": "12529",
+      "candidates": [],
+      "existing": [
+        "footwear",
+        "sandals and flip flops"
+      ]
+    },
+    {
+      "split": "test",
+      "id": "37701",
+      "candidates": [],
+      "existing": [
+        "other",
+        "other - other"
+      ]
+    }
+  ],
+  "clean_exact_groups": 0,
+  "clean_decoded_pixel_groups": 0,
+  "equal_dhash_groups": 614,
+  "equal_dhash_flagged": 2201,
+  "equal_dhash_previous_candidates_match": true,
+  "status": "PASS_WITH_DOCUMENTED_MAPPING_GAPS"
+}

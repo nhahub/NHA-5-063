@@ -1,0 +1,1824 @@
+id,true_type,pred_type_raw,type_conf,pred_type,true_colour,pred_colour_raw,colour_conf,pred_colour
+50613,apparel,apparel,0.9998586,apparel,black,grey_silver,0.8251908,grey_silver
+3821,footwear,footwear,0.99999106,footwear,brown,blue,0.4684864,UNDETERMINED
+4798,apparel,apparel,0.9999604,apparel,white,beige_nude,0.4793773,UNDETERMINED
+31429,apparel,apparel,0.9999714,apparel,grey_silver,brown,0.54297346,UNDETERMINED
+44016,personal care,personal care,0.33405071,personal care,grey_silver,black,0.82929397,black
+26323,apparel,apparel,1.0,apparel,blue,black,0.5142206,UNDETERMINED
+43495,apparel,apparel,0.99698955,apparel,brown,red,0.33835527,UNDETERMINED
+34840,footwear,footwear,0.999985,footwear,blue,black,0.6985361,black
+56146,personal care,accessories,0.5788058,accessories,blue,grey_silver,0.51917344,UNDETERMINED
+4579,footwear,footwear,0.9998185,footwear,blue,grey_silver,0.56873864,UNDETERMINED
+30329,apparel,apparel,0.9999981,apparel,black,blue,0.5565083,UNDETERMINED
+30772,apparel,apparel,0.97885144,apparel,yellow,brown,0.30955386,UNDETERMINED
+4834,apparel,apparel,0.999992,apparel,brown,beige_nude,0.40387306,UNDETERMINED
+4475,footwear,footwear,0.99999785,footwear,grey_silver,white,0.88584554,white
+59900,accessories,apparel,0.93946165,apparel,orange,black,0.35361663,UNDETERMINED
+25590,apparel,apparel,0.9684812,apparel,beige_nude,green,0.36260682,UNDETERMINED
+10611,apparel,apparel,0.9999862,apparel,green,blue,0.37873563,UNDETERMINED
+23139,apparel,apparel,0.9999479,apparel,green,grey_silver,0.75619924,grey_silver
+47033,apparel,apparel,0.9998909,apparel,black,brown,0.31995666,UNDETERMINED
+36002,apparel,apparel,1.0,apparel,blue,green,0.3110104,UNDETERMINED
+37811,apparel,apparel,0.999448,apparel,green,brown,0.9179378,brown
+13372,footwear,footwear,0.9996846,footwear,grey_silver,black,0.55430824,UNDETERMINED
+3653,footwear,apparel,0.9939074,apparel,white,black,0.6820678,black
+5947,apparel,apparel,0.99998164,apparel,black,red,0.8463284,red
+41599,apparel,apparel,0.99978954,apparel,blue,grey_silver,0.5432052,UNDETERMINED
+56314,accessories,accessories,0.82556427,accessories,red,black,0.4747947,UNDETERMINED
+52349,apparel,apparel,0.99979705,apparel,pink,purple,0.5696059,UNDETERMINED
+56519,personal care,personal care,0.9991586,personal care,pink,brown,0.82171506,brown
+50516,apparel,apparel,0.99856865,apparel,blue,black,0.7795099,black
+28722,apparel,apparel,0.99926347,apparel,yellow,beige_nude,0.4986742,UNDETERMINED
+49162,personal care,personal care,0.9999863,personal care,black,brown,0.4342208,UNDETERMINED
+41877,footwear,footwear,0.99987984,footwear,brown,black,0.27675188,UNDETERMINED
+46616,footwear,footwear,0.9999863,footwear,gold,brown,0.5261199,UNDETERMINED
+10742,footwear,footwear,0.9983078,footwear,orange,gold,0.34287304,UNDETERMINED
+56531,personal care,personal care,0.99955326,personal care,purple,beige_nude,0.31197634,UNDETERMINED
+2887,footwear,footwear,0.9999521,footwear,beige_nude,black,0.98846835,black
+10040,apparel,apparel,0.9562343,apparel,white,yellow,0.33892134,UNDETERMINED
+45337,footwear,footwear,0.9999709,footwear,black,gold,0.4266085,UNDETERMINED
+36117,accessories,accessories,0.9997248,accessories,black,brown,0.9959345,brown
+56392,personal care,personal care,0.928195,personal care,purple,grey_silver,0.8944731,grey_silver
+31071,apparel,apparel,0.98567826,apparel,brown,beige_nude,0.28506938,UNDETERMINED
+3841,footwear,footwear,0.99998903,footwear,white,beige_nude,0.8585213,beige_nude
+40697,footwear,footwear,0.9999944,footwear,grey_silver,black,0.52581316,UNDETERMINED
+5117,apparel,apparel,0.99873394,apparel,pink,brown,0.3268847,UNDETERMINED
+12438,accessories,accessories,0.99860793,accessories,black,brown,0.8145208,brown
+56515,personal care,personal care,0.99691904,personal care,red,brown,0.41239685,UNDETERMINED
+25984,personal care,personal care,0.9999888,personal care,purple,grey_silver,0.42229998,UNDETERMINED
+28224,personal care,personal care,0.999731,personal care,pink,beige_nude,0.450468,UNDETERMINED
+31284,apparel,apparel,0.99971765,apparel,black,pink,0.9292013,pink
+17222,accessories,accessories,0.9977331,accessories,blue,grey_silver,0.49865064,UNDETERMINED
+56638,apparel,apparel,0.9999956,apparel,black,white,0.25237048,UNDETERMINED
+11957,footwear,footwear,0.9997948,footwear,brown,orange,0.45161554,UNDETERMINED
+40538,accessories,accessories,0.9996165,accessories,white,gold,0.83906907,gold
+8104,accessories,accessories,0.8561162,accessories,black,white,0.464094,UNDETERMINED
+42862,accessories,accessories,0.99758995,accessories,grey_silver,black,0.40990666,UNDETERMINED
+9240,apparel,apparel,0.9997601,apparel,black,white,0.58994514,UNDETERMINED
+32007,accessories,accessories,0.9999385,accessories,black,blue,0.51158535,UNDETERMINED
+8450,apparel,apparel,0.9999789,apparel,orange,pink,0.7139033,pink
+30574,accessories,accessories,0.91876537,accessories,red,black,0.6013678,black
+55828,apparel,apparel,0.9934435,apparel,white,purple,0.41102055,UNDETERMINED
+15392,footwear,footwear,0.99999857,footwear,blue,red,0.598081,UNDETERMINED
+55268,personal care,personal care,0.9999801,personal care,grey_silver,black,0.2851265,UNDETERMINED
+7053,apparel,apparel,0.9999118,apparel,blue,black,0.52246225,UNDETERMINED
+22833,footwear,footwear,0.9999068,footwear,green,brown,0.42343026,UNDETERMINED
+19714,apparel,apparel,0.99977714,apparel,purple,blue,0.42329577,UNDETERMINED
+40239,accessories,accessories,0.9999169,accessories,black,blue,0.7869965,blue
+17011,footwear,footwear,0.9908756,footwear,grey_silver,brown,0.52721167,UNDETERMINED
+43383,footwear,footwear,0.9999938,footwear,grey_silver,orange,0.8083126,orange
+32233,apparel,apparel,0.9999454,apparel,white,pink,0.29188684,UNDETERMINED
+50890,apparel,apparel,0.9767734,apparel,yellow,gold,0.46617073,UNDETERMINED
+56539,personal care,personal care,0.99972504,personal care,red,brown,0.3528441,UNDETERMINED
+25949,accessories,accessories,0.99595994,accessories,brown,gold,0.39076176,UNDETERMINED
+14110,apparel,apparel,0.9999989,apparel,blue,black,0.7524719,black
+59223,accessories,accessories,0.99956185,accessories,grey_silver,gold,0.6103148,gold
+1626,other,other,0.91673785,other,blue,white,0.5987088,UNDETERMINED
+16029,apparel,apparel,0.99915135,apparel,blue,red,0.3937854,UNDETERMINED
+1759,apparel,apparel,0.99758387,apparel,grey_silver,blue,0.65232164,blue
+59369,apparel,apparel,0.99972767,apparel,black,grey_silver,0.51293814,UNDETERMINED
+22591,apparel,apparel,0.9994524,apparel,grey_silver,black,0.5431128,UNDETERMINED
+59451,apparel,apparel,0.9999871,apparel,blue,grey_silver,0.60442495,grey_silver
+19703,apparel,apparel,0.9981231,apparel,black,grey_silver,0.80670685,grey_silver
+46830,footwear,footwear,0.96970636,footwear,brown,gold,0.56528324,UNDETERMINED
+40002,accessories,accessories,0.9628716,accessories,grey_silver,gold,0.7567654,gold
+27400,apparel,apparel,0.99997544,apparel,beige_nude,white,0.73798084,white
+32183,footwear,footwear,0.99997115,footwear,black,blue,0.85136634,blue
+57968,apparel,apparel,0.9068352,apparel,brown,gold,0.38301292,UNDETERMINED
+36397,accessories,accessories,0.99864155,accessories,blue,black,0.35595194,UNDETERMINED
+59226,accessories,accessories,0.99029493,accessories,red,gold,0.5735081,UNDETERMINED
+43822,accessories,accessories,0.99993753,accessories,white,grey_silver,0.35237363,UNDETERMINED
+2191,apparel,apparel,0.9999994,apparel,blue,grey_silver,0.72342575,grey_silver
+11885,footwear,footwear,0.9999852,footwear,blue,black,0.82185215,black
+5719,apparel,apparel,0.99910563,apparel,green,white,0.30197817,UNDETERMINED
+15414,footwear,footwear,0.9978656,footwear,white,grey_silver,0.7034735,grey_silver
+12169,apparel,apparel,0.96298116,apparel,green,white,0.38740492,UNDETERMINED
+24443,accessories,accessories,0.9997003,accessories,grey_silver,white,0.5330672,UNDETERMINED
+7492,apparel,apparel,0.9999995,apparel,black,blue,0.8533492,blue
+55457,personal care,personal care,0.99991393,personal care,pink,brown,0.33911404,UNDETERMINED
+15727,footwear,footwear,0.9999751,footwear,white,grey_silver,0.43523148,UNDETERMINED
+37950,accessories,accessories,0.9999597,accessories,black,white,0.874903,white
+15865,footwear,footwear,0.9999949,footwear,blue,white,0.6653486,white
+12272,apparel,apparel,0.99972945,apparel,pink,red,0.6882107,red
+3795,footwear,footwear,0.9999815,footwear,black,purple,0.7028234,purple
+20484,accessories,accessories,0.9894232,accessories,pink,purple,0.57387155,UNDETERMINED
+50209,accessories,accessories,0.9316033,accessories,brown,gold,0.67817396,gold
+22373,apparel,apparel,0.9999809,apparel,orange,pink,0.3727772,UNDETERMINED
+21130,apparel,apparel,0.99999785,apparel,red,purple,0.5826315,UNDETERMINED
+31838,accessories,accessories,0.96991414,accessories,grey_silver,white,0.9295623,white
+53579,other,accessories,0.74136925,accessories,blue,blue,0.67353505,blue
+38125,accessories,accessories,0.99604803,accessories,green,brown,0.2589351,UNDETERMINED
+29927,accessories,accessories,0.9966066,accessories,grey_silver,black,0.86742026,black
+22273,footwear,footwear,0.9997727,footwear,brown,gold,0.76924074,gold
+54035,accessories,accessories,0.99735093,accessories,brown,beige_nude,0.8622083,beige_nude
+54879,accessories,accessories,0.9999962,accessories,blue,green,0.4887708,UNDETERMINED
+21733,footwear,footwear,0.9999521,footwear,brown,gold,0.4231176,UNDETERMINED
+36250,apparel,apparel,0.9962704,apparel,blue,red,0.6234559,red
+45405,footwear,footwear,0.99967766,footwear,gold,brown,0.5444518,UNDETERMINED
+46419,accessories,accessories,0.99648285,accessories,brown,black,0.5951503,UNDETERMINED
+4478,footwear,footwear,0.999998,footwear,black,purple,0.6617841,purple
+37006,accessories,accessories,0.9982399,accessories,blue,black,0.61401725,black
+24643,accessories,accessories,0.99407166,accessories,brown,grey_silver,0.71431386,grey_silver
+30321,apparel,apparel,0.9999914,apparel,blue,white,0.53002995,UNDETERMINED
+50513,apparel,apparel,0.9998282,apparel,grey_silver,black,0.9393351,black
+35097,accessories,accessories,0.71547943,accessories,pink,yellow,0.48160073,UNDETERMINED
+17586,accessories,accessories,0.9730215,accessories,white,grey_silver,0.55076724,UNDETERMINED
+27313,personal care,personal care,0.9999832,personal care,purple,pink,0.5446306,UNDETERMINED
+48090,apparel,accessories,0.53114796,accessories,green,beige_nude,0.24662746,UNDETERMINED
+19114,apparel,apparel,0.53682214,apparel,white,blue,0.7331678,blue
+56038,personal care,personal care,0.9998654,personal care,red,brown,0.31871378,UNDETERMINED
+5979,apparel,apparel,0.99999607,apparel,black,grey_silver,0.90232086,grey_silver
+52107,apparel,apparel,0.9777985,apparel,white,orange,0.44040805,UNDETERMINED
+21730,footwear,footwear,0.99999714,footwear,blue,green,0.7180133,green
+40429,apparel,apparel,0.99992967,apparel,white,grey_silver,0.49976903,UNDETERMINED
+21299,accessories,accessories,0.9989054,accessories,black,purple,0.42159837,UNDETERMINED
+49117,personal care,personal care,0.9999831,personal care,red,pink,0.35210186,UNDETERMINED
+27667,accessories,accessories,0.9956222,accessories,brown,grey_silver,0.5630487,UNDETERMINED
+16731,footwear,footwear,0.99996936,footwear,blue,white,0.37652746,UNDETERMINED
+55217,personal care,personal care,0.9996519,personal care,red,pink,0.4951169,UNDETERMINED
+55913,personal care,personal care,0.997271,personal care,gold,grey_silver,0.6999252,grey_silver
+57986,apparel,apparel,0.9895857,apparel,grey_silver,black,0.54164267,UNDETERMINED
+25778,apparel,apparel,0.99705684,apparel,blue,red,0.43829492,UNDETERMINED
+28633,footwear,footwear,0.9999988,footwear,grey_silver,black,0.822972,black
+57881,personal care,personal care,0.99901533,personal care,green,gold,0.23107114,UNDETERMINED
+42530,apparel,apparel,0.9842957,apparel,orange,red,0.21261564,UNDETERMINED
+55057,personal care,personal care,0.99994063,personal care,pink,brown,0.31259683,UNDETERMINED
+47099,footwear,footwear,0.9999721,footwear,blue,red,0.5597312,UNDETERMINED
+46690,personal care,personal care,0.9998969,personal care,brown,beige_nude,0.3565757,UNDETERMINED
+23331,apparel,accessories,0.49090523,accessories,brown,grey_silver,0.5236135,UNDETERMINED
+37577,accessories,apparel,0.8411841,apparel,pink,pink,0.96781206,pink
+28614,footwear,footwear,0.99992967,footwear,grey_silver,black,0.8266956,black
+37628,apparel,apparel,0.9983481,apparel,white,pink,0.4475123,UNDETERMINED
+20470,accessories,accessories,0.9988512,accessories,beige_nude,brown,0.58483934,UNDETERMINED
+40166,accessories,accessories,0.99513716,accessories,grey_silver,brown,0.74296623,brown
+7424,apparel,apparel,0.9941003,apparel,green,blue,0.65667415,blue
+11411,apparel,apparel,0.9999993,apparel,green,black,0.7730297,black
+34833,footwear,footwear,0.99999785,footwear,green,pink,0.52166075,UNDETERMINED
+51510,accessories,accessories,0.99517435,accessories,white,grey_silver,0.53168184,UNDETERMINED
+28487,apparel,apparel,0.9999906,apparel,grey_silver,white,0.96428585,white
+53146,footwear,footwear,0.9894309,footwear,red,gold,0.75514174,gold
+22873,footwear,footwear,0.9999808,footwear,green,brown,0.7160061,brown
+29287,apparel,apparel,0.99997103,apparel,blue,yellow,0.39561638,UNDETERMINED
+51897,accessories,accessories,0.99954045,accessories,purple,blue,0.74549675,blue
+52655,accessories,accessories,0.9999331,accessories,purple,pink,0.5644639,UNDETERMINED
+24409,footwear,footwear,0.99997544,footwear,white,grey_silver,0.83604515,grey_silver
+19737,apparel,apparel,0.99929714,apparel,black,blue,0.5657819,UNDETERMINED
+45208,accessories,accessories,0.9435495,accessories,white,grey_silver,0.6209244,grey_silver
+39192,footwear,footwear,0.9999995,footwear,grey_silver,white,0.790338,white
+43269,apparel,apparel,0.9916958,apparel,pink,purple,0.6113104,purple
+18546,footwear,footwear,0.99999607,footwear,brown,beige_nude,0.41387352,UNDETERMINED
+45032,accessories,accessories,0.9836533,accessories,grey_silver,white,0.6779017,white
+49114,personal care,personal care,0.9994093,personal care,beige_nude,brown,0.6798044,brown
+50698,apparel,apparel,0.99954116,apparel,purple,blue,0.6435079,blue
+3059,apparel,apparel,0.9999287,apparel,brown,red,0.7832099,red
+27866,apparel,apparel,0.99989974,apparel,purple,white,0.7402768,white
+9271,apparel,apparel,0.99319893,apparel,brown,grey_silver,0.3738296,UNDETERMINED
+41825,footwear,footwear,0.9954137,footwear,yellow,grey_silver,0.42714575,UNDETERMINED
+44632,apparel,apparel,0.99999833,apparel,grey_silver,black,0.7111874,black
+56143,personal care,other,0.39739978,other,blue,white,0.40406987,UNDETERMINED
+44824,footwear,footwear,0.9997937,footwear,brown,gold,0.5634343,UNDETERMINED
+50201,accessories,accessories,0.9959443,accessories,black,purple,0.56104314,UNDETERMINED
+43159,accessories,accessories,0.94510996,accessories,grey_silver,white,0.7530609,white
+14060,apparel,apparel,0.9999962,apparel,purple,blue,0.9843018,blue
+4691,accessories,other,0.51295257,other,red,red,0.4361922,UNDETERMINED
+54554,apparel,apparel,0.99999523,apparel,white,red,0.38552487,UNDETERMINED
+59742,apparel,apparel,0.96445936,apparel,black,grey_silver,0.61010206,grey_silver
+50236,accessories,accessories,0.999617,accessories,yellow,pink,0.6365941,pink
+24648,accessories,accessories,0.99946636,accessories,red,pink,0.5615677,UNDETERMINED
+55376,personal care,personal care,0.99944323,personal care,white,grey_silver,0.29998997,UNDETERMINED
+11175,apparel,apparel,0.9998504,apparel,white,black,0.49734288,UNDETERMINED
+39131,apparel,apparel,0.9795344,apparel,pink,purple,0.67416507,purple
+14573,footwear,footwear,0.9999993,footwear,grey_silver,black,0.5240864,UNDETERMINED
+55147,personal care,personal care,0.99884003,personal care,red,pink,0.66285855,pink
+14779,apparel,apparel,1.0,apparel,green,grey_silver,0.6528581,grey_silver
+29831,apparel,apparel,0.99989843,apparel,purple,red,0.360647,UNDETERMINED
+2589,accessories,accessories,0.99490887,accessories,red,purple,0.6879287,purple
+54967,other,personal care,0.8554324,personal care,black,black,0.48570088,UNDETERMINED
+37411,accessories,accessories,0.99960834,accessories,brown,beige_nude,0.49970412,UNDETERMINED
+8815,apparel,apparel,0.99996495,apparel,black,blue,0.42227677,UNDETERMINED
+32855,footwear,footwear,0.99985945,footwear,beige_nude,brown,0.5549139,UNDETERMINED
+51550,accessories,accessories,0.9895817,accessories,pink,white,0.7620371,white
+58096,accessories,accessories,0.99580777,accessories,blue,grey_silver,0.32863632,UNDETERMINED
+5019,apparel,accessories,0.6758324,accessories,blue,black,0.7996026,black
+15994,apparel,apparel,0.99991274,apparel,blue,black,0.45099416,UNDETERMINED
+36699,personal care,personal care,0.9999325,personal care,green,blue,0.3698817,UNDETERMINED
+26068,apparel,apparel,0.9999845,apparel,green,grey_silver,0.5672641,UNDETERMINED
+3545,footwear,footwear,0.99991035,footwear,grey_silver,brown,0.44733173,UNDETERMINED
+57336,apparel,apparel,0.9999473,apparel,white,orange,0.4064009,UNDETERMINED
+12162,apparel,apparel,0.9996865,apparel,green,blue,0.91409105,blue
+18600,footwear,footwear,0.99999905,footwear,grey_silver,black,0.31646296,UNDETERMINED
+57990,apparel,apparel,0.9997911,apparel,pink,red,0.8615046,red
+26803,apparel,apparel,0.99999666,apparel,red,brown,0.55227405,UNDETERMINED
+16458,apparel,apparel,0.9999137,apparel,blue,green,0.87044626,green
+2100,apparel,apparel,0.999969,apparel,brown,purple,0.5118611,UNDETERMINED
+22054,apparel,apparel,0.9997166,apparel,grey_silver,blue,0.23813015,UNDETERMINED
+4224,apparel,apparel,0.9999801,apparel,pink,red,0.46406952,UNDETERMINED
+43827,accessories,accessories,0.9998436,accessories,gold,red,0.60914874,red
+53520,apparel,apparel,0.99448216,apparel,black,pink,0.37736228,UNDETERMINED
+37288,accessories,accessories,0.98470783,accessories,pink,white,0.40238625,UNDETERMINED
+7060,accessories,accessories,0.871068,accessories,black,blue,0.51648337,UNDETERMINED
+19115,apparel,apparel,0.99912316,apparel,white,grey_silver,0.45893064,UNDETERMINED
+16775,accessories,accessories,0.97069293,accessories,brown,beige_nude,0.8067464,beige_nude
+58858,accessories,accessories,0.9990578,accessories,black,grey_silver,0.35354587,UNDETERMINED
+22059,apparel,apparel,0.9983942,apparel,brown,white,0.6297281,white
+43020,apparel,apparel,0.99999547,apparel,white,grey_silver,0.57508403,UNDETERMINED
+47621,footwear,footwear,0.99443024,footwear,yellow,gold,0.49399388,UNDETERMINED
+29929,accessories,accessories,0.4958749,accessories,gold,brown,0.8134459,brown
+39447,apparel,apparel,0.99383426,apparel,yellow,brown,0.42185506,UNDETERMINED
+53475,apparel,apparel,0.73726857,apparel,pink,orange,0.4431457,UNDETERMINED
+6300,apparel,apparel,0.999941,apparel,green,grey_silver,0.4355877,UNDETERMINED
+55271,personal care,personal care,0.99978,personal care,black,purple,0.2612478,UNDETERMINED
+46699,personal care,personal care,0.9973531,personal care,black,white,0.42194214,UNDETERMINED
+20874,footwear,footwear,0.99994373,footwear,grey_silver,black,0.8428618,black
+3196,apparel,apparel,0.99999285,apparel,green,black,0.4413294,UNDETERMINED
+56530,personal care,personal care,0.9997607,personal care,red,brown,0.4042424,UNDETERMINED
+47388,accessories,personal care,0.68494284,personal care,grey_silver,grey_silver,0.6617724,grey_silver
+22670,accessories,accessories,0.91871214,accessories,grey_silver,yellow,0.43978497,UNDETERMINED
+38811,apparel,apparel,0.99977404,apparel,blue,black,0.60570997,black
+26556,footwear,footwear,0.999998,footwear,black,brown,0.5818989,UNDETERMINED
+36128,accessories,accessories,0.9997923,accessories,red,brown,0.99693215,brown
+38783,footwear,footwear,0.99980634,footwear,green,brown,0.592952,UNDETERMINED
+45861,apparel,apparel,0.9985405,apparel,red,purple,0.36580217,UNDETERMINED
+44084,personal care,personal care,0.99552876,personal care,blue,white,0.271154,UNDETERMINED
+45338,footwear,footwear,0.9999974,footwear,grey_silver,gold,0.42891473,UNDETERMINED
+13962,apparel,apparel,0.99946445,apparel,pink,purple,0.75845253,purple
+24721,footwear,footwear,0.99999905,footwear,grey_silver,white,0.36586747,UNDETERMINED
+9151,apparel,apparel,0.99872583,apparel,grey_silver,black,0.39087236,UNDETERMINED
+22909,apparel,apparel,0.9999987,apparel,brown,red,0.5239005,UNDETERMINED
+50874,apparel,apparel,0.8991165,apparel,purple,gold,0.5327763,UNDETERMINED
+56617,personal care,personal care,0.997851,personal care,pink,beige_nude,0.40639803,UNDETERMINED
+47285,apparel,apparel,0.97126085,apparel,orange,white,0.34812587,UNDETERMINED
+49862,accessories,other,0.57789,other,red,red,0.91011125,red
+49328,accessories,accessories,0.9630622,accessories,white,grey_silver,0.4977773,UNDETERMINED
+34199,apparel,apparel,0.9999925,apparel,black,grey_silver,0.528687,UNDETERMINED
+5112,apparel,apparel,0.99791366,apparel,grey_silver,white,0.36418745,UNDETERMINED
+3440,apparel,apparel,0.99997795,apparel,blue,black,0.8839938,black
+49516,accessories,accessories,0.89933854,accessories,grey_silver,white,0.53711927,UNDETERMINED
+25217,accessories,accessories,0.9847996,accessories,pink,black,0.4035551,UNDETERMINED
+27519,footwear,footwear,0.9999801,footwear,black,blue,0.4901316,UNDETERMINED
+35927,accessories,accessories,0.99428153,accessories,green,purple,0.9428684,purple
+14796,accessories,accessories,0.9999628,accessories,purple,pink,0.6700351,pink
+12422,footwear,footwear,0.9999075,footwear,pink,purple,0.47877198,UNDETERMINED
+29461,other,accessories,0.9949315,accessories,white,white,0.6121698,white
+34295,apparel,apparel,0.8999928,apparel,orange,white,0.55154353,UNDETERMINED
+46460,accessories,accessories,0.84934574,accessories,white,grey_silver,0.48366123,UNDETERMINED
+10778,apparel,apparel,0.9999969,apparel,blue,black,0.69172263,black
+20341,apparel,apparel,0.9998869,apparel,grey_silver,black,0.69252527,black
+20132,apparel,apparel,0.9635601,apparel,green,blue,0.840649,blue
+17722,apparel,apparel,0.75368726,apparel,grey_silver,blue,0.77955186,blue
+59767,accessories,accessories,0.99995196,accessories,gold,grey_silver,0.5678461,UNDETERMINED
+19305,footwear,footwear,0.9999875,footwear,blue,white,0.3965283,UNDETERMINED
+3370,footwear,footwear,0.9999746,footwear,grey_silver,white,0.74786234,white
+16896,accessories,accessories,0.99305266,accessories,black,grey_silver,0.6003731,grey_silver
+29292,apparel,apparel,0.99999344,apparel,purple,white,0.7683321,white
+23241,apparel,apparel,0.9998148,apparel,blue,white,0.38551006,UNDETERMINED
+43003,footwear,footwear,0.9999918,footwear,black,purple,0.72553843,purple
+4162,apparel,apparel,0.99999964,apparel,green,blue,0.71224374,blue
+16103,accessories,accessories,0.99919313,accessories,blue,black,0.6671404,black
+52907,apparel,apparel,0.9747697,apparel,yellow,orange,0.4168508,UNDETERMINED
+52695,accessories,accessories,0.9456223,accessories,white,beige_nude,0.35570762,UNDETERMINED
+50732,footwear,footwear,0.99995756,footwear,green,brown,0.4685165,UNDETERMINED
+38315,accessories,accessories,0.9993718,accessories,grey_silver,pink,0.7231949,pink
+34615,apparel,apparel,0.99999726,apparel,grey_silver,brown,0.45742363,UNDETERMINED
+4877,apparel,apparel,0.99943763,apparel,white,black,0.6157508,black
+8481,apparel,apparel,0.999954,apparel,orange,beige_nude,0.5133681,UNDETERMINED
+44384,personal care,personal care,0.99964345,personal care,white,pink,0.4873612,UNDETERMINED
+7794,apparel,accessories,0.6271192,accessories,brown,yellow,0.5090846,UNDETERMINED
+52946,apparel,apparel,0.7867327,apparel,pink,red,0.35628295,UNDETERMINED
+9130,footwear,footwear,0.99999964,footwear,grey_silver,black,0.5188591,UNDETERMINED
+56375,personal care,personal care,0.9999783,personal care,grey_silver,white,0.31874344,UNDETERMINED
+18447,personal care,personal care,0.99991727,personal care,white,blue,0.64986426,blue
+44618,footwear,footwear,0.9999981,footwear,grey_silver,black,0.91680247,black
+19914,accessories,accessories,0.9551363,accessories,grey_silver,black,0.3262663,UNDETERMINED
+5355,footwear,footwear,0.99999976,footwear,grey_silver,black,0.36419255,UNDETERMINED
+46630,personal care,personal care,0.9999887,personal care,gold,purple,0.346625,UNDETERMINED
+14496,footwear,footwear,0.99999976,footwear,grey_silver,black,0.7251446,black
+50883,apparel,apparel,0.94727093,apparel,purple,gold,0.557404,UNDETERMINED
+43518,apparel,apparel,0.9995277,apparel,blue,purple,0.6667448,purple
+35022,accessories,accessories,0.642844,accessories,grey_silver,beige_nude,0.6380431,beige_nude
+5342,footwear,footwear,0.99998045,footwear,green,black,0.6160037,black
+28692,apparel,apparel,0.9989221,apparel,brown,beige_nude,0.340446,UNDETERMINED
+20128,apparel,apparel,0.9937895,apparel,blue,black,0.4555841,UNDETERMINED
+55582,personal care,personal care,0.9452399,personal care,orange,brown,0.5821632,UNDETERMINED
+49612,footwear,footwear,0.9997433,footwear,yellow,gold,0.8669997,gold
+8714,accessories,accessories,0.96454984,accessories,black,gold,0.7724231,gold
+22263,footwear,footwear,0.9999802,footwear,gold,brown,0.7189979,brown
+38211,accessories,accessories,0.9597787,accessories,brown,gold,0.72992176,gold
+25212,accessories,accessories,0.99980766,accessories,pink,purple,0.6852363,purple
+30060,accessories,accessories,0.721229,accessories,grey_silver,white,0.45356146,UNDETERMINED
+28830,apparel,apparel,1.0,apparel,grey_silver,pink,0.89850163,pink
+12180,apparel,apparel,0.99971074,apparel,white,blue,0.5121041,UNDETERMINED
+5320,footwear,footwear,0.9999764,footwear,grey_silver,black,0.6487888,black
+21405,apparel,apparel,0.99998486,apparel,grey_silver,white,0.7894681,white
+52353,apparel,apparel,0.99690324,apparel,blue,white,0.7321499,white
+17558,apparel,apparel,0.99979275,apparel,blue,white,0.31290686,UNDETERMINED
+50547,apparel,apparel,1.0,apparel,grey_silver,blue,0.5490459,UNDETERMINED
+6725,footwear,footwear,0.9999734,footwear,grey_silver,white,0.45601,UNDETERMINED
+21308,accessories,accessories,0.98706055,accessories,grey_silver,black,0.75900316,black
+9531,apparel,personal care,0.5137974,personal care,purple,purple,0.5797629,UNDETERMINED
+44811,apparel,apparel,0.99999475,apparel,pink,white,0.31654653,UNDETERMINED
+3183,footwear,footwear,0.99999976,footwear,grey_silver,white,0.42423674,UNDETERMINED
+42900,accessories,accessories,0.9968604,accessories,orange,brown,0.33845654,UNDETERMINED
+9335,apparel,apparel,0.9944772,apparel,grey_silver,black,0.4838149,UNDETERMINED
+18769,accessories,accessories,0.9991509,accessories,black,brown,0.44737282,UNDETERMINED
+46931,personal care,personal care,0.9997501,personal care,grey_silver,white,0.4736434,UNDETERMINED
+37888,accessories,accessories,0.5683644,accessories,green,black,0.33335674,UNDETERMINED
+37737,apparel,apparel,0.99448013,apparel,blue,green,0.43313178,UNDETERMINED
+2666,accessories,accessories,0.99996424,accessories,grey_silver,blue,0.6665681,blue
+10603,accessories,accessories,0.9999758,accessories,grey_silver,black,0.4302765,UNDETERMINED
+48172,accessories,accessories,0.98565304,accessories,white,gold,0.3776023,UNDETERMINED
+55368,personal care,personal care,0.99533147,personal care,brown,gold,0.41044208,UNDETERMINED
+33214,apparel,apparel,0.99780947,apparel,black,green,0.32373285,UNDETERMINED
+44735,footwear,footwear,0.9999926,footwear,white,green,0.8619244,green
+10005,apparel,apparel,0.9999862,apparel,blue,black,0.64159244,black
+29883,accessories,accessories,0.9965546,accessories,black,gold,0.29405463,UNDETERMINED
+30570,accessories,accessories,0.99502987,accessories,black,grey_silver,0.5826249,UNDETERMINED
+3128,apparel,apparel,0.99999857,apparel,grey_silver,brown,0.38195872,UNDETERMINED
+44227,footwear,footwear,0.99998295,footwear,grey_silver,black,0.47706252,UNDETERMINED
+55971,personal care,personal care,0.9995127,personal care,red,brown,0.399175,UNDETERMINED
+54930,apparel,apparel,0.9995573,apparel,blue,grey_silver,0.40462974,UNDETERMINED
+45643,apparel,apparel,0.99996126,apparel,white,grey_silver,0.5090986,UNDETERMINED
+14398,footwear,footwear,0.9999999,footwear,grey_silver,brown,0.25850818,UNDETERMINED
+45911,accessories,accessories,0.99101686,accessories,black,grey_silver,0.44285837,UNDETERMINED
+39124,apparel,apparel,0.99995697,apparel,beige_nude,blue,0.7802178,blue
+28280,accessories,accessories,0.99956244,accessories,black,purple,0.6744971,purple
+11721,apparel,apparel,0.99984217,apparel,green,blue,0.62311065,blue
+10008,apparel,apparel,0.9999945,apparel,blue,black,0.94219023,black
+56523,personal care,personal care,0.99972624,personal care,pink,brown,0.37462595,UNDETERMINED
+23537,personal care,personal care,0.99958414,personal care,brown,beige_nude,0.4981098,UNDETERMINED
+37252,footwear,footwear,0.9999982,footwear,blue,black,0.4897194,UNDETERMINED
+34203,apparel,apparel,0.9992901,apparel,black,grey_silver,0.3962086,UNDETERMINED
+32546,personal care,personal care,0.99681157,personal care,black,pink,0.70185417,pink
+13063,accessories,accessories,0.96898466,accessories,brown,black,0.6264585,black
+37322,accessories,accessories,0.98613065,accessories,pink,grey_silver,0.28898093,UNDETERMINED
+57779,personal care,personal care,0.9790703,personal care,blue,brown,0.33674863,UNDETERMINED
+23528,personal care,personal care,0.99999475,personal care,grey_silver,pink,0.27409267,UNDETERMINED
+28781,apparel,apparel,0.99774396,apparel,brown,white,0.40251267,UNDETERMINED
+28757,apparel,apparel,0.9999893,apparel,green,blue,0.55515236,UNDETERMINED
+11865,footwear,footwear,0.9999511,footwear,grey_silver,brown,0.398212,UNDETERMINED
+14714,apparel,apparel,0.9999685,apparel,blue,black,0.72177136,black
+5531,footwear,footwear,0.99998426,footwear,black,blue,0.47870165,UNDETERMINED
+38464,accessories,accessories,0.99280906,accessories,green,blue,0.41737196,UNDETERMINED
+36809,personal care,personal care,0.99903935,personal care,pink,white,0.45993438,UNDETERMINED
+4664,accessories,accessories,0.9933201,accessories,white,grey_silver,0.46330774,UNDETERMINED
+11376,apparel,apparel,0.9994168,apparel,grey_silver,purple,0.7566356,purple
+10115,footwear,footwear,0.9999447,footwear,grey_silver,blue,0.8811659,blue
+18916,apparel,apparel,0.9999782,apparel,grey_silver,blue,0.72603786,blue
+59031,footwear,footwear,0.999881,footwear,beige_nude,grey_silver,0.4709992,UNDETERMINED
+58932,accessories,accessories,0.99751806,accessories,beige_nude,brown,0.6082948,brown
+11579,apparel,apparel,0.99760073,apparel,green,white,0.676858,white
+5570,apparel,apparel,0.9999546,apparel,grey_silver,blue,0.5612718,UNDETERMINED
+47547,footwear,footwear,0.99991167,footwear,grey_silver,gold,0.50835365,UNDETERMINED
+14346,footwear,footwear,0.99994516,footwear,black,red,0.64317566,red
+13286,apparel,apparel,0.993397,apparel,black,grey_silver,0.51085585,UNDETERMINED
+38423,accessories,accessories,0.9752637,accessories,purple,grey_silver,0.80951965,grey_silver
+35211,accessories,accessories,0.9999192,accessories,blue,grey_silver,0.63171965,grey_silver
+8553,apparel,apparel,0.99997616,apparel,pink,white,0.5250282,UNDETERMINED
+13821,accessories,accessories,0.9465943,accessories,purple,blue,0.4253946,UNDETERMINED
+55581,personal care,personal care,0.93028957,personal care,orange,brown,0.47403806,UNDETERMINED
+58943,personal care,personal care,0.99935514,personal care,blue,white,0.59639806,UNDETERMINED
+18038,accessories,accessories,0.9998062,accessories,pink,brown,0.5594648,UNDETERMINED
+44841,apparel,apparel,0.99998593,apparel,blue,white,0.8109682,white
+45153,accessories,accessories,0.87275094,accessories,grey_silver,white,0.83139634,white
+58381,apparel,apparel,0.9999758,apparel,grey_silver,blue,0.62544364,blue
+53941,accessories,accessories,0.99990153,accessories,grey_silver,brown,0.6883843,brown
+26044,apparel,apparel,0.99928075,apparel,pink,red,0.6194244,red
+45001,accessories,accessories,0.9655159,accessories,grey_silver,black,0.5295388,UNDETERMINED
+36758,accessories,accessories,0.92427,accessories,grey_silver,black,0.40353248,UNDETERMINED
+48537,accessories,accessories,0.9997104,accessories,red,brown,0.3239602,UNDETERMINED
+6841,accessories,accessories,0.4638158,accessories,black,orange,0.5055585,UNDETERMINED
+57661,personal care,personal care,0.9999558,personal care,gold,beige_nude,0.5221066,UNDETERMINED
+6404,footwear,footwear,0.9999696,footwear,yellow,beige_nude,0.35242832,UNDETERMINED
+47262,apparel,apparel,0.9998301,apparel,white,grey_silver,0.5424452,UNDETERMINED
+45936,accessories,accessories,0.91517395,accessories,grey_silver,white,0.65627307,white
+30633,apparel,apparel,0.9999927,apparel,grey_silver,black,0.6529363,black
+17312,accessories,accessories,0.98869425,accessories,black,grey_silver,0.62498146,grey_silver
+19624,apparel,apparel,1.0,apparel,green,blue,0.64950174,blue
+47066,apparel,apparel,0.99982506,apparel,blue,gold,0.50196964,UNDETERMINED
+8330,apparel,apparel,0.99999344,apparel,white,blue,0.5787217,UNDETERMINED
+8813,apparel,apparel,0.999918,apparel,purple,blue,0.6647943,blue
+4159,footwear,footwear,0.9999666,footwear,grey_silver,black,0.8556359,black
+19129,footwear,footwear,0.99993813,footwear,green,yellow,0.20276847,UNDETERMINED
+13287,apparel,apparel,0.993397,apparel,black,grey_silver,0.51085585,UNDETERMINED
+18785,accessories,accessories,0.98956925,accessories,black,brown,0.51289606,UNDETERMINED
+43202,accessories,accessories,0.98681915,accessories,grey_silver,black,0.8197222,black
+32071,apparel,apparel,0.9999387,apparel,blue,grey_silver,0.50708973,UNDETERMINED
+10624,footwear,footwear,0.65049034,footwear,gold,grey_silver,0.5643393,UNDETERMINED
+28102,apparel,apparel,0.993056,apparel,grey_silver,white,0.6733837,white
+59131,apparel,apparel,0.99471116,apparel,brown,black,0.63999844,black
+4264,apparel,apparel,0.99999785,apparel,red,pink,0.65893334,pink
+27867,apparel,apparel,0.9992943,apparel,blue,white,0.4031439,UNDETERMINED
+51256,accessories,accessories,0.9993881,accessories,brown,black,0.65149397,black
+22645,accessories,accessories,0.9964641,accessories,grey_silver,black,0.6216585,black
+1782,footwear,footwear,0.9996933,footwear,black,blue,0.73899156,blue
+54909,apparel,apparel,0.9963703,apparel,green,white,0.38876024,UNDETERMINED
+59598,apparel,apparel,0.9465377,apparel,brown,orange,0.38445514,UNDETERMINED
+13755,apparel,apparel,0.9999136,apparel,black,blue,0.7610749,blue
+6643,footwear,footwear,0.9996712,footwear,pink,black,0.75487846,black
+49883,accessories,accessories,0.9966775,accessories,white,gold,0.8710136,gold
+58146,accessories,accessories,0.99132115,accessories,black,red,0.68047744,red
+54479,apparel,apparel,0.9976826,apparel,green,grey_silver,0.50431305,UNDETERMINED
+22640,apparel,apparel,1.0,apparel,blue,black,0.65551007,black
+24459,footwear,apparel,0.99880934,apparel,black,pink,0.8510226,pink
+55366,personal care,personal care,0.99328125,personal care,brown,gold,0.4658992,UNDETERMINED
+11015,apparel,apparel,0.99999607,apparel,purple,black,0.75583094,black
+43179,accessories,accessories,0.9942332,accessories,white,grey_silver,0.32243133,UNDETERMINED
+4295,apparel,apparel,1.0,apparel,orange,red,0.9937179,red
+55541,personal care,personal care,0.9999136,personal care,black,brown,0.27612996,UNDETERMINED
+43168,accessories,accessories,0.9662623,accessories,black,grey_silver,0.4527302,UNDETERMINED
+25207,accessories,accessories,0.9981183,accessories,grey_silver,brown,0.759122,brown
+40595,apparel,apparel,0.7728366,apparel,black,red,0.39620498,UNDETERMINED
+8619,accessories,accessories,0.9993942,accessories,purple,grey_silver,0.4533691,UNDETERMINED
+23160,apparel,apparel,0.9999999,apparel,black,grey_silver,0.5883226,UNDETERMINED
+7601,footwear,footwear,0.9999665,footwear,purple,grey_silver,0.98036,grey_silver
+39988,footwear,footwear,0.9999839,footwear,white,red,0.49125427,UNDETERMINED
+57482,footwear,footwear,0.99999845,footwear,black,red,0.39061344,UNDETERMINED
+25849,apparel,apparel,0.71333325,apparel,black,brown,0.31468737,UNDETERMINED
+6359,footwear,footwear,0.99995434,footwear,brown,grey_silver,0.48077184,UNDETERMINED
+18392,apparel,apparel,0.99936384,apparel,black,blue,0.9408758,blue
+55262,personal care,personal care,0.99988675,personal care,purple,blue,0.19632146,UNDETERMINED
+57328,apparel,apparel,0.9999908,apparel,purple,pink,0.5345716,UNDETERMINED
+17926,apparel,apparel,1.0,apparel,grey_silver,blue,0.926586,blue
+3791,apparel,apparel,0.9992142,apparel,blue,green,0.54879737,UNDETERMINED
+2899,footwear,footwear,0.9974814,footwear,gold,grey_silver,0.52051264,UNDETERMINED
+34928,apparel,accessories,0.84556186,accessories,yellow,yellow,0.83075655,yellow
+40481,footwear,footwear,0.99999785,footwear,grey_silver,black,0.80251235,black
+43938,footwear,footwear,0.9998728,footwear,grey_silver,black,0.8930326,black
+39368,accessories,accessories,0.87563866,accessories,black,blue,0.47354537,UNDETERMINED
+58312,accessories,accessories,0.99999475,accessories,grey_silver,white,0.9036039,white
+14763,apparel,apparel,0.9999864,apparel,white,grey_silver,0.49359944,UNDETERMINED
+55926,personal care,personal care,0.9994024,personal care,purple,brown,0.30174375,UNDETERMINED
+12932,apparel,apparel,0.9999887,apparel,pink,red,0.65155107,red
+56966,footwear,footwear,0.9999795,footwear,black,red,0.32812953,UNDETERMINED
+36226,footwear,footwear,0.9999994,footwear,grey_silver,purple,0.67332435,purple
+55446,personal care,personal care,0.99993503,personal care,purple,brown,0.41106918,UNDETERMINED
+33239,apparel,apparel,0.9999788,apparel,black,grey_silver,0.8828454,grey_silver
+14649,apparel,apparel,0.9992428,apparel,green,white,0.39101112,UNDETERMINED
+31975,footwear,footwear,0.999764,footwear,grey_silver,white,0.5530881,UNDETERMINED
+59883,apparel,apparel,0.9099989,apparel,brown,beige_nude,0.56018704,UNDETERMINED
+22221,apparel,apparel,0.9989348,apparel,red,pink,0.82711154,pink
+37701,other,accessories,0.99897975,accessories,blue,blue,0.96739095,blue
+4003,footwear,footwear,0.99990165,footwear,blue,black,0.61479294,black
+49917,apparel,apparel,0.9959115,apparel,green,brown,0.6311112,brown
+12426,footwear,footwear,0.9999815,footwear,brown,black,0.4938294,UNDETERMINED
+12019,apparel,apparel,0.99995303,apparel,white,green,0.43264008,UNDETERMINED
+18772,accessories,accessories,0.9956116,accessories,red,purple,0.52203727,UNDETERMINED
+20591,accessories,accessories,0.9988175,accessories,black,grey_silver,0.77035224,grey_silver
+5080,accessories,accessories,0.9965354,accessories,white,grey_silver,0.5838519,UNDETERMINED
+57794,personal care,personal care,0.9767016,personal care,red,gold,0.3070325,UNDETERMINED
+55646,footwear,footwear,0.99994075,footwear,grey_silver,gold,0.31600526,UNDETERMINED
+56614,personal care,personal care,0.9987582,personal care,orange,gold,0.24204008,UNDETERMINED
+45188,accessories,accessories,0.9183042,accessories,white,grey_silver,0.5306122,UNDETERMINED
+10812,apparel,apparel,0.9999808,apparel,brown,yellow,0.35007954,UNDETERMINED
+18951,accessories,accessories,0.99935216,accessories,black,white,0.6879252,white
+45033,accessories,accessories,0.9291984,accessories,white,grey_silver,0.5788072,UNDETERMINED
+42248,apparel,apparel,0.9988625,apparel,pink,orange,0.37308004,UNDETERMINED
+57475,footwear,footwear,0.99999714,footwear,black,brown,0.48579788,UNDETERMINED
+3710,accessories,accessories,0.99994445,accessories,blue,brown,0.5565621,UNDETERMINED
+2357,accessories,personal care,0.97792983,personal care,white,blue,0.57210827,UNDETERMINED
+48735,accessories,accessories,0.9909724,accessories,grey_silver,gold,0.8112712,gold
+16145,apparel,apparel,0.9998266,apparel,grey_silver,white,0.4317311,UNDETERMINED
+33115,footwear,footwear,0.9972256,footwear,orange,red,0.5437493,UNDETERMINED
+29800,apparel,apparel,0.9998994,apparel,black,blue,0.78691125,blue
+16081,accessories,accessories,0.9795929,accessories,black,grey_silver,0.55470675,UNDETERMINED
+40385,apparel,apparel,0.9995974,apparel,yellow,white,0.5119414,UNDETERMINED
+43536,apparel,apparel,0.89740413,apparel,orange,beige_nude,0.24088712,UNDETERMINED
+42398,apparel,apparel,0.9999968,apparel,grey_silver,white,0.5513991,UNDETERMINED
+34075,footwear,footwear,0.99955946,footwear,white,brown,0.80783796,brown
+5625,footwear,footwear,0.99999297,footwear,grey_silver,red,0.26531345,UNDETERMINED
+4021,footwear,footwear,0.999998,footwear,black,brown,0.98757565,brown
+48352,accessories,accessories,0.99990225,accessories,brown,gold,0.6519968,gold
+31835,accessories,accessories,0.79446745,accessories,grey_silver,white,0.8573761,white
+40415,apparel,apparel,0.99981576,apparel,orange,red,0.741028,red
+22886,footwear,footwear,0.9998005,footwear,green,brown,0.71855485,brown
+5262,accessories,accessories,0.95567757,accessories,blue,grey_silver,0.34966186,UNDETERMINED
+59906,accessories,apparel,0.9582842,apparel,green,green,0.4478293,UNDETERMINED
+46266,apparel,apparel,0.99717295,apparel,blue,grey_silver,0.63754386,grey_silver
+29875,accessories,accessories,0.9850425,accessories,black,grey_silver,0.6393055,grey_silver
+44068,personal care,personal care,0.99956566,personal care,grey_silver,black,0.23762761,UNDETERMINED
+17603,accessories,accessories,0.98565173,accessories,grey_silver,brown,0.43244836,UNDETERMINED
+36121,accessories,accessories,0.9994759,accessories,black,brown,0.99654394,brown
+49615,footwear,footwear,0.9998417,footwear,brown,gold,0.6117141,gold
+37962,footwear,footwear,0.9998423,footwear,beige_nude,brown,0.42039922,UNDETERMINED
+54734,footwear,footwear,0.9999999,footwear,red,brown,0.44582802,UNDETERMINED
+50392,accessories,accessories,0.9996182,accessories,grey_silver,white,0.5930437,UNDETERMINED
+18943,accessories,accessories,0.9987207,accessories,black,grey_silver,0.7955586,grey_silver
+15679,apparel,apparel,0.9999969,apparel,green,beige_nude,0.79047644,beige_nude
+11253,apparel,apparel,0.99984634,apparel,green,brown,0.9293451,brown
+34923,apparel,apparel,0.8829337,apparel,green,beige_nude,0.46227518,UNDETERMINED
+39376,accessories,accessories,0.97838247,accessories,gold,beige_nude,0.5752786,UNDETERMINED
+25574,footwear,footwear,0.9999498,footwear,black,white,0.82314205,white
+19979,apparel,apparel,0.9999901,apparel,pink,red,0.73144835,red
+20160,apparel,apparel,0.999982,apparel,grey_silver,black,0.35963097,UNDETERMINED
+21538,accessories,accessories,0.99974567,accessories,purple,brown,0.7235384,brown
+24769,footwear,footwear,0.99999845,footwear,grey_silver,black,0.5372759,UNDETERMINED
+28154,accessories,accessories,0.88285804,accessories,black,blue,0.32870218,UNDETERMINED
+23850,footwear,footwear,0.9999982,footwear,brown,orange,0.45139372,UNDETERMINED
+4173,footwear,footwear,0.9999893,footwear,black,blue,0.6600041,blue
+43499,apparel,apparel,0.9999987,apparel,blue,black,0.66526544,black
+51798,apparel,apparel,0.99787116,apparel,gold,beige_nude,0.7917774,beige_nude
+4437,footwear,footwear,0.9984389,footwear,white,grey_silver,0.5999151,UNDETERMINED
+18260,apparel,apparel,0.9964611,apparel,brown,beige_nude,0.262809,UNDETERMINED
+9251,apparel,apparel,0.99978656,apparel,green,grey_silver,0.72038436,grey_silver
+55070,personal care,personal care,0.99993944,personal care,black,brown,0.380783,UNDETERMINED
+53017,apparel,apparel,0.99869114,apparel,green,yellow,0.85147256,yellow
+45024,accessories,accessories,0.988706,accessories,white,grey_silver,0.5548119,UNDETERMINED
+55074,personal care,personal care,0.9996692,personal care,green,blue,0.25796047,UNDETERMINED
+20121,apparel,apparel,0.99417675,apparel,blue,white,0.4475057,UNDETERMINED
+6768,apparel,apparel,0.9773932,apparel,green,white,0.75645363,white
+54808,accessories,accessories,0.95536196,accessories,brown,gold,0.36678144,UNDETERMINED
+49895,accessories,accessories,0.9938852,accessories,white,blue,0.871124,blue
+58670,apparel,apparel,0.9967938,apparel,black,brown,0.24604699,UNDETERMINED
+55050,personal care,personal care,0.999485,personal care,purple,brown,0.47687772,UNDETERMINED
+6994,apparel,apparel,0.99993086,apparel,grey_silver,purple,0.3749025,UNDETERMINED
+9863,apparel,apparel,0.9999994,apparel,grey_silver,black,0.9341581,black
+45370,footwear,footwear,0.99941146,footwear,brown,beige_nude,0.40909302,UNDETERMINED
+58503,apparel,apparel,1.0,apparel,white,black,0.31311768,UNDETERMINED
+44414,footwear,footwear,0.99999785,footwear,grey_silver,black,0.9286856,black
+18320,apparel,apparel,0.9998628,apparel,green,beige_nude,0.29409105,UNDETERMINED
+5152,apparel,apparel,0.9997588,apparel,pink,white,0.8568825,white
+36832,apparel,apparel,0.97014546,apparel,green,white,0.5815949,UNDETERMINED
+2631,footwear,footwear,0.90173256,footwear,white,grey_silver,0.7854185,grey_silver
+31564,apparel,apparel,0.99999654,apparel,black,blue,0.6010943,blue
+52881,apparel,apparel,0.98124355,apparel,green,white,0.3573592,UNDETERMINED
+46029,accessories,accessories,0.9994838,accessories,grey_silver,purple,0.49261096,UNDETERMINED
+23599,personal care,personal care,0.999864,personal care,green,pink,0.25560227,UNDETERMINED
+46401,apparel,apparel,0.9989386,apparel,grey_silver,white,0.629048,white
+15327,apparel,apparel,0.99924743,apparel,blue,purple,0.70656836,purple
+37919,apparel,apparel,0.9905753,apparel,blue,white,0.4644912,UNDETERMINED
+26012,personal care,personal care,0.996766,personal care,pink,black,0.74758005,black
+37773,apparel,apparel,0.9943587,apparel,red,pink,0.57946724,UNDETERMINED
+20887,footwear,footwear,0.99999535,footwear,grey_silver,black,0.43521693,UNDETERMINED
+13789,apparel,apparel,0.99999774,apparel,grey_silver,black,0.70628107,black
+19094,apparel,apparel,0.99059266,apparel,blue,green,0.6170128,green
+10141,accessories,accessories,0.96399593,accessories,gold,white,0.6074081,white
+31844,accessories,accessories,0.99565387,accessories,grey_silver,black,0.81601197,black
+11560,apparel,apparel,0.9844306,apparel,white,purple,0.3473072,UNDETERMINED
+25417,footwear,footwear,0.9999865,footwear,white,grey_silver,0.7661124,grey_silver
+59112,apparel,apparel,0.9464683,apparel,green,black,0.37559202,UNDETERMINED
+16867,accessories,accessories,0.9528492,accessories,green,gold,0.4042696,UNDETERMINED
+55059,personal care,personal care,0.9998286,personal care,red,brown,0.68151987,brown
+37779,apparel,apparel,0.9994011,apparel,green,blue,0.79978704,blue
+43705,accessories,accessories,0.9999572,accessories,white,gold,0.94627696,gold
+28556,apparel,apparel,0.9996966,apparel,black,grey_silver,0.82186747,grey_silver
+19256,accessories,accessories,0.9905627,accessories,grey_silver,blue,0.4278989,UNDETERMINED
+18685,apparel,apparel,0.99992573,apparel,grey_silver,black,0.53224397,UNDETERMINED
+29605,apparel,apparel,0.9999993,apparel,grey_silver,white,0.511159,UNDETERMINED
+48100,apparel,apparel,0.99994814,apparel,brown,red,0.52857494,UNDETERMINED
+54139,footwear,footwear,0.9992424,footwear,brown,gold,0.4572806,UNDETERMINED
+10292,footwear,footwear,0.9991968,footwear,brown,gold,0.47789744,UNDETERMINED
+6827,footwear,footwear,0.99999714,footwear,blue,black,0.6274529,black
+58513,apparel,apparel,0.9999976,apparel,white,pink,0.66577315,pink
+57307,footwear,footwear,0.98283166,footwear,beige_nude,gold,0.53841084,UNDETERMINED
+40302,footwear,footwear,0.9999962,footwear,grey_silver,blue,0.67245495,blue
+28885,apparel,apparel,0.99999285,apparel,brown,red,0.7527981,red
+57118,apparel,apparel,0.99996376,apparel,orange,beige_nude,0.35724664,UNDETERMINED
+25627,accessories,accessories,0.9929745,accessories,white,red,0.5464894,UNDETERMINED
+27521,footwear,footwear,0.9999927,footwear,white,gold,0.32246748,UNDETERMINED
+57976,apparel,apparel,0.79630065,apparel,pink,gold,0.5863121,UNDETERMINED
+4647,footwear,footwear,0.99966824,footwear,blue,black,0.56680226,UNDETERMINED
+59834,apparel,apparel,0.99901795,apparel,blue,black,0.47495943,UNDETERMINED
+9593,apparel,apparel,0.9998933,apparel,white,brown,0.23181549,UNDETERMINED
+14396,footwear,footwear,0.99998116,footwear,blue,black,0.42650434,UNDETERMINED
+37529,apparel,personal care,0.38652557,personal care,yellow,beige_nude,0.47553658,UNDETERMINED
+19823,apparel,apparel,0.99998474,apparel,grey_silver,blue,0.831282,blue
+21180,footwear,footwear,0.9999927,footwear,black,blue,0.5232234,UNDETERMINED
+55008,personal care,personal care,0.99979264,personal care,red,pink,0.2500378,UNDETERMINED
+6933,apparel,apparel,0.99999976,apparel,red,purple,0.8908041,purple
+38583,apparel,apparel,0.9999498,apparel,grey_silver,black,0.6969079,black
+8258,footwear,footwear,0.9999901,footwear,orange,white,0.41112936,UNDETERMINED
+22007,accessories,accessories,0.9998859,accessories,brown,purple,0.9799242,purple
+18814,accessories,accessories,0.9998344,accessories,green,brown,0.7427083,brown
+37882,accessories,accessories,0.5084678,accessories,black,brown,0.5005273,UNDETERMINED
+8242,footwear,footwear,0.9999913,footwear,red,purple,0.78007495,purple
+22857,footwear,footwear,0.9988133,footwear,green,brown,0.3706855,UNDETERMINED
+12657,apparel,apparel,0.99994254,apparel,white,red,0.37598363,UNDETERMINED
+58262,accessories,accessories,0.99726886,accessories,gold,brown,0.46113634,UNDETERMINED
+36294,footwear,footwear,0.9999361,footwear,black,gold,0.47628188,UNDETERMINED
+28808,apparel,apparel,0.9999964,apparel,black,grey_silver,0.70740634,grey_silver
+39995,accessories,accessories,0.973054,accessories,black,blue,0.4595449,UNDETERMINED
+14804,accessories,accessories,0.9989631,accessories,black,grey_silver,0.47824377,UNDETERMINED
+23451,apparel,apparel,0.99999785,apparel,black,grey_silver,0.5462902,UNDETERMINED
+21483,accessories,accessories,0.9588513,accessories,red,pink,0.8610397,pink
+24855,apparel,apparel,0.9997949,apparel,red,brown,0.5086417,UNDETERMINED
+12219,apparel,apparel,0.9999863,apparel,green,brown,0.7954133,brown
+11892,footwear,footwear,0.9999987,footwear,black,brown,0.68875784,brown
+26351,accessories,accessories,0.9985966,accessories,white,gold,0.43987906,UNDETERMINED
+17704,footwear,footwear,0.9999993,footwear,red,black,0.45233667,UNDETERMINED
+56488,personal care,personal care,0.99998236,personal care,white,beige_nude,0.6339487,beige_nude
+10258,apparel,apparel,0.99993885,apparel,blue,black,0.5303811,UNDETERMINED
+34901,apparel,apparel,0.93137676,apparel,green,beige_nude,0.90149856,beige_nude
+58541,accessories,accessories,0.93697333,accessories,black,grey_silver,0.44002253,UNDETERMINED
+23471,accessories,accessories,0.9979522,accessories,red,pink,0.52763426,UNDETERMINED
+20387,accessories,accessories,0.99993896,accessories,purple,blue,0.7838034,blue
+41819,footwear,footwear,0.9999945,footwear,black,green,0.48955002,UNDETERMINED
+58385,apparel,apparel,0.99998367,apparel,grey_silver,blue,0.5122685,UNDETERMINED
+24055,apparel,apparel,0.99995816,apparel,grey_silver,black,0.45028767,UNDETERMINED
+21650,apparel,apparel,0.9999547,apparel,black,purple,0.9570468,purple
+57919,accessories,accessories,0.9997526,accessories,white,gold,0.30917847,UNDETERMINED
+57567,personal care,personal care,0.9846806,personal care,pink,red,0.2908003,UNDETERMINED
+28648,apparel,apparel,0.9999999,apparel,purple,blue,0.62489074,blue
+19040,footwear,footwear,0.9999707,footwear,beige_nude,gold,0.35709444,UNDETERMINED
+44759,footwear,footwear,0.9999763,footwear,white,grey_silver,0.53899515,UNDETERMINED
+46876,accessories,accessories,0.9999579,accessories,grey_silver,black,0.52889234,UNDETERMINED
+18033,accessories,accessories,0.9997894,accessories,brown,orange,0.5010572,UNDETERMINED
+45934,accessories,personal care,0.5778062,personal care,grey_silver,white,0.5067877,UNDETERMINED
+6564,apparel,apparel,0.9998388,apparel,blue,grey_silver,0.8339705,grey_silver
+4536,footwear,footwear,0.9999999,footwear,white,black,0.44665083,UNDETERMINED
+30087,accessories,accessories,0.97502226,accessories,white,grey_silver,0.47284964,UNDETERMINED
+25894,apparel,apparel,0.99986494,apparel,green,brown,0.41940305,UNDETERMINED
+22877,footwear,footwear,0.9999727,footwear,green,brown,0.57403356,UNDETERMINED
+18812,accessories,accessories,0.9930947,accessories,green,beige_nude,0.3354042,UNDETERMINED
+14631,accessories,accessories,0.97193265,accessories,grey_silver,blue,0.34772915,UNDETERMINED
+38234,accessories,accessories,0.9811757,accessories,black,brown,0.589132,UNDETERMINED
+44944,apparel,apparel,0.98804563,apparel,blue,black,0.59509254,UNDETERMINED
+3446,apparel,accessories,0.62784564,accessories,black,red,0.8687275,red
+56251,apparel,apparel,0.9999982,apparel,blue,green,0.2584576,UNDETERMINED
+51676,accessories,accessories,0.9496529,accessories,black,grey_silver,0.6173716,grey_silver
+24407,apparel,apparel,0.99220955,apparel,pink,purple,0.3404409,UNDETERMINED
+59466,accessories,accessories,0.95964134,accessories,grey_silver,black,0.57699996,UNDETERMINED
+54159,accessories,accessories,0.99997497,accessories,green,gold,0.82809526,gold
+22687,footwear,footwear,0.9999516,footwear,white,black,0.3347775,UNDETERMINED
+28275,personal care,personal care,0.9950665,personal care,grey_silver,black,0.78781295,black
+29134,accessories,accessories,0.9955716,accessories,black,grey_silver,0.5342095,UNDETERMINED
+41878,footwear,footwear,0.99896014,footwear,brown,gold,0.5081187,UNDETERMINED
+54150,accessories,accessories,0.9996207,accessories,orange,gold,0.9299649,gold
+27838,accessories,accessories,0.9918467,accessories,brown,black,0.4201292,UNDETERMINED
+59760,footwear,footwear,0.9997521,footwear,white,gold,0.696844,gold
+5147,apparel,apparel,0.9996567,apparel,red,orange,0.9805386,orange
+7100,accessories,accessories,0.99966216,accessories,green,black,0.48829517,UNDETERMINED
+36208,apparel,apparel,0.9999913,apparel,black,blue,0.6260935,blue
+12134,apparel,apparel,0.9904564,apparel,pink,orange,0.9761139,orange
+53413,apparel,apparel,0.9221818,apparel,red,brown,0.6686755,brown
+7559,apparel,apparel,0.8195134,apparel,black,orange,0.5404537,UNDETERMINED
+44046,personal care,personal care,0.9995189,personal care,red,pink,0.4641856,UNDETERMINED
+8622,accessories,accessories,0.96689343,accessories,black,grey_silver,0.51984024,UNDETERMINED
+9057,footwear,footwear,0.99989927,footwear,white,pink,0.49325144,UNDETERMINED
+33064,apparel,apparel,0.99962366,apparel,blue,red,0.32944536,UNDETERMINED
+52992,apparel,apparel,0.9995447,apparel,green,yellow,0.6563425,yellow
+36653,accessories,accessories,0.9927919,accessories,blue,gold,0.35703793,UNDETERMINED
+41592,apparel,apparel,0.9999337,apparel,pink,white,0.5142775,UNDETERMINED
+57836,accessories,accessories,0.93181556,accessories,beige_nude,grey_silver,0.57043004,UNDETERMINED
+43160,accessories,accessories,0.7969695,accessories,black,white,0.5517655,UNDETERMINED
+47108,footwear,footwear,0.99941003,footwear,black,red,0.74605626,red
+19108,apparel,apparel,0.9231325,apparel,beige_nude,red,0.23076528,UNDETERMINED
+53383,footwear,footwear,0.99997795,footwear,black,blue,0.6868363,blue
+30958,apparel,apparel,0.99864906,apparel,red,orange,0.76695436,orange
+21710,accessories,accessories,0.89878273,accessories,white,grey_silver,0.63005376,grey_silver
+25210,accessories,accessories,0.9977975,accessories,grey_silver,black,0.9453763,black
+33017,apparel,apparel,0.9999633,apparel,green,blue,0.6920929,blue
+50387,accessories,accessories,0.9708227,accessories,black,grey_silver,0.5947871,UNDETERMINED
+44069,personal care,personal care,0.99993944,personal care,grey_silver,white,0.569187,UNDETERMINED
+45709,personal care,personal care,0.9998661,personal care,black,grey_silver,0.38286632,UNDETERMINED
+9051,footwear,footwear,0.9999995,footwear,grey_silver,red,0.64875484,red
+56956,footwear,footwear,0.9995664,footwear,grey_silver,black,0.50024885,UNDETERMINED
+46216,apparel,apparel,0.9984732,apparel,pink,red,0.33519396,UNDETERMINED
+18713,apparel,apparel,0.9999982,apparel,grey_silver,black,0.69946873,black
+8479,apparel,apparel,0.9998216,apparel,white,pink,0.3043207,UNDETERMINED
+33134,footwear,footwear,0.9997031,footwear,brown,gold,0.56114614,UNDETERMINED
+31841,accessories,accessories,0.94315314,accessories,white,grey_silver,0.67855716,grey_silver
+26518,apparel,apparel,0.9909614,apparel,white,blue,0.54797006,UNDETERMINED
+33968,apparel,apparel,0.82927954,apparel,gold,beige_nude,0.8153447,beige_nude
+46540,accessories,accessories,0.9994667,accessories,black,brown,0.5015362,UNDETERMINED
+17015,footwear,footwear,0.9999974,footwear,green,beige_nude,0.4124638,UNDETERMINED
+36992,accessories,accessories,0.9870521,accessories,grey_silver,black,0.6450898,black
+12720,footwear,footwear,0.9999999,footwear,black,brown,0.64032185,brown
+15219,footwear,footwear,0.99999964,footwear,black,grey_silver,0.50031227,UNDETERMINED
+10099,accessories,accessories,0.9813368,accessories,grey_silver,blue,0.48417997,UNDETERMINED
+53842,apparel,apparel,0.9997578,apparel,white,blue,0.8976496,blue
+26016,personal care,accessories,0.7873451,accessories,brown,gold,0.40520895,UNDETERMINED
+48970,accessories,accessories,0.99431384,accessories,grey_silver,gold,0.8123846,gold
+48509,apparel,apparel,0.9918138,apparel,pink,white,0.36292472,UNDETERMINED
+20556,accessories,accessories,0.88657624,accessories,green,black,0.6402784,black
+3274,apparel,apparel,0.9999982,apparel,brown,black,0.3090497,UNDETERMINED
+20125,apparel,apparel,0.9980804,apparel,purple,red,0.4814649,UNDETERMINED
+55653,footwear,footwear,0.99750805,footwear,green,gold,0.6020143,gold
+48215,accessories,accessories,0.9923369,accessories,black,brown,0.5212489,UNDETERMINED
+32640,apparel,apparel,0.99999404,apparel,white,grey_silver,0.55872643,UNDETERMINED
+56929,footwear,footwear,0.9996575,footwear,white,grey_silver,0.30681485,UNDETERMINED
+42131,footwear,footwear,0.9999993,footwear,black,grey_silver,0.5791413,UNDETERMINED
+42532,apparel,apparel,0.9974897,apparel,white,red,0.9858834,red
+55121,personal care,personal care,0.99958247,personal care,orange,pink,0.522185,UNDETERMINED
+53546,apparel,apparel,0.9672686,apparel,brown,black,0.9539496,black
+19369,footwear,footwear,0.9999993,footwear,blue,black,0.79068345,black
+4219,apparel,apparel,0.9999635,apparel,orange,yellow,0.5258476,UNDETERMINED
+24365,apparel,apparel,0.99989617,apparel,red,purple,0.59948796,UNDETERMINED
+22020,apparel,apparel,0.9832601,apparel,green,beige_nude,0.36316574,UNDETERMINED
+41793,apparel,apparel,0.9653706,apparel,orange,red,0.30071193,UNDETERMINED
+9972,apparel,apparel,0.9999862,apparel,pink,red,0.71287984,red
+53766,apparel,apparel,0.99999404,apparel,white,blue,0.48961678,UNDETERMINED
+8670,accessories,accessories,0.92921525,accessories,green,grey_silver,0.48097605,UNDETERMINED
+10344,apparel,apparel,0.9999944,apparel,purple,brown,0.74256974,brown
+2041,apparel,apparel,0.9996138,apparel,grey_silver,blue,0.5290774,UNDETERMINED
+4293,apparel,apparel,0.9996463,apparel,black,yellow,0.6784692,yellow
+58797,apparel,apparel,0.9998228,apparel,grey_silver,black,0.40892652,UNDETERMINED
+39208,footwear,footwear,0.99977535,footwear,beige_nude,gold,0.384126,UNDETERMINED
+48757,accessories,accessories,0.99263036,accessories,white,gold,0.47436306,UNDETERMINED
+40605,apparel,apparel,0.99979395,apparel,blue,green,0.62397397,green
+51465,apparel,apparel,0.9999994,apparel,blue,green,0.5609056,UNDETERMINED
+46917,personal care,personal care,0.9999794,personal care,green,grey_silver,0.26782858,UNDETERMINED
+16228,apparel,apparel,0.9999931,apparel,grey_silver,black,0.9239254,black
+35086,accessories,accessories,0.99239653,accessories,white,grey_silver,0.68251634,grey_silver
+20263,apparel,apparel,0.99413127,apparel,red,orange,0.83849376,orange
+51508,apparel,apparel,1.0,apparel,blue,black,0.7590362,black
+28950,apparel,apparel,0.99997246,apparel,pink,red,0.49789006,UNDETERMINED
+17969,footwear,footwear,0.9940943,footwear,black,brown,0.52496135,UNDETERMINED
+6334,footwear,footwear,0.9982287,footwear,brown,black,0.38374844,UNDETERMINED
+37972,footwear,footwear,0.99999547,footwear,black,blue,0.7436902,blue
+55338,personal care,personal care,0.9998242,personal care,red,gold,0.35303536,UNDETERMINED
+49858,accessories,other,0.7288163,other,black,black,0.9128455,black
+49900,accessories,accessories,0.9743648,accessories,white,black,0.565751,UNDETERMINED
+33026,apparel,apparel,0.99702567,apparel,pink,red,0.9129623,red
+11546,apparel,apparel,0.9996642,apparel,grey_silver,purple,0.4938992,UNDETERMINED
+36701,personal care,accessories,0.98124295,accessories,yellow,grey_silver,0.34535763,UNDETERMINED
+18714,apparel,apparel,0.999946,apparel,pink,purple,0.98234093,purple
+42661,apparel,apparel,0.9987356,apparel,white,beige_nude,0.6519187,beige_nude
+49548,accessories,accessories,0.999992,accessories,blue,purple,0.9596769,purple
+52684,accessories,accessories,0.91075784,accessories,grey_silver,white,0.5307198,UNDETERMINED
+53657,accessories,accessories,0.99631554,accessories,orange,pink,0.6168301,pink
+9527,accessories,accessories,0.9972759,accessories,black,blue,0.49873886,UNDETERMINED
+46302,personal care,personal care,0.99999094,personal care,white,black,0.8820115,black
+33539,apparel,apparel,0.999676,apparel,black,grey_silver,0.59371936,UNDETERMINED
+15957,accessories,accessories,0.9941881,accessories,red,purple,0.68219405,purple
+54852,accessories,accessories,0.9998809,accessories,green,gold,0.52401763,UNDETERMINED
+49131,personal care,personal care,0.9998704,personal care,purple,red,0.70556426,red
+56340,accessories,accessories,0.99884015,accessories,black,brown,0.4682945,UNDETERMINED
+55299,personal care,personal care,0.9850841,personal care,gold,brown,0.46051213,UNDETERMINED
+27935,apparel,apparel,0.9996462,apparel,purple,white,0.56512815,UNDETERMINED
+56980,footwear,footwear,0.99999547,footwear,pink,gold,0.31329945,UNDETERMINED
+37321,accessories,personal care,0.61825216,personal care,pink,pink,0.4705528,UNDETERMINED
+26652,footwear,footwear,0.99999964,footwear,blue,black,0.727325,black
+25613,accessories,accessories,0.96354926,accessories,red,brown,0.7899347,brown
+36700,personal care,personal care,0.99984014,personal care,white,orange,0.77372026,orange
+37800,apparel,apparel,0.9997905,apparel,white,pink,0.48931786,UNDETERMINED
+2611,footwear,footwear,0.99992967,footwear,gold,white,0.36025736,UNDETERMINED
+44166,personal care,personal care,0.99879634,personal care,orange,gold,0.23730902,UNDETERMINED
+33241,apparel,apparel,0.9915997,apparel,blue,grey_silver,0.6648117,grey_silver
+12114,apparel,apparel,0.9985435,apparel,white,pink,0.3665544,UNDETERMINED
+24695,footwear,footwear,0.9999982,footwear,black,red,0.6955157,red
+37686,accessories,accessories,0.99959666,accessories,grey_silver,black,0.57364947,UNDETERMINED
+3322,apparel,apparel,0.99999833,apparel,blue,purple,0.9512468,purple
+40671,apparel,apparel,0.99687034,apparel,pink,red,0.6287126,red
+11978,footwear,footwear,0.9999447,footwear,blue,black,0.9513114,black
+19678,apparel,apparel,0.9999956,apparel,grey_silver,white,0.48344767,UNDETERMINED
+47263,apparel,apparel,0.9999908,apparel,white,grey_silver,0.47952792,UNDETERMINED
+26187,personal care,personal care,0.99991274,personal care,brown,white,0.30626306,UNDETERMINED
+53145,footwear,footwear,0.98660266,footwear,blue,gold,0.5865383,UNDETERMINED
+1981,apparel,apparel,0.9918469,apparel,green,yellow,0.3484268,UNDETERMINED
+36886,accessories,accessories,0.9990127,accessories,black,brown,0.51092553,UNDETERMINED
+30960,apparel,apparel,0.99973685,apparel,black,blue,0.31029937,UNDETERMINED
+23617,personal care,personal care,0.99995935,personal care,orange,white,0.43091196,UNDETERMINED
+41379,apparel,apparel,0.979317,apparel,red,pink,0.5452098,UNDETERMINED
+29129,accessories,accessories,0.9856683,accessories,green,black,0.46583343,UNDETERMINED
+56989,footwear,footwear,0.9986526,footwear,brown,gold,0.603429,gold
+20408,accessories,accessories,0.9936452,accessories,green,black,0.58678347,UNDETERMINED
+49301,accessories,accessories,0.9995691,accessories,grey_silver,brown,0.7281307,brown
+2336,apparel,apparel,0.99980265,apparel,grey_silver,white,0.65817744,white
+12116,apparel,apparel,0.9999831,apparel,orange,brown,0.30357507,UNDETERMINED
+16870,accessories,accessories,0.98608553,accessories,green,brown,0.6447604,brown
+43797,accessories,accessories,0.9999963,accessories,red,gold,0.7328902,gold
+32862,accessories,accessories,0.98786956,accessories,grey_silver,purple,0.4869183,UNDETERMINED
+49873,accessories,accessories,0.99986935,accessories,grey_silver,gold,0.63642526,gold
+22939,accessories,accessories,0.97488666,accessories,grey_silver,white,0.5681348,UNDETERMINED
+9379,accessories,accessories,0.99959,accessories,black,blue,0.78552324,blue
+39310,footwear,footwear,0.99994695,footwear,green,beige_nude,0.48637867,UNDETERMINED
+24795,accessories,accessories,0.99764436,accessories,blue,grey_silver,0.46771395,UNDETERMINED
+58152,accessories,accessories,0.99976724,accessories,blue,black,0.7403965,black
+55542,personal care,personal care,0.99986863,personal care,black,brown,0.516841,UNDETERMINED
+36209,apparel,apparel,0.99511343,apparel,grey_silver,white,0.7537793,white
+5575,apparel,apparel,0.9966382,apparel,green,white,0.38861936,UNDETERMINED
+2784,apparel,apparel,0.99945,apparel,blue,green,0.8451109,green
+12007,apparel,apparel,0.9998325,apparel,purple,white,0.5430319,UNDETERMINED
+22555,personal care,personal care,0.99976915,personal care,black,brown,0.43258464,UNDETERMINED
+46360,apparel,apparel,0.9999865,apparel,white,black,0.7889207,black
+20282,apparel,apparel,0.7972431,apparel,purple,red,0.6904437,red
+49804,accessories,accessories,0.99719197,accessories,green,beige_nude,0.336484,UNDETERMINED
+43554,accessories,personal care,0.44992757,personal care,white,white,0.8184134,white
+46328,footwear,footwear,0.9998745,footwear,grey_silver,white,0.70637494,white
+45692,personal care,personal care,0.99808204,personal care,pink,brown,0.8575983,brown
+43816,accessories,accessories,0.99999356,accessories,green,gold,0.94113094,gold
+53045,apparel,apparel,0.8611885,apparel,black,gold,0.6178603,gold
+28260,personal care,personal care,0.9931103,personal care,orange,black,0.46366835,UNDETERMINED
+29448,other,accessories,0.99756706,accessories,black,black,0.97432905,black
+54319,apparel,apparel,0.99985814,apparel,red,pink,0.7225706,pink
+28700,apparel,apparel,0.99884605,apparel,orange,beige_nude,0.33169812,UNDETERMINED
+12985,footwear,footwear,0.9999924,footwear,green,black,0.538184,UNDETERMINED
+8119,accessories,accessories,0.99997425,accessories,grey_silver,brown,0.5824931,UNDETERMINED
+25996,personal care,personal care,0.99491775,personal care,blue,beige_nude,0.48774537,UNDETERMINED
+36147,footwear,footwear,0.9999987,footwear,black,green,0.67536384,green
+55987,personal care,personal care,0.99935085,personal care,red,brown,0.8576204,brown
+29688,apparel,apparel,1.0,apparel,beige_nude,blue,0.5213779,UNDETERMINED
+21331,accessories,accessories,0.9567618,accessories,black,gold,0.487076,UNDETERMINED
+41837,footwear,footwear,0.9999974,footwear,grey_silver,brown,0.5517536,UNDETERMINED
+30534,apparel,apparel,0.9999919,apparel,pink,white,0.7269507,white
+52480,apparel,apparel,0.9988537,apparel,blue,black,0.8691917,black
+44725,footwear,footwear,0.9999882,footwear,orange,red,0.71629536,red
+48159,accessories,accessories,0.99247944,accessories,grey_silver,gold,0.59335405,UNDETERMINED
+16937,other,accessories,0.98628134,accessories,red,brown,0.45950925,UNDETERMINED
+23487,accessories,apparel,0.99977034,apparel,grey_silver,black,0.6855555,black
+55488,personal care,personal care,0.999995,personal care,gold,brown,0.4684701,UNDETERMINED
+14086,apparel,apparel,0.99965847,apparel,grey_silver,blue,0.43083686,UNDETERMINED
+28769,apparel,apparel,0.9984016,apparel,white,beige_nude,0.6207728,beige_nude
+52779,accessories,accessories,0.7561049,accessories,red,pink,0.4750373,UNDETERMINED
+58063,accessories,accessories,0.999884,accessories,grey_silver,gold,0.47830212,UNDETERMINED
+15323,apparel,apparel,0.9248187,apparel,grey_silver,black,0.5675576,UNDETERMINED
+3705,apparel,apparel,0.9999951,apparel,pink,purple,0.43654507,UNDETERMINED
+2820,footwear,footwear,0.9999975,footwear,black,brown,0.5696931,UNDETERMINED
+58334,footwear,footwear,0.99996257,footwear,black,purple,0.87069184,purple
+8186,apparel,apparel,0.9994118,apparel,grey_silver,blue,0.56312567,UNDETERMINED
+23854,footwear,footwear,0.99999666,footwear,grey_silver,black,0.7419737,black
+18478,footwear,footwear,1.0,footwear,blue,black,0.5265469,UNDETERMINED
+35496,footwear,footwear,0.9999938,footwear,grey_silver,black,0.6596667,black
+45409,footwear,footwear,0.9999788,footwear,black,brown,0.46348834,UNDETERMINED
+47041,apparel,apparel,0.896184,apparel,brown,black,0.47538367,UNDETERMINED
+8863,apparel,apparel,0.9999689,apparel,red,orange,0.7162244,orange
+46898,personal care,personal care,0.99991834,personal care,black,blue,0.8626913,blue
+44181,personal care,personal care,0.9999217,personal care,white,blue,0.8787856,blue
+54696,apparel,apparel,0.9999182,apparel,white,blue,0.43019804,UNDETERMINED
+10499,apparel,apparel,0.9822405,apparel,yellow,beige_nude,0.5229658,UNDETERMINED
+22738,accessories,accessories,0.99800557,accessories,black,red,0.5163334,UNDETERMINED
+10397,accessories,accessories,0.963484,accessories,black,white,0.80847985,white
+15913,apparel,apparel,0.9993113,apparel,white,grey_silver,0.33753252,UNDETERMINED
+46927,personal care,personal care,0.97285604,personal care,red,gold,0.5601351,UNDETERMINED
+46819,footwear,footwear,0.999821,footwear,grey_silver,red,0.9634995,red
+48191,accessories,accessories,0.99169767,accessories,green,brown,0.92909074,brown
+42963,accessories,accessories,0.9978179,accessories,black,brown,0.45778126,UNDETERMINED
+45748,apparel,apparel,0.99023813,apparel,purple,pink,0.31426105,UNDETERMINED
+49809,footwear,footwear,0.99882394,footwear,white,gold,0.61938715,gold
+26426,accessories,accessories,0.9972481,accessories,gold,brown,0.9036745,brown
+25717,accessories,accessories,0.98020315,accessories,green,beige_nude,0.96671104,beige_nude
+11228,accessories,accessories,0.9981517,accessories,gold,black,0.8128397,black
+25903,apparel,apparel,0.9999995,apparel,blue,black,0.6049846,black
+7091,accessories,accessories,0.9998927,accessories,grey_silver,black,0.59080637,UNDETERMINED
+55044,personal care,personal care,0.99994445,personal care,purple,brown,0.44760808,UNDETERMINED
+59701,apparel,apparel,0.8360892,apparel,blue,white,0.6949973,white
+8459,apparel,apparel,0.9984824,apparel,green,grey_silver,0.360131,UNDETERMINED
+47991,accessories,accessories,0.99343914,accessories,white,grey_silver,0.7083572,grey_silver
+53135,footwear,footwear,0.90047866,footwear,grey_silver,gold,0.4859342,UNDETERMINED
+41424,apparel,apparel,0.9999801,apparel,green,beige_nude,0.58119226,UNDETERMINED
+49081,personal care,personal care,0.9995278,personal care,red,pink,0.46582875,UNDETERMINED
+44348,apparel,apparel,0.9985612,apparel,brown,grey_silver,0.39044386,UNDETERMINED
+32198,apparel,apparel,0.999584,apparel,grey_silver,beige_nude,0.33990437,UNDETERMINED
+19868,footwear,footwear,0.9999573,footwear,white,green,0.6484493,green
+29272,apparel,apparel,0.9998623,apparel,purple,blue,0.8009945,blue
+58944,personal care,personal care,0.99979323,personal care,orange,white,0.41896793,UNDETERMINED
+5957,apparel,apparel,0.9999025,apparel,grey_silver,black,0.5403771,UNDETERMINED
+5353,footwear,footwear,0.9445966,footwear,blue,white,0.8667391,white
+54128,footwear,footwear,0.9999912,footwear,grey_silver,white,0.43473166,UNDETERMINED
+11401,apparel,apparel,0.9998666,apparel,blue,grey_silver,0.89632326,grey_silver
+24418,footwear,footwear,1.0,footwear,black,blue,0.58028245,UNDETERMINED
+46210,accessories,accessories,0.99784994,accessories,beige_nude,gold,0.8558805,gold
+52205,accessories,accessories,0.99925345,accessories,white,grey_silver,0.8984545,grey_silver
+53810,apparel,apparel,0.99982053,apparel,white,beige_nude,0.6401206,beige_nude
+38417,accessories,accessories,0.99853635,accessories,orange,brown,0.6097643,brown
+31891,accessories,accessories,0.90185714,accessories,green,blue,0.90916204,blue
+9207,footwear,footwear,0.9999896,footwear,black,purple,0.41788384,UNDETERMINED
+17316,accessories,accessories,0.9868658,accessories,black,grey_silver,0.55441076,UNDETERMINED
+30029,other,accessories,0.9084056,accessories,white,grey_silver,0.6208923,grey_silver
+22327,apparel,apparel,0.99999416,apparel,orange,red,0.26971138,UNDETERMINED
+59903,accessories,apparel,0.68051314,apparel,orange,orange,0.40547732,UNDETERMINED
+34938,apparel,accessories,0.6050018,accessories,blue,orange,0.41899106,UNDETERMINED
+4799,apparel,apparel,0.9997125,apparel,green,grey_silver,0.76156133,grey_silver
+41904,personal care,personal care,0.99837637,personal care,black,beige_nude,0.30288365,UNDETERMINED
+54964,apparel,apparel,0.99816906,apparel,white,beige_nude,0.4875035,UNDETERMINED
+33821,footwear,footwear,0.9999616,footwear,blue,black,0.38581178,UNDETERMINED
+54077,footwear,footwear,0.9791589,footwear,black,yellow,0.7453807,yellow
+57669,personal care,personal care,0.9979023,personal care,red,pink,0.5279562,UNDETERMINED
+23751,accessories,accessories,0.9960019,accessories,black,grey_silver,0.536903,UNDETERMINED
+56631,personal care,personal care,0.9842823,personal care,white,black,0.826122,black
+18219,accessories,accessories,0.99501485,accessories,grey_silver,black,0.51141584,UNDETERMINED
+42241,apparel,apparel,0.99996614,apparel,purple,blue,0.5764965,UNDETERMINED
+51460,apparel,apparel,0.9873568,apparel,white,black,0.42747766,UNDETERMINED
+38322,accessories,accessories,0.97105634,accessories,grey_silver,black,0.8553501,black
+12348,accessories,apparel,0.9895057,apparel,green,blue,0.87171036,blue
+58951,personal care,personal care,0.9974316,personal care,orange,brown,0.38333923,UNDETERMINED
+46602,footwear,footwear,0.99994636,footwear,blue,black,0.3233158,UNDETERMINED
+33205,apparel,apparel,0.9928646,apparel,orange,white,0.2232832,UNDETERMINED
+2325,apparel,apparel,0.9993405,apparel,black,blue,0.78503406,blue
+6977,apparel,apparel,0.995789,apparel,green,brown,0.40041104,UNDETERMINED
+18796,accessories,accessories,0.9974274,accessories,green,brown,0.5717087,UNDETERMINED
+13168,footwear,footwear,0.9999949,footwear,grey_silver,black,0.67586416,black
+15518,footwear,footwear,0.9999957,footwear,grey_silver,black,0.54865086,UNDETERMINED
+56006,personal care,personal care,0.99926,personal care,red,brown,0.60818404,brown
+42070,accessories,accessories,0.98887,accessories,black,brown,0.9000989,brown
+51683,accessories,accessories,0.9087735,accessories,black,grey_silver,0.53894544,UNDETERMINED
+26738,personal care,personal care,0.9999548,personal care,blue,purple,0.7474427,purple
+25337,accessories,accessories,0.9079765,accessories,grey_silver,white,0.62104034,white
+46734,accessories,accessories,0.8762322,accessories,white,gold,0.38240126,UNDETERMINED
+44150,personal care,personal care,0.99985516,personal care,brown,orange,0.4874675,UNDETERMINED
+20921,apparel,apparel,0.9998547,apparel,green,grey_silver,0.35571694,UNDETERMINED
+56543,personal care,personal care,0.99998987,personal care,white,pink,0.49279454,UNDETERMINED
+35095,accessories,apparel,0.8100082,apparel,red,yellow,0.4589026,UNDETERMINED
+22838,footwear,footwear,0.99997926,footwear,green,brown,0.4894055,UNDETERMINED
+18743,apparel,apparel,0.996985,apparel,orange,red,0.8764717,red
+24032,apparel,apparel,0.9962213,apparel,brown,beige_nude,0.5034608,UNDETERMINED
+13086,footwear,accessories,0.9960453,accessories,gold,gold,0.83536524,gold
+55996,personal care,personal care,0.9995425,personal care,purple,brown,0.44434878,UNDETERMINED
+41906,personal care,personal care,0.99919015,personal care,pink,orange,0.32558513,UNDETERMINED
+25288,accessories,accessories,0.9991848,accessories,blue,green,0.87148917,green
+52316,accessories,accessories,0.8772053,accessories,purple,green,0.6887682,green
+46134,accessories,accessories,0.9999957,accessories,pink,red,0.53131765,UNDETERMINED
+59044,footwear,footwear,0.99980706,footwear,black,gold,0.4930273,UNDETERMINED
+34273,apparel,apparel,0.9992291,apparel,green,white,0.43174964,UNDETERMINED
+9431,footwear,footwear,0.9999497,footwear,grey_silver,brown,0.55681455,UNDETERMINED
+59710,apparel,apparel,0.95351624,apparel,orange,beige_nude,0.46987343,UNDETERMINED
+11369,apparel,apparel,0.9999702,apparel,pink,purple,0.53921616,UNDETERMINED
+23609,personal care,personal care,0.9999933,personal care,white,grey_silver,0.5015004,UNDETERMINED
+55638,footwear,footwear,0.9997944,footwear,grey_silver,gold,0.40281153,UNDETERMINED
+31315,apparel,apparel,0.9935409,apparel,brown,beige_nude,0.72632885,beige_nude
+11632,apparel,apparel,0.99998283,apparel,black,grey_silver,0.6433375,grey_silver
+22248,footwear,footwear,0.99993396,footwear,green,brown,0.4649231,UNDETERMINED
+58972,personal care,personal care,0.9998859,personal care,red,pink,0.4668687,UNDETERMINED
+43969,personal care,personal care,0.9975061,personal care,black,pink,0.44444886,UNDETERMINED
+6230,apparel,apparel,0.99673307,apparel,pink,white,0.78346133,white
+7117,accessories,accessories,0.99845076,accessories,grey_silver,black,0.7063265,black
+18324,apparel,apparel,0.99888533,apparel,blue,purple,0.46235982,UNDETERMINED
+24709,footwear,footwear,0.9999863,footwear,green,brown,0.48840997,UNDETERMINED
+59609,apparel,apparel,0.9446638,apparel,green,brown,0.45135298,UNDETERMINED
+28254,personal care,personal care,0.9994313,personal care,green,black,0.6174785,black
+20221,apparel,apparel,0.99999976,apparel,black,grey_silver,0.9540599,grey_silver
+53449,footwear,footwear,0.9993957,footwear,white,blue,0.78915536,blue
+36786,accessories,accessories,0.9934935,accessories,blue,black,0.46828267,UNDETERMINED
+50148,footwear,footwear,0.9980567,footwear,black,brown,0.4515102,UNDETERMINED
+19881,footwear,footwear,0.9999968,footwear,blue,green,0.83777076,green
+50881,apparel,apparel,0.7857039,apparel,black,green,0.40630245,UNDETERMINED
+51397,apparel,apparel,0.9999833,apparel,white,blue,0.9048885,blue
+10837,apparel,apparel,0.99999595,apparel,pink,purple,0.7388769,purple
+22495,footwear,footwear,0.9999646,footwear,white,grey_silver,0.70847255,grey_silver
+5391,footwear,footwear,0.9999999,footwear,blue,white,0.4052861,UNDETERMINED
+39140,apparel,accessories,0.44690385,accessories,black,brown,0.3646995,UNDETERMINED
+52855,accessories,accessories,0.9991967,accessories,green,gold,0.49568635,UNDETERMINED
+42839,accessories,accessories,0.9996997,accessories,brown,beige_nude,0.6145107,beige_nude
+35016,accessories,accessories,0.8237191,accessories,red,beige_nude,0.3867916,UNDETERMINED
+43154,accessories,accessories,0.85614717,accessories,purple,black,0.4013503,UNDETERMINED
+47611,footwear,footwear,0.99353,footwear,white,gold,0.5024341,UNDETERMINED
+38166,accessories,accessories,0.98376936,accessories,white,brown,0.8756384,brown
+42546,apparel,apparel,0.9999114,apparel,red,brown,0.42280728,UNDETERMINED
+58446,accessories,apparel,0.91929203,apparel,white,beige_nude,0.57268393,UNDETERMINED
+56104,personal care,personal care,0.99990606,personal care,red,brown,0.7207501,brown
+55264,personal care,personal care,0.9998882,personal care,purple,brown,0.26260856,UNDETERMINED
+56769,apparel,apparel,0.99998975,apparel,blue,purple,0.5387162,UNDETERMINED
+57400,apparel,apparel,0.9001112,apparel,gold,beige_nude,0.52429265,UNDETERMINED
+9673,apparel,apparel,0.9999999,apparel,blue,black,0.47780308,UNDETERMINED
+21881,apparel,apparel,0.99813855,apparel,purple,blue,0.69438857,blue
+40001,accessories,accessories,0.9741319,accessories,black,gold,0.36261195,UNDETERMINED
+22753,apparel,apparel,0.99434435,apparel,white,blue,0.6276398,blue
+51621,accessories,accessories,0.98208964,accessories,white,grey_silver,0.6037286,grey_silver
+40766,accessories,accessories,0.9999373,accessories,blue,grey_silver,0.4348792,UNDETERMINED
+6419,footwear,footwear,0.9999995,footwear,black,red,0.4551809,UNDETERMINED
+51923,accessories,accessories,0.9976037,accessories,pink,brown,0.31523895,UNDETERMINED
+7348,apparel,apparel,0.9999999,apparel,blue,black,0.6548623,black
+10436,apparel,apparel,0.99994564,apparel,pink,red,0.4050591,UNDETERMINED
+8259,accessories,accessories,0.99978167,accessories,black,blue,0.86473686,blue
+56537,personal care,personal care,0.9997285,personal care,pink,brown,0.36626238,UNDETERMINED
+2251,footwear,footwear,0.9998647,footwear,brown,grey_silver,0.30881533,UNDETERMINED
+50891,apparel,apparel,0.9860698,apparel,green,gold,0.40479368,UNDETERMINED
+57856,footwear,footwear,0.99978,footwear,yellow,gold,0.60225475,gold
+16358,apparel,apparel,0.99977034,apparel,white,grey_silver,0.35452923,UNDETERMINED
+19659,apparel,apparel,0.99991834,apparel,green,grey_silver,0.4659099,UNDETERMINED
+25218,accessories,accessories,0.9966414,accessories,pink,black,0.26146346,UNDETERMINED
+5399,footwear,footwear,0.99999475,footwear,white,black,0.55917716,UNDETERMINED
+48365,apparel,apparel,0.999879,apparel,blue,grey_silver,0.5964227,UNDETERMINED
+14858,accessories,accessories,0.9998797,accessories,red,brown,0.86733687,brown
+4630,footwear,footwear,0.9999186,footwear,black,blue,0.6456036,blue
+14515,apparel,apparel,0.9999902,apparel,pink,white,0.39210257,UNDETERMINED
+16303,apparel,apparel,0.9999685,apparel,blue,black,0.46964282,UNDETERMINED
+52028,apparel,apparel,0.9926972,apparel,brown,beige_nude,0.62329435,beige_nude
+14447,footwear,footwear,0.999795,footwear,red,orange,0.6381736,orange
+17654,footwear,footwear,0.9999684,footwear,beige_nude,gold,0.6303224,gold
+48195,accessories,accessories,0.97131956,accessories,black,brown,0.5237353,UNDETERMINED
+10217,accessories,accessories,0.9991654,accessories,pink,orange,0.40625042,UNDETERMINED
+12660,apparel,apparel,0.99868613,apparel,pink,gold,0.6085751,gold
+3522,apparel,apparel,0.86467534,apparel,black,brown,0.5625434,UNDETERMINED
+7524,apparel,apparel,0.9997603,apparel,grey_silver,white,0.96300846,white
+53760,apparel,apparel,0.99993086,apparel,blue,white,0.3294937,UNDETERMINED
+30228,apparel,apparel,0.9992816,apparel,black,grey_silver,0.4759328,UNDETERMINED
+27833,accessories,accessories,0.99790907,accessories,black,brown,0.91966206,brown
+14621,apparel,apparel,0.9973085,apparel,white,grey_silver,0.5689319,UNDETERMINED
+57953,apparel,apparel,0.95490384,apparel,purple,gold,0.49966288,UNDETERMINED
+30771,apparel,apparel,0.99740124,apparel,brown,red,0.55881804,UNDETERMINED
+22963,footwear,footwear,0.9999962,footwear,blue,red,0.58409363,UNDETERMINED
+11882,footwear,footwear,0.9999622,footwear,black,brown,0.55763775,UNDETERMINED
+22657,accessories,accessories,0.9998387,accessories,black,blue,0.6550934,blue
+6443,footwear,footwear,0.9999815,footwear,black,gold,0.55658746,UNDETERMINED
+13955,apparel,apparel,0.99966896,apparel,white,beige_nude,0.4151285,UNDETERMINED
+19829,apparel,apparel,0.9999361,apparel,brown,black,0.36083376,UNDETERMINED
+5115,apparel,apparel,0.9999273,apparel,grey_silver,purple,0.86877555,purple
+6793,apparel,apparel,0.9985827,apparel,brown,beige_nude,0.3806066,UNDETERMINED
+12496,apparel,apparel,0.99942696,apparel,grey_silver,white,0.77320695,white
+44801,apparel,apparel,0.997159,apparel,grey_silver,white,0.4390815,UNDETERMINED
+59924,apparel,apparel,0.9999949,apparel,purple,white,0.47625837,UNDETERMINED
+53150,footwear,footwear,0.9991447,footwear,green,gold,0.5019175,UNDETERMINED
+57824,apparel,apparel,0.99994373,apparel,green,blue,0.7674942,blue
+40436,apparel,apparel,0.9999212,apparel,black,grey_silver,0.6659676,grey_silver
+44207,footwear,accessories,0.8823225,accessories,white,gold,0.48969498,UNDETERMINED
+48470,apparel,apparel,0.9999945,apparel,blue,black,0.393963,UNDETERMINED
+14071,apparel,apparel,0.9999951,apparel,grey_silver,black,0.7955018,black
+16801,apparel,apparel,0.99999857,apparel,green,grey_silver,0.4689816,UNDETERMINED
+42830,other,accessories,0.95861983,accessories,black,black,0.943672,black
+34444,apparel,apparel,1.0,apparel,orange,pink,0.6743885,pink
+18367,apparel,apparel,0.99991417,apparel,grey_silver,white,0.75811046,white
+44386,personal care,personal care,0.99997723,personal care,green,white,0.46567556,UNDETERMINED
+2196,footwear,apparel,0.57290953,apparel,white,red,0.19791256,UNDETERMINED
+40669,apparel,apparel,0.9999176,apparel,blue,black,0.5093912,UNDETERMINED
+46727,personal care,personal care,0.9991906,personal care,black,green,0.79440284,green
+58890,accessories,other,0.51363736,other,red,red,0.98315144,red
+11930,footwear,footwear,0.9999908,footwear,black,grey_silver,0.7096984,grey_silver
+1977,apparel,apparel,0.9799065,apparel,grey_silver,black,0.40231055,UNDETERMINED
+52827,accessories,accessories,0.9998586,accessories,white,gold,0.30228472,UNDETERMINED
+4163,footwear,footwear,0.99999666,footwear,yellow,grey_silver,0.8692451,grey_silver
+45623,footwear,footwear,0.9997242,footwear,brown,green,0.4226158,UNDETERMINED
+55410,personal care,personal care,0.99999905,personal care,brown,red,0.23195384,UNDETERMINED
+5322,footwear,footwear,0.9992933,footwear,black,white,0.67534184,white
+29490,accessories,accessories,0.8667472,accessories,grey_silver,white,0.61409336,white
+6619,footwear,footwear,0.9999949,footwear,white,blue,0.4256701,UNDETERMINED
+19514,accessories,accessories,0.99674845,accessories,black,brown,0.50798887,UNDETERMINED
+21183,footwear,footwear,0.9999943,footwear,blue,green,0.82640815,green
+7543,apparel,apparel,0.9791453,apparel,black,blue,0.44422317,UNDETERMINED
+6735,footwear,footwear,0.9998041,footwear,black,blue,0.6065293,blue
+58129,accessories,accessories,0.9999889,accessories,grey_silver,gold,0.7641753,gold
+18899,apparel,apparel,0.9853216,apparel,red,pink,0.2882062,UNDETERMINED
+2171,apparel,apparel,0.98259485,apparel,brown,white,0.5057284,UNDETERMINED
+28335,accessories,accessories,0.97855526,accessories,black,gold,0.7075578,gold
+52307,accessories,accessories,0.99909294,accessories,black,grey_silver,0.5348801,UNDETERMINED
+30926,apparel,apparel,0.97668606,apparel,blue,red,0.35009053,UNDETERMINED
+2267,apparel,apparel,0.9997235,apparel,pink,orange,0.6376554,orange
+40744,accessories,accessories,0.99983287,accessories,blue,green,0.38383585,UNDETERMINED
+51913,accessories,accessories,0.9864514,accessories,white,grey_silver,0.7971164,grey_silver
+28780,apparel,apparel,0.99998486,apparel,white,pink,0.49057755,UNDETERMINED
+13984,footwear,footwear,0.99997544,footwear,black,grey_silver,0.5062023,UNDETERMINED
+21982,accessories,accessories,0.56281364,accessories,gold,beige_nude,0.5166927,UNDETERMINED
+8331,apparel,apparel,0.99999344,apparel,white,blue,0.5787217,UNDETERMINED
+26203,personal care,personal care,0.9999931,personal care,grey_silver,blue,0.5171241,UNDETERMINED
+56173,personal care,personal care,0.99991477,personal care,green,brown,0.32805738,UNDETERMINED
+59653,apparel,apparel,0.99626106,apparel,green,gold,0.57027876,UNDETERMINED
+22024,apparel,apparel,0.99993825,apparel,red,pink,0.53551733,UNDETERMINED
+56440,personal care,personal care,0.99990726,personal care,red,brown,0.5856944,UNDETERMINED
+52691,accessories,accessories,0.9790852,accessories,brown,grey_silver,0.66425574,grey_silver
+49835,footwear,footwear,0.9928421,footwear,white,grey_silver,0.4741906,UNDETERMINED
+29677,apparel,apparel,0.9998596,apparel,green,brown,0.46585613,UNDETERMINED
+44092,personal care,personal care,0.999757,personal care,orange,gold,0.39601514,UNDETERMINED
+59626,apparel,apparel,0.9548138,apparel,green,gold,0.5678407,UNDETERMINED
+42222,apparel,apparel,0.99995434,apparel,grey_silver,blue,0.69110745,blue
+9924,accessories,accessories,0.999982,accessories,black,blue,0.65954673,blue
+37165,apparel,apparel,0.9998894,apparel,orange,pink,0.48684585,UNDETERMINED
+12739,accessories,accessories,0.9977397,accessories,pink,purple,0.861876,purple
+54578,apparel,apparel,0.99459213,apparel,black,red,0.48118082,UNDETERMINED
+5067,accessories,accessories,0.6395246,accessories,orange,black,0.76247704,black
+29738,accessories,accessories,0.9997234,accessories,blue,green,0.759631,green
+8765,footwear,accessories,0.46704733,accessories,black,black,0.93432415,black
+19133,footwear,footwear,0.99999726,footwear,grey_silver,blue,0.7823557,blue
+59675,footwear,footwear,0.9997342,footwear,black,blue,0.64192677,blue
+17898,apparel,apparel,0.9960161,apparel,grey_silver,black,0.766012,black
+46921,personal care,personal care,0.99953866,personal care,yellow,gold,0.39678696,UNDETERMINED
+45990,apparel,apparel,0.99413,apparel,pink,red,0.40705264,UNDETERMINED
+11645,accessories,accessories,0.88909984,accessories,black,blue,0.6608342,blue
+53786,apparel,apparel,0.99994063,apparel,blue,black,0.93665665,black
+19103,apparel,apparel,0.9984199,apparel,beige_nude,white,0.32781,UNDETERMINED
+21313,accessories,accessories,0.99979204,accessories,black,purple,0.42884335,UNDETERMINED
+13713,apparel,apparel,0.99999976,apparel,grey_silver,black,0.8929115,black
+15247,footwear,footwear,0.9999981,footwear,black,grey_silver,0.41540393,UNDETERMINED
+39543,apparel,apparel,1.0,apparel,red,pink,0.73391813,pink
+44627,apparel,apparel,0.9999734,apparel,grey_silver,black,0.5149538,UNDETERMINED
+55285,personal care,accessories,0.9340541,accessories,gold,pink,0.32799962,UNDETERMINED
+56512,personal care,personal care,0.99979216,personal care,purple,pink,0.4277621,UNDETERMINED
+40305,footwear,footwear,0.9999726,footwear,brown,orange,0.37822527,UNDETERMINED
+8901,apparel,apparel,0.99999964,apparel,grey_silver,black,0.5752022,UNDETERMINED
+26166,apparel,apparel,0.99987316,apparel,black,brown,0.5484043,UNDETERMINED
+18684,apparel,apparel,0.9887245,apparel,brown,green,0.45822796,UNDETERMINED
+21291,accessories,accessories,0.9940806,accessories,gold,pink,0.5948446,UNDETERMINED
+33126,footwear,footwear,0.999913,footwear,gold,brown,0.66291445,brown
+21335,accessories,accessories,0.99618965,accessories,black,grey_silver,0.6480769,grey_silver
+44956,personal care,personal care,0.99996734,personal care,black,blue,0.5740279,UNDETERMINED
+49164,personal care,personal care,0.9991493,personal care,white,beige_nude,0.17432135,UNDETERMINED
+50474,apparel,apparel,0.9999993,apparel,grey_silver,black,0.5189611,UNDETERMINED
+59901,accessories,apparel,0.9898275,apparel,grey_silver,pink,0.33067453,UNDETERMINED
+8680,accessories,accessories,0.9964553,accessories,brown,purple,0.260548,UNDETERMINED
+20039,apparel,apparel,0.99999607,apparel,green,brown,0.5760117,UNDETERMINED
+45008,accessories,accessories,0.9938981,accessories,grey_silver,black,0.42317042,UNDETERMINED
+47256,apparel,apparel,0.99997413,apparel,black,blue,0.9976472,blue
+54228,footwear,footwear,0.9999099,footwear,black,red,0.5697171,UNDETERMINED
+48498,apparel,apparel,0.9999027,apparel,grey_silver,blue,0.9302863,blue
+44135,personal care,personal care,0.9988506,personal care,grey_silver,white,0.51009107,UNDETERMINED
+20149,apparel,apparel,0.9999939,apparel,green,blue,0.7235822,blue
+20109,apparel,apparel,0.9996792,apparel,white,beige_nude,0.3314626,UNDETERMINED
+17845,footwear,footwear,0.9994056,footwear,white,grey_silver,0.3608284,UNDETERMINED
+53894,accessories,accessories,0.9488813,accessories,beige_nude,white,0.62919396,white
+55319,personal care,personal care,0.9973456,personal care,white,yellow,0.581833,UNDETERMINED
+55814,apparel,apparel,0.9990822,apparel,purple,white,0.35778823,UNDETERMINED
+6813,footwear,footwear,0.9999927,footwear,grey_silver,brown,0.6867758,brown
+11523,apparel,apparel,0.9999994,apparel,green,black,0.99631554,black
+14437,footwear,footwear,0.9995548,footwear,grey_silver,gold,0.34668025,UNDETERMINED
+55842,personal care,personal care,0.98552763,personal care,red,purple,0.6518897,purple
+58174,accessories,personal care,0.9021982,personal care,white,beige_nude,0.7483705,beige_nude
+46780,personal care,personal care,0.99980813,personal care,grey_silver,white,0.26007912,UNDETERMINED
+28782,apparel,apparel,0.9998098,apparel,orange,pink,0.769715,pink
+21926,apparel,apparel,0.994478,apparel,blue,gold,0.5457015,UNDETERMINED
+52854,accessories,accessories,0.9994363,accessories,green,gold,0.5600262,UNDETERMINED
+31728,accessories,accessories,0.99004376,accessories,purple,red,0.69078267,red
+10307,footwear,footwear,0.8199179,footwear,grey_silver,brown,0.39562348,UNDETERMINED
+55124,personal care,personal care,0.9998714,personal care,orange,pink,0.91615254,pink
+53826,apparel,apparel,0.9999995,apparel,brown,yellow,0.39927006,UNDETERMINED
+43806,accessories,accessories,0.9999933,accessories,white,gold,0.71758765,gold
+7571,apparel,apparel,0.9999919,apparel,white,red,0.8702855,red
+48508,apparel,apparel,0.99448484,apparel,blue,grey_silver,0.4631613,UNDETERMINED
+47028,apparel,apparel,0.92901057,apparel,blue,gold,0.37292507,UNDETERMINED
+50606,apparel,apparel,0.9999995,apparel,black,blue,0.81430566,blue
+34313,accessories,accessories,0.9624652,accessories,pink,blue,0.6519053,blue
+16416,apparel,apparel,0.999998,apparel,grey_silver,black,0.4361778,UNDETERMINED
+57867,personal care,personal care,0.99986935,personal care,yellow,white,0.2925488,UNDETERMINED
+45561,apparel,apparel,0.99982613,apparel,pink,white,0.85307497,white
+46323,footwear,footwear,0.99986994,footwear,black,brown,0.5300751,UNDETERMINED
+32767,apparel,apparel,0.9998969,apparel,white,blue,0.43719348,UNDETERMINED
+19355,apparel,apparel,0.999998,apparel,blue,white,0.46928167,UNDETERMINED
+17727,apparel,accessories,0.7479111,accessories,blue,blue,0.9666498,blue
+28315,footwear,footwear,0.9999993,footwear,grey_silver,black,0.32590616,UNDETERMINED
+3467,footwear,footwear,0.9999144,footwear,white,grey_silver,0.8149956,grey_silver
+6675,footwear,footwear,0.99999595,footwear,white,grey_silver,0.66945195,grey_silver
+38841,apparel,apparel,0.9998431,apparel,brown,black,0.7624294,black
+54703,apparel,apparel,0.87139297,apparel,black,pink,0.45075992,UNDETERMINED
+22246,footwear,footwear,0.9999999,footwear,green,black,0.5988963,UNDETERMINED
+50319,accessories,accessories,0.76423466,accessories,red,brown,0.5848227,UNDETERMINED
+11623,apparel,apparel,0.9999825,apparel,blue,grey_silver,0.85924685,grey_silver
+55397,personal care,personal care,0.9999747,personal care,black,brown,0.24222553,UNDETERMINED
+40769,accessories,accessories,0.9999528,accessories,white,grey_silver,0.89738214,grey_silver
+21527,accessories,accessories,0.99873227,accessories,white,grey_silver,0.698242,grey_silver
+58611,accessories,accessories,0.99957675,accessories,black,grey_silver,0.5828429,UNDETERMINED
+11965,footwear,footwear,0.9999882,footwear,black,brown,0.38985768,UNDETERMINED
+33021,apparel,apparel,0.9802586,apparel,white,beige_nude,0.4128344,UNDETERMINED
+20631,apparel,apparel,0.9999788,apparel,green,grey_silver,0.56842595,UNDETERMINED
+14855,accessories,accessories,0.9996927,accessories,red,brown,0.9497155,brown
+8694,accessories,accessories,0.9744392,accessories,grey_silver,red,0.3209896,UNDETERMINED
+59010,footwear,footwear,0.9998708,footwear,blue,black,0.9226991,black
+13523,apparel,apparel,0.99924964,apparel,pink,beige_nude,0.20586376,UNDETERMINED
+57859,personal care,personal care,0.99983,personal care,pink,white,0.3632092,UNDETERMINED
+5360,footwear,footwear,0.9999999,footwear,grey_silver,blue,0.35937607,UNDETERMINED
+53021,apparel,apparel,0.9690638,apparel,beige_nude,yellow,0.27292183,UNDETERMINED
+56704,apparel,apparel,0.99999964,apparel,brown,red,0.8286083,red
+58589,accessories,accessories,0.9982633,accessories,orange,red,0.52650183,UNDETERMINED
+6872,apparel,apparel,0.963419,apparel,black,beige_nude,0.4309631,UNDETERMINED
+16345,apparel,apparel,0.9994331,apparel,pink,purple,0.6244041,purple
+46777,personal care,personal care,0.99995315,personal care,blue,beige_nude,0.5307832,UNDETERMINED
+51377,apparel,apparel,0.9999168,apparel,green,brown,0.48237863,UNDETERMINED
+27693,accessories,accessories,0.99920446,accessories,red,purple,0.3810706,UNDETERMINED
+39479,apparel,apparel,0.9999529,apparel,brown,gold,0.47822976,UNDETERMINED
+43152,accessories,accessories,0.9973531,accessories,black,grey_silver,0.5005138,UNDETERMINED
+27281,apparel,apparel,0.9993957,apparel,brown,beige_nude,0.4451456,UNDETERMINED
+17974,footwear,footwear,0.99998856,footwear,black,blue,0.5085917,UNDETERMINED
+16991,apparel,apparel,0.99993086,apparel,white,blue,0.71344656,blue
+31252,apparel,apparel,0.98590183,apparel,green,beige_nude,0.50519097,UNDETERMINED
+33909,accessories,accessories,0.9038378,accessories,gold,white,0.24853477,UNDETERMINED
+56685,apparel,apparel,0.928847,apparel,black,brown,0.6814756,brown
+46253,apparel,apparel,0.99347806,apparel,white,gold,0.45325658,UNDETERMINED
+18809,accessories,accessories,0.9994461,accessories,green,brown,0.58375186,UNDETERMINED
+6141,footwear,footwear,0.999974,footwear,green,black,0.6707972,black
+18278,apparel,apparel,0.979278,apparel,blue,green,0.48740932,UNDETERMINED
+52585,accessories,accessories,0.9139822,accessories,green,white,0.55423874,UNDETERMINED
+11874,footwear,footwear,0.9999968,footwear,black,brown,0.9145379,brown
+56908,footwear,footwear,0.9969362,footwear,blue,black,0.41894656,UNDETERMINED
+56224,apparel,apparel,0.9991289,apparel,grey_silver,black,0.39491943,UNDETERMINED
+8483,apparel,apparel,0.99999774,apparel,blue,white,0.43388045,UNDETERMINED
+34575,apparel,apparel,0.9994035,apparel,white,beige_nude,0.6727749,beige_nude
+16012,accessories,accessories,0.9862394,accessories,white,grey_silver,0.36855477,UNDETERMINED
+42738,footwear,footwear,0.9998858,footwear,gold,brown,0.5072343,UNDETERMINED
+16955,accessories,accessories,0.9529449,accessories,black,grey_silver,0.46522662,UNDETERMINED
+10208,accessories,accessories,0.9997248,accessories,blue,purple,0.6898378,purple
+2877,footwear,footwear,0.9999857,footwear,brown,gold,0.49029556,UNDETERMINED
+46947,personal care,personal care,0.99553394,personal care,purple,grey_silver,0.8327951,grey_silver
+56366,personal care,personal care,0.99999523,personal care,green,white,0.33016652,UNDETERMINED
+5921,footwear,footwear,0.9969164,footwear,white,grey_silver,0.8455917,grey_silver
+25693,apparel,apparel,0.99995303,apparel,pink,purple,0.70714766,purple
+46491,accessories,accessories,0.99977714,accessories,blue,gold,0.5787236,UNDETERMINED
+22820,footwear,footwear,0.99972814,footwear,green,brown,0.7415684,brown
+44385,personal care,personal care,0.99998343,personal care,white,blue,0.6073838,blue
+21236,apparel,apparel,0.9999516,apparel,blue,grey_silver,0.34888,UNDETERMINED
+22454,apparel,apparel,0.96468115,apparel,red,white,0.3883157,UNDETERMINED
+34304,accessories,accessories,0.5883617,accessories,white,green,0.5864717,UNDETERMINED
+47264,apparel,apparel,0.9999988,apparel,white,grey_silver,0.869459,grey_silver
+37567,apparel,apparel,0.959736,apparel,green,yellow,0.408666,UNDETERMINED
+33441,accessories,accessories,0.99992704,accessories,purple,brown,0.5754013,UNDETERMINED
+39492,accessories,accessories,0.99954456,accessories,beige_nude,gold,0.4425606,UNDETERMINED
+26207,personal care,personal care,0.99986947,personal care,pink,red,0.7224739,red
+46306,accessories,accessories,0.99973243,accessories,grey_silver,brown,0.93443686,brown
+6464,footwear,footwear,0.9999877,footwear,red,blue,0.3237577,UNDETERMINED
+3312,footwear,footwear,0.9999901,footwear,black,grey_silver,0.4536757,UNDETERMINED
+33120,footwear,footwear,0.9883394,footwear,grey_silver,black,0.70586973,black
+30721,apparel,apparel,0.9791029,apparel,green,beige_nude,0.55953693,UNDETERMINED
+23461,accessories,accessories,0.99745756,accessories,black,grey_silver,0.5768008,UNDETERMINED
+42684,apparel,apparel,0.9986236,apparel,white,blue,0.6703285,blue
+3081,apparel,apparel,0.9980191,apparel,grey_silver,white,0.42731684,UNDETERMINED
+29137,accessories,accessories,0.96563494,accessories,pink,red,0.18957327,UNDETERMINED
+30322,apparel,apparel,0.9999963,apparel,blue,grey_silver,0.5606764,UNDETERMINED
+36468,footwear,footwear,0.999951,footwear,black,beige_nude,0.33924252,UNDETERMINED
+56542,personal care,personal care,0.9999261,personal care,black,brown,0.2804574,UNDETERMINED
+37731,apparel,apparel,0.9980015,apparel,white,blue,0.8219035,blue
+39804,apparel,apparel,0.99987686,apparel,green,black,0.52040887,UNDETERMINED
+44649,apparel,apparel,0.9914016,apparel,white,beige_nude,0.5497047,UNDETERMINED
+45810,footwear,footwear,0.96627575,footwear,grey_silver,brown,0.28695098,UNDETERMINED
+9871,apparel,apparel,0.9999995,apparel,green,blue,0.75387424,blue
+33118,footwear,footwear,0.9991015,footwear,gold,brown,0.8344163,brown
+21268,accessories,accessories,0.9965347,accessories,black,blue,0.581893,UNDETERMINED
+3366,footwear,footwear,0.9999318,footwear,white,grey_silver,0.5793804,UNDETERMINED
+7796,apparel,apparel,0.9999703,apparel,grey_silver,white,0.98154324,white
+6132,apparel,apparel,0.9996189,apparel,white,purple,0.5239974,UNDETERMINED
+19082,apparel,apparel,0.9891866,apparel,white,beige_nude,0.5135321,UNDETERMINED
+47677,apparel,apparel,0.9969201,apparel,black,brown,0.6282786,brown
+10431,apparel,apparel,0.9998411,apparel,grey_silver,beige_nude,0.2045982,UNDETERMINED
+25038,apparel,apparel,0.99999976,apparel,green,blue,0.79503644,blue
+9061,apparel,apparel,0.9999634,apparel,white,brown,0.35080546,UNDETERMINED
+39248,footwear,footwear,0.99994934,footwear,green,brown,0.7794858,brown
+44075,personal care,personal care,0.9999291,personal care,white,beige_nude,0.469765,UNDETERMINED
+6125,accessories,apparel,0.99982625,apparel,black,red,0.5902492,UNDETERMINED
+54119,footwear,footwear,0.99930453,footwear,brown,gold,0.7305973,gold
+19964,apparel,apparel,0.9999665,apparel,grey_silver,white,0.43172142,UNDETERMINED
+17540,apparel,apparel,0.99975365,apparel,black,white,0.68114614,white
+26182,accessories,footwear,0.9998629,footwear,beige_nude,brown,0.9308525,brown
+50502,apparel,apparel,0.99999404,apparel,grey_silver,red,0.59011143,UNDETERMINED
+39031,other,accessories,0.9504396,accessories,white,white,0.6546862,white
+58898,accessories,accessories,0.9904084,accessories,grey_silver,black,0.4414846,UNDETERMINED
+2313,apparel,apparel,0.9900712,apparel,white,green,0.79694206,green
+31985,footwear,footwear,0.99997175,footwear,green,brown,0.517902,UNDETERMINED
+32400,apparel,apparel,0.99999416,apparel,pink,white,0.5478597,UNDETERMINED
+7128,apparel,apparel,0.99995136,apparel,black,blue,0.5611142,UNDETERMINED
+12848,apparel,apparel,0.81882155,apparel,blue,purple,0.83418244,purple
+16530,apparel,apparel,0.99999166,apparel,red,purple,0.76145065,purple
+54804,accessories,accessories,0.99968874,accessories,blue,grey_silver,0.57676625,UNDETERMINED
+31726,accessories,accessories,0.96792644,accessories,grey_silver,red,0.5264671,UNDETERMINED
+57772,personal care,personal care,0.99994767,personal care,yellow,beige_nude,0.24023439,UNDETERMINED
+30895,apparel,apparel,0.97355396,apparel,white,beige_nude,0.6458521,beige_nude
+31408,apparel,apparel,0.9999962,apparel,black,blue,0.6272703,blue
+3251,footwear,footwear,0.99999976,footwear,white,red,0.99416107,red
+4561,footwear,footwear,0.9999924,footwear,white,blue,0.7471299,blue
+1558,accessories,personal care,0.89248097,personal care,blue,blue,0.95458204,blue
+8677,accessories,accessories,0.975776,accessories,green,gold,0.35517192,UNDETERMINED
+18740,apparel,apparel,0.99967873,apparel,green,black,0.56656647,UNDETERMINED
+12976,footwear,footwear,0.99997854,footwear,white,grey_silver,0.6755054,grey_silver
+55321,personal care,personal care,0.9990283,personal care,white,gold,0.3236411,UNDETERMINED
+49232,accessories,accessories,0.99964154,accessories,black,blue,0.3455559,UNDETERMINED
+14062,apparel,apparel,0.9999585,apparel,grey_silver,purple,0.28591058,UNDETERMINED
+43475,footwear,footwear,0.99993086,footwear,green,brown,0.47577053,UNDETERMINED
+48202,accessories,accessories,0.99477553,accessories,blue,grey_silver,0.6604034,grey_silver
+58293,accessories,accessories,0.99686843,accessories,black,blue,0.32902214,UNDETERMINED
+33725,accessories,accessories,0.99232954,accessories,orange,red,0.21048225,UNDETERMINED
+56736,apparel,apparel,0.9999795,apparel,green,blue,0.973973,blue
+37518,accessories,accessories,0.9914068,accessories,blue,white,0.6467912,white
+35982,apparel,apparel,0.99993885,apparel,grey_silver,white,0.6254935,white
+35080,accessories,accessories,0.9046388,accessories,blue,black,0.50356,UNDETERMINED
+34192,apparel,apparel,0.9999114,apparel,red,blue,0.519483,UNDETERMINED
+6870,apparel,apparel,0.9998374,apparel,pink,orange,0.5255554,UNDETERMINED
+52383,apparel,apparel,0.9979784,apparel,white,pink,0.48153332,UNDETERMINED
+22665,accessories,accessories,0.9935855,accessories,green,grey_silver,0.53413594,UNDETERMINED
+45385,footwear,footwear,0.999926,footwear,gold,brown,0.65978765,brown
+36930,personal care,personal care,0.9986437,personal care,grey_silver,white,0.4554678,UNDETERMINED
+46786,personal care,personal care,0.9999504,personal care,white,orange,0.19906434,UNDETERMINED
+38189,accessories,accessories,0.9505026,accessories,black,grey_silver,0.4800442,UNDETERMINED
+12082,apparel,apparel,0.99562067,apparel,purple,blue,0.8487546,blue
+20971,accessories,accessories,0.99956685,accessories,green,beige_nude,0.3260037,UNDETERMINED
+14771,apparel,apparel,0.99922013,apparel,blue,grey_silver,0.26586565,UNDETERMINED
+51462,apparel,apparel,0.99999356,apparel,brown,black,0.7308284,black
+44240,footwear,footwear,0.99985564,footwear,blue,black,0.81447136,black
+14340,footwear,footwear,0.9998859,footwear,pink,red,0.87836426,red
+54712,apparel,apparel,0.99820447,apparel,black,blue,0.36022702,UNDETERMINED
+13228,apparel,apparel,0.9999496,apparel,blue,black,0.5665739,UNDETERMINED
+11872,footwear,footwear,0.9999449,footwear,black,brown,0.7057822,brown
+10384,accessories,accessories,0.79517114,accessories,purple,blue,0.64485306,blue
+36259,apparel,apparel,0.9999962,apparel,blue,black,0.48000985,UNDETERMINED
+57970,apparel,accessories,0.89804983,accessories,green,black,0.59524566,UNDETERMINED
+5193,apparel,apparel,0.9999925,apparel,blue,black,0.8574298,black
+46861,footwear,footwear,0.9998847,footwear,grey_silver,pink,0.7313996,pink
+34255,apparel,apparel,0.99999845,apparel,blue,black,0.53657323,UNDETERMINED
+41457,footwear,footwear,0.99986744,footwear,blue,black,0.59512615,UNDETERMINED
+30696,accessories,footwear,0.5786459,footwear,black,brown,0.4261457,UNDETERMINED
+23051,apparel,apparel,0.9983425,apparel,blue,purple,0.48926604,UNDETERMINED
+25487,footwear,footwear,0.9999981,footwear,white,grey_silver,0.56920785,UNDETERMINED
+18961,apparel,apparel,0.9998785,apparel,grey_silver,purple,0.7133805,purple
+51495,apparel,apparel,0.9999939,apparel,blue,black,0.70440304,black
+5505,accessories,accessories,0.9957783,accessories,grey_silver,green,0.2956215,UNDETERMINED
+46459,accessories,accessories,0.9778737,accessories,white,grey_silver,0.5695222,UNDETERMINED
+50438,apparel,apparel,0.9999995,apparel,grey_silver,black,0.74964327,black
+21470,footwear,footwear,0.9999964,footwear,grey_silver,purple,0.46775678,UNDETERMINED
+19316,accessories,accessories,0.997869,accessories,grey_silver,blue,0.87819654,blue
+46159,accessories,accessories,0.9447006,accessories,blue,gold,0.62911695,gold
+43402,accessories,accessories,0.99372935,accessories,black,white,0.40807307,UNDETERMINED
+11968,footwear,footwear,0.9999914,footwear,black,brown,0.5991643,UNDETERMINED
+57192,apparel,apparel,0.99999714,apparel,blue,white,0.37140417,UNDETERMINED
+56425,personal care,personal care,0.9637844,personal care,purple,pink,0.77460575,pink
+54557,apparel,apparel,0.99626464,apparel,purple,white,0.40074873,UNDETERMINED
+52021,apparel,apparel,0.9812501,apparel,brown,black,0.61161035,black
+15248,footwear,footwear,0.99998844,footwear,black,blue,0.6953323,blue
+49327,accessories,accessories,0.9612275,accessories,white,grey_silver,0.39804167,UNDETERMINED
+54066,footwear,footwear,0.9999728,footwear,green,black,0.4318426,UNDETERMINED
+53818,apparel,apparel,0.99976605,apparel,pink,red,0.43013728,UNDETERMINED
+23752,accessories,accessories,0.97734344,accessories,pink,brown,0.27069405,UNDETERMINED
+42543,apparel,apparel,0.9986444,apparel,brown,red,0.6911888,red
+39164,apparel,apparel,0.66294605,apparel,beige_nude,green,0.20340508,UNDETERMINED
+45013,accessories,accessories,0.97774553,accessories,grey_silver,black,0.6772313,black
+5946,apparel,apparel,0.99940443,apparel,blue,red,0.26058328,UNDETERMINED
+56765,apparel,apparel,0.8658364,apparel,red,blue,0.5257618,UNDETERMINED
+30663,accessories,accessories,0.9903324,accessories,black,grey_silver,0.4799412,UNDETERMINED
+44814,apparel,apparel,0.9999217,apparel,red,pink,0.5233641,UNDETERMINED
+17618,apparel,personal care,0.5351571,personal care,black,black,0.5965041,UNDETERMINED
+50477,apparel,apparel,0.9999956,apparel,black,blue,0.9606766,blue
+49763,apparel,apparel,1.0,apparel,grey_silver,black,0.8448539,black
+48236,accessories,accessories,0.97299045,accessories,black,grey_silver,0.3753802,UNDETERMINED
+12015,apparel,apparel,0.999967,apparel,blue,white,0.552723,UNDETERMINED
+10799,apparel,apparel,0.99763954,apparel,blue,black,0.41253388,UNDETERMINED
+51447,apparel,apparel,0.99851984,apparel,grey_silver,black,0.5265028,UNDETERMINED
+25588,apparel,apparel,0.99156016,apparel,green,blue,0.3262719,UNDETERMINED
+25788,apparel,apparel,0.9815641,apparel,beige_nude,brown,0.326677,UNDETERMINED
+46775,personal care,personal care,0.99969864,personal care,brown,white,0.39591965,UNDETERMINED
+53379,footwear,footwear,0.99979144,footwear,black,blue,0.725704,blue
+56081,personal care,personal care,0.9999981,personal care,grey_silver,beige_nude,0.32317284,UNDETERMINED
+11696,apparel,apparel,0.99868804,apparel,yellow,white,0.3653606,UNDETERMINED
+37477,accessories,accessories,0.9518734,accessories,grey_silver,black,0.7858331,black
+7299,apparel,apparel,0.9999969,apparel,grey_silver,white,0.82432675,white
+21682,accessories,accessories,0.97567457,accessories,white,grey_silver,0.8105727,grey_silver
+33095,footwear,personal care,0.6136388,personal care,beige_nude,orange,0.30481857,UNDETERMINED
+39224,apparel,apparel,0.9945299,apparel,pink,white,0.2728203,UNDETERMINED
+3248,footwear,footwear,0.99999666,footwear,black,blue,0.9844914,blue
+33822,footwear,footwear,0.9999788,footwear,white,grey_silver,0.7982814,grey_silver
+23238,apparel,apparel,0.99526703,apparel,brown,beige_nude,0.6088946,beige_nude
+54883,accessories,accessories,0.99963474,accessories,white,gold,0.8090419,gold
+36143,footwear,footwear,0.9999461,footwear,grey_silver,pink,0.69576216,pink
+36702,personal care,personal care,0.99983346,personal care,blue,gold,0.46922722,UNDETERMINED
+10372,apparel,apparel,0.9998946,apparel,beige_nude,white,0.34475347,UNDETERMINED
+26929,apparel,apparel,0.99999905,apparel,grey_silver,blue,0.74586815,blue
+55306,accessories,accessories,0.73991346,accessories,pink,blue,0.6242779,blue
+24470,footwear,footwear,0.9993432,footwear,orange,brown,0.30305097,UNDETERMINED
+46954,personal care,personal care,0.90649945,personal care,black,gold,0.28050423,UNDETERMINED
+36225,footwear,footwear,0.9999883,footwear,green,black,0.36489952,UNDETERMINED
+47724,accessories,accessories,0.9999391,accessories,gold,brown,0.84915465,brown
+45677,personal care,personal care,0.99947685,personal care,white,brown,0.6986473,brown
+8227,accessories,accessories,0.9998447,accessories,blue,grey_silver,0.46758798,UNDETERMINED
+40530,accessories,accessories,0.98950803,accessories,grey_silver,gold,0.72277516,gold
+7954,apparel,apparel,0.99999654,apparel,blue,white,0.5649045,UNDETERMINED
+44821,footwear,footwear,0.9999976,footwear,blue,black,0.90530765,black
+21012,accessories,accessories,0.9992512,accessories,blue,brown,0.35286558,UNDETERMINED
+9395,footwear,footwear,0.9999999,footwear,black,grey_silver,0.48760924,UNDETERMINED
+34514,footwear,footwear,0.9998739,footwear,black,blue,0.9632084,blue
+53370,accessories,accessories,0.9874774,accessories,grey_silver,pink,0.99073833,pink
+4427,apparel,apparel,0.9999988,apparel,grey_silver,black,0.817753,black
+58544,accessories,accessories,0.98444563,accessories,brown,black,0.52366865,UNDETERMINED
+30893,apparel,apparel,0.9999316,apparel,white,blue,0.48952878,UNDETERMINED
+26853,personal care,personal care,0.99999595,personal care,grey_silver,green,0.38965467,UNDETERMINED
+9247,apparel,apparel,0.999741,apparel,white,brown,0.3994009,UNDETERMINED
+56339,accessories,accessories,0.9547189,accessories,grey_silver,white,0.5420242,UNDETERMINED
+3685,apparel,apparel,0.99999976,apparel,black,grey_silver,0.80437887,grey_silver
+31213,footwear,footwear,0.99998224,footwear,white,black,0.46169224,UNDETERMINED
+30941,apparel,apparel,0.9993349,apparel,brown,red,0.34496957,UNDETERMINED
+51666,accessories,accessories,0.8363851,accessories,grey_silver,gold,0.41393638,UNDETERMINED
+14739,apparel,apparel,0.9999938,apparel,white,grey_silver,0.3840535,UNDETERMINED
+47961,accessories,accessories,0.95828044,accessories,grey_silver,gold,0.49674922,UNDETERMINED
+45083,apparel,apparel,0.9999999,apparel,blue,grey_silver,0.7101759,grey_silver
+7895,apparel,apparel,0.99526125,apparel,green,black,0.42379922,UNDETERMINED
+34577,apparel,apparel,0.9227813,apparel,white,beige_nude,0.67931145,beige_nude
+57366,apparel,apparel,0.9569339,apparel,pink,white,0.26441652,UNDETERMINED
+6729,footwear,footwear,0.99973816,footwear,green,black,0.69950986,black
+13553,footwear,footwear,0.9999969,footwear,brown,gold,0.44991204,UNDETERMINED
+57759,personal care,personal care,0.9997433,personal care,white,yellow,0.20442836,UNDETERMINED
+47597,footwear,footwear,0.999923,footwear,beige_nude,gold,0.54419625,UNDETERMINED
+59357,apparel,apparel,0.99996126,apparel,pink,purple,0.3092424,UNDETERMINED
+56770,apparel,apparel,0.9999138,apparel,grey_silver,blue,0.87131464,blue
+52113,apparel,apparel,0.92441624,apparel,orange,yellow,0.6965107,yellow
+57774,personal care,personal care,0.99790037,personal care,white,gold,0.27965218,UNDETERMINED
+16883,accessories,accessories,0.97704303,accessories,black,grey_silver,0.59982145,UNDETERMINED
+12374,apparel,apparel,0.9994954,apparel,white,purple,0.21609326,UNDETERMINED
+55323,personal care,personal care,0.9984079,personal care,black,beige_nude,0.26537347,UNDETERMINED
+14040,apparel,apparel,0.9950352,apparel,yellow,beige_nude,0.34208205,UNDETERMINED
+53661,accessories,accessories,0.9940615,accessories,pink,red,0.61240435,red
+48338,accessories,accessories,0.99983716,accessories,grey_silver,gold,0.5507868,UNDETERMINED
+3601,apparel,accessories,0.95680547,accessories,blue,blue,0.94859976,blue
+48657,accessories,accessories,0.9986628,accessories,grey_silver,gold,0.6859549,gold
+28319,footwear,footwear,0.99999833,footwear,brown,black,0.90886545,black
+49266,accessories,accessories,0.9994392,accessories,blue,gold,0.28163987,UNDETERMINED
+52859,accessories,accessories,0.9999852,accessories,white,red,0.69808275,red
+17535,apparel,apparel,0.9999002,apparel,red,pink,0.3241939,UNDETERMINED
+13229,apparel,apparel,0.99995923,apparel,blue,black,0.6116604,black
+11895,footwear,footwear,0.9999981,footwear,black,brown,0.4739289,UNDETERMINED
+4112,footwear,footwear,0.9999813,footwear,green,brown,0.44430476,UNDETERMINED
+34638,footwear,footwear,0.9998938,footwear,grey_silver,white,0.5612237,UNDETERMINED
+46605,footwear,footwear,0.999879,footwear,beige_nude,gold,0.3020416,UNDETERMINED
+19071,apparel,apparel,0.999998,apparel,green,blue,0.65504897,blue
+59258,accessories,accessories,0.9993474,accessories,grey_silver,gold,0.8715829,gold
+7414,apparel,apparel,0.60685354,apparel,black,grey_silver,0.42927077,UNDETERMINED
+19889,accessories,accessories,0.9967282,accessories,green,black,0.4990363,UNDETERMINED
+4251,apparel,apparel,0.9999896,apparel,green,grey_silver,0.8776104,grey_silver
+33754,apparel,apparel,0.9993131,apparel,orange,pink,0.52811164,UNDETERMINED
+55800,apparel,apparel,0.99997437,apparel,white,blue,0.47587615,UNDETERMINED
+51665,accessories,accessories,0.93016154,accessories,brown,gold,0.8205538,gold
+33429,accessories,accessories,0.99713755,accessories,blue,green,0.5776993,UNDETERMINED
+11843,footwear,footwear,0.99998045,footwear,blue,grey_silver,0.416153,UNDETERMINED
+2634,footwear,footwear,0.9990343,footwear,beige_nude,gold,0.36334682,UNDETERMINED
+6137,footwear,footwear,0.9985274,footwear,blue,black,0.9806082,black
+41736,footwear,footwear,0.99991584,footwear,gold,beige_nude,0.4717053,UNDETERMINED
+49631,apparel,apparel,0.99948823,apparel,white,beige_nude,0.819493,beige_nude
+42881,accessories,accessories,0.99865,accessories,grey_silver,black,0.4116749,UNDETERMINED
+46918,personal care,personal care,0.999754,personal care,green,grey_silver,0.33764637,UNDETERMINED
+16839,accessories,accessories,0.9916054,accessories,blue,grey_silver,0.48169774,UNDETERMINED
+2188,apparel,accessories,0.9433756,accessories,black,black,0.5084756,UNDETERMINED
+58267,accessories,accessories,0.9997464,accessories,gold,brown,0.61595845,brown
+15920,accessories,accessories,0.9636204,accessories,black,grey_silver,0.50610846,UNDETERMINED
+55396,personal care,personal care,0.9995938,personal care,black,green,0.3892386,UNDETERMINED
+25700,apparel,apparel,0.9954814,apparel,purple,brown,0.5210816,UNDETERMINED
+29553,apparel,apparel,0.9999956,apparel,green,blue,0.53834254,UNDETERMINED
+5127,apparel,apparel,0.9991246,apparel,red,green,0.774512,green
+41905,personal care,personal care,0.9997273,personal care,orange,beige_nude,0.29197454,UNDETERMINED
+39477,apparel,apparel,0.9900316,apparel,brown,beige_nude,0.2753592,UNDETERMINED
+20505,accessories,personal care,0.6187118,personal care,beige_nude,beige_nude,0.72367615,beige_nude
+57459,accessories,accessories,0.98956746,accessories,red,pink,0.88055676,pink
+34914,apparel,apparel,0.9753686,apparel,green,beige_nude,0.33437818,UNDETERMINED
+45126,accessories,accessories,0.93398803,accessories,white,grey_silver,0.7154649,grey_silver
+48477,apparel,apparel,0.9999678,apparel,white,beige_nude,0.4538971,UNDETERMINED
+10876,apparel,apparel,1.0,apparel,grey_silver,black,0.7079069,black
+45312,accessories,accessories,0.99932957,accessories,black,brown,0.68746984,brown
+48141,accessories,accessories,0.9042106,accessories,brown,gold,0.6521475,gold
+48068,apparel,apparel,1.0,apparel,grey_silver,black,0.64611274,black
+12445,accessories,accessories,0.9961616,accessories,black,brown,0.9630148,brown
+46311,accessories,accessories,0.9427902,accessories,grey_silver,white,0.52593964,UNDETERMINED
+18644,apparel,apparel,0.999318,apparel,red,pink,0.84953195,pink
+53592,other,accessories,0.9576483,accessories,white,grey_silver,0.6458187,grey_silver
+55027,personal care,personal care,0.99997175,personal care,pink,purple,0.4557134,UNDETERMINED
+50911,apparel,apparel,0.9749801,apparel,green,black,0.64528084,black
+47599,footwear,footwear,0.9999901,footwear,brown,black,0.5630916,UNDETERMINED
+36507,accessories,accessories,0.999579,accessories,grey_silver,white,0.7763598,white
+30040,accessories,accessories,0.9984712,accessories,white,grey_silver,0.6191351,grey_silver
+14495,footwear,footwear,0.99999154,footwear,blue,black,0.97029245,black
+57330,apparel,apparel,0.9998604,apparel,white,beige_nude,0.7663577,beige_nude
+23758,accessories,accessories,0.9607293,accessories,white,grey_silver,0.74486315,grey_silver
+50426,accessories,accessories,0.98775756,accessories,green,gold,0.36057043,UNDETERMINED
+2843,apparel,apparel,0.999995,apparel,pink,red,0.5018952,UNDETERMINED
+56649,apparel,apparel,0.99345124,apparel,white,beige_nude,0.7709017,beige_nude
+8442,apparel,apparel,0.99639314,apparel,grey_silver,white,0.7714213,white
+46614,footwear,footwear,0.9950877,footwear,black,gold,0.5733726,UNDETERMINED
+38608,apparel,apparel,0.9999707,apparel,grey_silver,white,0.79535383,white
+30940,apparel,apparel,0.5257099,apparel,white,beige_nude,0.6904223,beige_nude
+7790,apparel,apparel,0.99898356,apparel,green,brown,0.7227615,brown
+46922,personal care,personal care,0.9998159,personal care,orange,gold,0.3738484,UNDETERMINED
+15948,accessories,accessories,0.98781675,accessories,red,purple,0.495762,UNDETERMINED
+59620,apparel,apparel,0.9938492,apparel,green,gold,0.29400092,UNDETERMINED
+51115,other,apparel,0.42618796,apparel,pink,pink,0.4566631,UNDETERMINED
+36085,accessories,accessories,0.9956785,accessories,black,green,0.25449812,UNDETERMINED
+56615,personal care,personal care,0.9994042,personal care,pink,beige_nude,0.3074893,UNDETERMINED
+46761,personal care,personal care,0.9987122,personal care,orange,gold,0.31705236,UNDETERMINED
+12165,apparel,accessories,0.75993747,accessories,blue,blue,0.8271673,blue
+30018,accessories,accessories,0.98195535,accessories,white,grey_silver,0.37691557,UNDETERMINED
+52357,apparel,apparel,0.9315375,apparel,yellow,green,0.43066418,UNDETERMINED
+6676,footwear,footwear,0.9999118,footwear,white,red,0.64628947,red
+56988,footwear,footwear,0.99998736,footwear,brown,gold,0.534735,UNDETERMINED
+18332,accessories,accessories,0.9972525,accessories,blue,red,0.9565848,red
+47248,footwear,footwear,0.99995434,footwear,orange,brown,0.36303908,UNDETERMINED
+57617,personal care,personal care,0.98126775,personal care,white,orange,0.6324535,orange
+31219,footwear,footwear,0.9992974,footwear,white,pink,0.4805307,UNDETERMINED
+17684,footwear,footwear,0.99999774,footwear,grey_silver,blue,0.4158736,UNDETERMINED
+55213,personal care,personal care,0.9996106,personal care,purple,brown,0.4068101,UNDETERMINED
+59974,apparel,apparel,0.9946201,apparel,black,grey_silver,0.5246936,UNDETERMINED
+14518,apparel,apparel,0.99997246,apparel,grey_silver,white,0.46178374,UNDETERMINED
+3535,apparel,apparel,0.99999595,apparel,blue,black,0.7274701,black
+32266,apparel,apparel,0.99996996,apparel,blue,red,0.9853147,red
+3688,footwear,footwear,0.99999404,footwear,blue,white,0.89403033,white
+52968,apparel,apparel,0.9352006,apparel,brown,purple,0.9207139,purple
+10505,apparel,apparel,0.99992216,apparel,yellow,beige_nude,0.68627673,beige_nude
+31852,accessories,accessories,0.66445446,accessories,gold,white,0.4735514,UNDETERMINED
+40432,apparel,apparel,0.9999995,apparel,black,blue,0.5793384,UNDETERMINED
+11574,apparel,apparel,0.8213827,apparel,grey_silver,blue,0.30762848,UNDETERMINED
+24274,apparel,apparel,1.0,apparel,blue,black,0.74411154,black
+58963,personal care,personal care,0.99999726,personal care,black,blue,0.93625885,blue
+35808,footwear,footwear,0.9999851,footwear,white,brown,0.3975746,UNDETERMINED
+38463,accessories,accessories,0.99989593,accessories,green,blue,0.645286,blue
+56103,personal care,personal care,0.9998888,personal care,white,grey_silver,0.44282544,UNDETERMINED
+44970,accessories,accessories,0.9527695,accessories,white,grey_silver,0.4192803,UNDETERMINED
+26402,apparel,apparel,0.99991095,apparel,purple,red,0.45224267,UNDETERMINED
+58100,accessories,accessories,0.80689615,accessories,grey_silver,white,0.2463934,UNDETERMINED
+25415,footwear,footwear,0.99999774,footwear,white,grey_silver,0.55049753,UNDETERMINED
+1638,apparel,accessories,0.9878335,accessories,blue,grey_silver,0.55027026,UNDETERMINED
+7741,footwear,footwear,0.999998,footwear,black,blue,0.87575305,blue
+56483,personal care,personal care,0.9998841,personal care,brown,gold,0.5503141,UNDETERMINED
+52447,apparel,apparel,0.99808466,apparel,black,brown,0.47224066,UNDETERMINED
+22827,footwear,footwear,0.9999558,footwear,green,brown,0.65032953,brown
+59984,apparel,apparel,0.5676064,apparel,purple,grey_silver,0.32360917,UNDETERMINED
+53037,apparel,apparel,0.9931752,apparel,red,green,0.43644935,UNDETERMINED
+59904,accessories,apparel,0.85859245,apparel,pink,pink,0.5171465,UNDETERMINED
+44962,other,accessories,0.78021806,accessories,black,black,0.70170635,black
+51892,accessories,accessories,0.99513716,accessories,brown,beige_nude,0.46485212,UNDETERMINED
+37884,accessories,apparel,0.954789,apparel,black,blue,0.9110305,blue
+10701,accessories,accessories,0.97373927,accessories,grey_silver,white,0.37000388,UNDETERMINED
+57158,apparel,apparel,0.9999968,apparel,pink,red,0.40631706,UNDETERMINED
+32526,personal care,personal care,0.9969981,personal care,red,black,0.56867236,UNDETERMINED
+5205,apparel,apparel,0.9999801,apparel,grey_silver,black,0.55865437,UNDETERMINED
+38285,apparel,apparel,0.9999962,apparel,pink,white,0.72292286,white
+31023,apparel,apparel,0.99999845,apparel,grey_silver,white,0.30748564,UNDETERMINED
+41360,apparel,apparel,0.9999912,apparel,blue,black,0.7331172,black
+49621,footwear,footwear,0.9998491,footwear,brown,gold,0.8932324,gold
+14454,footwear,footwear,0.9999982,footwear,brown,gold,0.35567784,UNDETERMINED
+57887,personal care,personal care,0.99884546,personal care,pink,green,0.5727609,UNDETERMINED
+8124,accessories,accessories,0.98404056,accessories,white,grey_silver,0.6115266,grey_silver
+56229,apparel,apparel,0.9980058,apparel,black,brown,0.3271746,UNDETERMINED
+44168,personal care,personal care,0.99964297,personal care,green,black,0.22532222,UNDETERMINED
+19241,apparel,apparel,0.9944634,apparel,black,green,0.91195816,green
+20230,apparel,apparel,0.99873143,apparel,grey_silver,white,0.38166755,UNDETERMINED
+24657,accessories,accessories,0.9983456,accessories,brown,gold,0.3610895,UNDETERMINED
+39985,footwear,footwear,0.9999999,footwear,green,grey_silver,0.5043711,UNDETERMINED
+53591,other,accessories,0.87924755,accessories,white,grey_silver,0.60999745,grey_silver
+20202,apparel,apparel,0.9937309,apparel,grey_silver,white,0.4948941,UNDETERMINED
+12409,accessories,accessories,0.9995752,accessories,beige_nude,brown,0.6197296,brown
+4068,footwear,footwear,0.99837214,footwear,brown,beige_nude,0.5759679,UNDETERMINED
+18289,apparel,apparel,0.995415,apparel,blue,white,0.25526786,UNDETERMINED
+57802,personal care,personal care,0.8383505,personal care,brown,beige_nude,0.22070721,UNDETERMINED
+54666,accessories,accessories,0.94342864,accessories,grey_silver,blue,0.7054818,blue
+9864,apparel,apparel,0.9999964,apparel,purple,blue,0.88390046,blue
+53565,accessories,accessories,0.996358,accessories,black,blue,0.75352997,blue
+54573,apparel,apparel,0.9802593,apparel,brown,red,0.6002822,red
+19648,apparel,apparel,0.9969338,apparel,brown,grey_silver,0.3910922,UNDETERMINED
+15035,apparel,apparel,0.9998266,apparel,purple,pink,0.8063778,pink
+16841,accessories,accessories,0.8929802,accessories,brown,gold,0.5427472,UNDETERMINED
+51187,apparel,apparel,0.99999404,apparel,pink,orange,0.6918077,orange
+48228,accessories,accessories,0.9962148,accessories,black,grey_silver,0.41265917,UNDETERMINED
+34765,accessories,accessories,0.99988234,accessories,beige_nude,pink,0.552043,UNDETERMINED
+11970,apparel,apparel,0.99999833,apparel,grey_silver,white,0.70445204,white
+58474,accessories,accessories,0.9639551,accessories,green,grey_silver,0.2643003,UNDETERMINED
+28533,apparel,apparel,1.0,apparel,grey_silver,blue,0.4812944,UNDETERMINED
+6601,apparel,apparel,0.98003834,apparel,pink,gold,0.21295078,UNDETERMINED
+58629,accessories,accessories,0.9980679,accessories,black,beige_nude,0.44715598,UNDETERMINED
+5150,apparel,apparel,0.9996939,apparel,red,orange,0.93638897,orange
+6541,accessories,other,0.75325996,other,red,black,0.8612689,black
+44127,personal care,personal care,0.9998505,personal care,grey_silver,gold,0.4210223,UNDETERMINED
+53149,footwear,footwear,0.9993318,footwear,red,gold,0.47779942,UNDETERMINED
+32411,apparel,apparel,0.99976987,apparel,blue,black,0.5942177,UNDETERMINED
+14903,accessories,accessories,0.99622405,accessories,purple,red,0.3983203,UNDETERMINED
+2923,apparel,apparel,0.9998517,apparel,green,beige_nude,0.32318163,UNDETERMINED
+37777,apparel,apparel,0.9995378,apparel,green,white,0.52730656,UNDETERMINED
+34779,accessories,accessories,0.9943915,accessories,white,pink,0.70483893,pink
+50204,accessories,accessories,0.9980196,accessories,black,grey_silver,0.4328199,UNDETERMINED
+40427,apparel,apparel,0.96643573,apparel,green,white,0.3269221,UNDETERMINED
+52944,apparel,apparel,0.8919101,apparel,white,blue,0.6527443,blue
+47995,accessories,accessories,0.9829266,accessories,black,orange,0.41222715,UNDETERMINED
+4965,apparel,apparel,0.99738497,apparel,white,brown,0.8865797,brown
+12405,accessories,accessories,0.9981166,accessories,blue,grey_silver,0.8260792,grey_silver
+33466,accessories,accessories,0.98546326,accessories,pink,red,0.6654469,red
+39826,footwear,footwear,0.99999905,footwear,black,brown,0.48715594,UNDETERMINED
+59905,accessories,apparel,0.96129894,apparel,pink,white,0.39418238,UNDETERMINED
+57596,personal care,personal care,0.84925467,personal care,pink,brown,0.38163978,UNDETERMINED
+6266,apparel,apparel,0.9998969,apparel,red,orange,0.40800595,UNDETERMINED
+47265,apparel,apparel,0.99999917,apparel,black,blue,0.96936977,blue
+55462,personal care,personal care,0.9999374,personal care,purple,brown,0.38460788,UNDETERMINED
+44026,personal care,personal care,0.9996793,personal care,white,grey_silver,0.6079631,grey_silver
+8952,apparel,apparel,0.99999976,apparel,black,blue,0.49720082,UNDETERMINED
+3135,footwear,footwear,0.9999925,footwear,gold,brown,0.5334835,UNDETERMINED
+56404,footwear,footwear,0.999881,footwear,white,grey_silver,0.67786676,grey_silver
+23319,apparel,apparel,0.9970503,apparel,brown,red,0.798297,red
+9229,apparel,apparel,0.9997329,apparel,blue,white,0.5620736,UNDETERMINED
+25045,accessories,accessories,0.9940949,accessories,blue,purple,0.87640977,purple
+57731,personal care,personal care,0.99383634,personal care,pink,orange,0.23418318,UNDETERMINED
+24760,footwear,footwear,0.9999391,footwear,grey_silver,brown,0.2945191,UNDETERMINED
+46611,footwear,footwear,0.99645245,footwear,brown,gold,0.8125934,gold
+18444,personal care,personal care,0.99864715,personal care,white,black,0.35906225,UNDETERMINED
+52520,apparel,apparel,0.9981293,apparel,white,grey_silver,0.44608516,UNDETERMINED
+47111,footwear,accessories,0.8018717,accessories,blue,blue,0.8358629,blue
+6001,apparel,apparel,0.9997563,apparel,grey_silver,black,0.2859304,UNDETERMINED
+4143,footwear,footwear,0.9999651,footwear,white,blue,0.95322543,blue
+6971,apparel,apparel,0.9984048,apparel,grey_silver,black,0.51751876,UNDETERMINED
+57851,footwear,footwear,0.99988604,footwear,grey_silver,white,0.5276025,UNDETERMINED
+33136,footwear,footwear,0.9999757,footwear,brown,gold,0.34867564,UNDETERMINED
+59996,apparel,apparel,0.99991,apparel,purple,black,0.29159623,UNDETERMINED
+37148,apparel,apparel,0.9690279,apparel,grey_silver,red,0.35002553,UNDETERMINED
+16953,accessories,accessories,0.9968605,accessories,black,gold,0.41301695,UNDETERMINED
+56162,personal care,personal care,0.999967,personal care,black,brown,0.46797994,UNDETERMINED
+34447,apparel,apparel,0.9999267,apparel,orange,white,0.7492641,white
+22306,footwear,footwear,0.9998652,footwear,brown,gold,0.41518664,UNDETERMINED
+14492,footwear,footwear,0.9999989,footwear,grey_silver,black,0.79849243,black
+37969,footwear,footwear,0.9999484,footwear,brown,gold,0.36499497,UNDETERMINED
+22502,footwear,footwear,0.9999192,footwear,blue,white,0.3507115,UNDETERMINED
+22885,footwear,footwear,0.99998224,footwear,green,brown,0.56687343,UNDETERMINED
+4315,apparel,apparel,1.0,apparel,brown,red,0.9011833,red
+44217,footwear,footwear,0.99953854,footwear,white,pink,0.38723624,UNDETERMINED
+39144,apparel,other,0.6569052,other,purple,gold,0.33404636,UNDETERMINED
+43125,personal care,personal care,0.927187,personal care,gold,yellow,0.39761403,UNDETERMINED
+42956,accessories,accessories,0.99983513,accessories,blue,brown,0.5165714,UNDETERMINED
+56069,personal care,personal care,0.99772674,personal care,pink,red,0.39374846,UNDETERMINED
+21923,apparel,apparel,0.9996861,apparel,black,blue,0.44005355,UNDETERMINED
+56521,personal care,personal care,0.99967015,personal care,pink,brown,0.2896381,UNDETERMINED
+19100,apparel,apparel,0.9998839,apparel,yellow,orange,0.90515363,orange
+1805,footwear,footwear,0.99991655,footwear,beige_nude,brown,0.68850535,brown
+39240,apparel,apparel,0.9934349,apparel,brown,beige_nude,0.46435148,UNDETERMINED
+52073,apparel,apparel,0.998733,apparel,grey_silver,red,0.5933204,UNDETERMINED
+45287,accessories,accessories,0.865255,accessories,grey_silver,black,0.7820165,black
+23823,footwear,footwear,0.9999895,footwear,blue,black,0.53091216,UNDETERMINED
+43957,footwear,footwear,0.9985203,footwear,grey_silver,black,0.71158206,black
+58516,apparel,apparel,0.99996865,apparel,grey_silver,black,0.88862854,black
+16940,accessories,accessories,0.94666225,accessories,green,black,0.4785079,UNDETERMINED
+5982,apparel,apparel,0.99999905,apparel,blue,white,0.5372405,UNDETERMINED
+41851,accessories,accessories,0.9999422,accessories,black,blue,0.33762828,UNDETERMINED
+47558,footwear,footwear,0.9990895,footwear,grey_silver,white,0.36562708,UNDETERMINED
+47084,footwear,accessories,0.9806315,accessories,red,red,0.48567012,UNDETERMINED
+32269,apparel,apparel,0.99131584,apparel,orange,beige_nude,0.32412437,UNDETERMINED
+3968,apparel,apparel,0.99993443,apparel,white,gold,0.38566372,UNDETERMINED
+11991,apparel,apparel,0.9999988,apparel,grey_silver,blue,0.7604104,blue
+20215,apparel,apparel,0.99999785,apparel,blue,white,0.53544754,UNDETERMINED
+56338,accessories,accessories,0.92934275,accessories,grey_silver,white,0.5656764,UNDETERMINED
+25458,footwear,footwear,0.9999957,footwear,grey_silver,black,0.5197105,UNDETERMINED
+57950,footwear,footwear,0.99999964,footwear,brown,black,0.93903804,black
+45872,accessories,accessories,0.9975605,accessories,grey_silver,black,0.9301137,black
+38185,accessories,accessories,0.9679739,accessories,gold,brown,0.58004427,UNDETERMINED
+44040,personal care,personal care,0.9999931,personal care,gold,beige_nude,0.42485607,UNDETERMINED
+29234,footwear,footwear,0.9636106,footwear,white,grey_silver,0.3534865,UNDETERMINED
+45874,accessories,accessories,0.9248878,accessories,grey_silver,gold,0.2709566,UNDETERMINED
+48415,apparel,apparel,0.9999993,apparel,grey_silver,black,0.94011587,black
+58928,accessories,accessories,0.5151733,accessories,green,beige_nude,0.3295094,UNDETERMINED
+14466,footwear,footwear,0.9999926,footwear,brown,orange,0.33653814,UNDETERMINED
+55029,personal care,personal care,0.9999559,personal care,purple,brown,0.44306827,UNDETERMINED
+10479,apparel,apparel,0.9999789,apparel,red,purple,0.27774057,UNDETERMINED
+30824,apparel,apparel,0.8157889,apparel,grey_silver,brown,0.30304557,UNDETERMINED
+4626,footwear,footwear,0.99989986,footwear,brown,red,0.4846329,UNDETERMINED
+15684,apparel,apparel,0.9999856,apparel,brown,beige_nude,0.87376374,beige_nude
+56985,footwear,footwear,0.9998387,footwear,brown,pink,0.29371953,UNDETERMINED
+44865,apparel,apparel,0.9999938,apparel,grey_silver,white,0.7701282,white
+6909,apparel,apparel,0.99805874,apparel,grey_silver,white,0.9164972,white
+38406,accessories,accessories,0.9915159,accessories,white,grey_silver,0.49398515,UNDETERMINED
+58643,apparel,apparel,0.9864162,apparel,black,grey_silver,0.4247685,UNDETERMINED
+54690,apparel,apparel,0.99880254,apparel,green,gold,0.48433882,UNDETERMINED
+5462,footwear,footwear,0.99985456,footwear,black,brown,0.71804583,brown
+21145,apparel,apparel,0.9780367,apparel,black,grey_silver,0.54611725,UNDETERMINED
+19138,footwear,footwear,0.99999297,footwear,black,brown,0.8535429,brown
+58074,accessories,accessories,0.9996666,accessories,grey_silver,gold,0.79619175,gold
+3943,apparel,apparel,0.99999404,apparel,red,purple,0.58562905,UNDETERMINED
+18283,apparel,apparel,0.9757528,apparel,purple,red,0.4157617,UNDETERMINED
+55042,personal care,personal care,0.9999386,personal care,pink,brown,0.4624566,UNDETERMINED
+25753,accessories,accessories,0.99970526,accessories,green,brown,0.7080151,brown
+17575,apparel,apparel,0.999496,apparel,black,red,0.34887534,UNDETERMINED
+22767,apparel,apparel,0.99996185,apparel,green,blue,0.5518284,UNDETERMINED
+19911,accessories,accessories,0.9767454,accessories,grey_silver,black,0.8656222,black
+50207,accessories,accessories,0.99850166,accessories,black,grey_silver,0.48937753,UNDETERMINED
+48232,accessories,accessories,0.99611264,accessories,black,purple,0.4338119,UNDETERMINED
+6981,apparel,apparel,0.99999166,apparel,purple,red,0.288943,UNDETERMINED
+32459,apparel,apparel,0.96706223,apparel,green,yellow,0.85990906,yellow
+27396,apparel,apparel,0.99698454,apparel,black,red,0.7330201,red
+12107,apparel,apparel,0.9988273,apparel,white,grey_silver,0.37606597,UNDETERMINED
+28519,apparel,apparel,0.9999962,apparel,black,grey_silver,0.48455337,UNDETERMINED
+41855,accessories,accessories,0.9947162,accessories,blue,gold,0.2830228,UNDETERMINED
+46768,personal care,personal care,0.9999722,personal care,orange,beige_nude,0.61210054,beige_nude
+8117,accessories,accessories,0.91844004,accessories,black,blue,0.75469387,blue
+21038,footwear,footwear,0.99998987,footwear,black,brown,0.6354185,brown
+37471,accessories,accessories,0.70440274,accessories,grey_silver,white,0.55146724,UNDETERMINED
+11834,footwear,footwear,0.99997795,footwear,grey_silver,white,0.54245096,UNDETERMINED
+38050,accessories,accessories,0.9832811,accessories,black,grey_silver,0.60243684,grey_silver
+11553,apparel,apparel,0.9968659,apparel,red,pink,0.63957155,pink
+41163,apparel,apparel,0.9999795,apparel,green,beige_nude,0.81354713,beige_nude
+58700,apparel,apparel,0.9900553,apparel,white,grey_silver,0.5928126,UNDETERMINED
+44564,footwear,footwear,0.99996376,footwear,brown,beige_nude,0.6575118,beige_nude
+19712,apparel,apparel,0.9995714,apparel,purple,blue,0.798369,blue
+32372,accessories,accessories,0.9677627,accessories,red,white,0.7645473,white
+15649,apparel,apparel,0.99990535,apparel,grey_silver,blue,0.8719682,blue
+14627,apparel,apparel,0.99999547,apparel,grey_silver,black,0.8859893,black
+50152,footwear,footwear,0.9999993,footwear,white,beige_nude,0.5042751,UNDETERMINED
+25296,accessories,accessories,0.9997423,accessories,green,brown,0.355857,UNDETERMINED
+52437,apparel,apparel,0.99893874,apparel,purple,white,0.2822148,UNDETERMINED
+41436,footwear,footwear,0.9999893,footwear,white,black,0.95433486,black
+11791,apparel,apparel,0.99948597,apparel,blue,white,0.62490904,white
+29997,accessories,accessories,0.9978192,accessories,gold,grey_silver,0.34325427,UNDETERMINED
+47671,accessories,apparel,0.9989772,apparel,white,black,0.9324226,black
+6682,footwear,footwear,0.9999924,footwear,black,blue,0.3968062,UNDETERMINED
+31952,footwear,footwear,0.9999149,footwear,grey_silver,black,0.5654493,UNDETERMINED
+28449,accessories,accessories,0.9990042,accessories,brown,orange,0.76926494,orange
+49127,personal care,personal care,0.99997056,personal care,purple,blue,0.5538681,UNDETERMINED
+9152,apparel,apparel,0.9993975,apparel,black,blue,0.57269603,UNDETERMINED
+23531,personal care,personal care,0.99994767,personal care,white,pink,0.8955503,pink
+29790,apparel,apparel,0.9977367,apparel,blue,green,0.3732073,UNDETERMINED
+57651,personal care,personal care,0.99995637,personal care,brown,pink,0.81260246,pink
+48064,apparel,apparel,0.99791175,apparel,blue,white,0.28762162,UNDETERMINED
+13779,apparel,apparel,0.9998908,apparel,white,beige_nude,0.7646719,beige_nude
+40128,apparel,apparel,0.9997769,apparel,orange,pink,0.5566354,UNDETERMINED
+36767,accessories,other,0.64921266,other,green,white,0.7150934,white
+5593,footwear,apparel,0.96247935,apparel,white,yellow,0.9510416,yellow
+46689,personal care,personal care,0.9999267,personal care,brown,beige_nude,0.5547099,UNDETERMINED
+7909,apparel,apparel,0.99999213,apparel,blue,purple,0.51378417,UNDETERMINED
+45015,accessories,accessories,0.7475802,accessories,grey_silver,black,0.8371526,black
+4964,apparel,apparel,0.99906975,apparel,blue,white,0.49196267,UNDETERMINED
+38469,accessories,accessories,0.998931,accessories,pink,purple,0.70208794,purple
+10140,accessories,accessories,0.745471,accessories,grey_silver,black,0.92046994,black
+33059,apparel,apparel,0.99980146,apparel,blue,red,0.8066956,red
+37417,accessories,accessories,0.82901293,accessories,grey_silver,white,0.42719465,UNDETERMINED
+32043,accessories,accessories,0.9999808,accessories,grey_silver,black,0.7657573,black
+17631,accessories,accessories,0.99949384,accessories,grey_silver,brown,0.5331667,UNDETERMINED
+26258,apparel,apparel,0.9999857,apparel,black,grey_silver,0.4388953,UNDETERMINED
+54945,apparel,apparel,0.98903465,apparel,white,beige_nude,0.33825934,UNDETERMINED
+50760,footwear,footwear,0.9999629,footwear,green,brown,0.92384666,brown
+47394,accessories,accessories,0.9972168,accessories,green,brown,0.40743545,UNDETERMINED
+57289,apparel,apparel,0.9895465,apparel,blue,grey_silver,0.3486262,UNDETERMINED
+15337,apparel,apparel,0.99998295,apparel,green,brown,0.6203821,brown
+14401,footwear,footwear,0.99999976,footwear,blue,grey_silver,0.8079146,grey_silver
+49155,personal care,personal care,0.9998647,personal care,brown,beige_nude,0.8543023,beige_nude
+2920,apparel,apparel,0.8723865,apparel,blue,white,0.36169943,UNDETERMINED
+2857,apparel,apparel,0.9994746,apparel,grey_silver,green,0.66124994,green
+23235,apparel,apparel,0.99939024,apparel,brown,red,0.5992587,UNDETERMINED
+35102,accessories,accessories,0.8314332,accessories,blue,black,0.6407939,black
+27067,accessories,accessories,0.97083676,accessories,grey_silver,beige_nude,0.5017242,UNDETERMINED
+18777,accessories,accessories,0.99425334,accessories,blue,black,0.3657251,UNDETERMINED
+5691,footwear,footwear,0.9997763,footwear,white,grey_silver,0.5016609,UNDETERMINED
+45892,accessories,accessories,0.8674881,accessories,grey_silver,white,0.64033973,white
+3704,apparel,apparel,0.9999999,apparel,blue,black,0.6664785,black
+23836,footwear,footwear,0.9997615,footwear,green,beige_nude,0.37283498,UNDETERMINED
+48510,apparel,apparel,0.99959165,apparel,beige_nude,grey_silver,0.8013552,grey_silver
+44124,personal care,personal care,0.99644464,personal care,black,red,0.62846553,red
+39370,accessories,accessories,0.893895,accessories,grey_silver,white,0.73178387,white
+4098,apparel,apparel,0.9993279,apparel,white,pink,0.9562673,pink
+57701,personal care,personal care,0.9995919,personal care,white,beige_nude,0.4644679,UNDETERMINED
+56602,personal care,personal care,0.99634796,personal care,black,brown,0.1485672,UNDETERMINED
+52594,accessories,accessories,0.99983346,accessories,pink,beige_nude,0.4540142,UNDETERMINED
+55380,personal care,personal care,0.99878925,personal care,pink,red,0.3493438,UNDETERMINED
+5130,apparel,apparel,0.999371,apparel,black,grey_silver,0.5916724,UNDETERMINED
+56854,apparel,apparel,0.99998534,apparel,blue,black,0.4888914,UNDETERMINED
+42392,apparel,apparel,0.9999764,apparel,black,purple,0.42243207,UNDETERMINED
+20191,apparel,apparel,0.9990958,apparel,grey_silver,green,0.36709532,UNDETERMINED
+59104,apparel,accessories,0.57414687,accessories,brown,grey_silver,0.83277416,grey_silver
+23119,apparel,apparel,0.9999939,apparel,grey_silver,brown,0.5051147,UNDETERMINED
+17269,apparel,apparel,0.9999529,apparel,white,purple,0.7794813,purple
+33988,accessories,apparel,0.80392855,apparel,blue,blue,0.8297956,blue
+27181,apparel,apparel,0.99997115,apparel,blue,black,0.6143044,black
+15882,footwear,footwear,0.9999914,footwear,black,grey_silver,0.47172996,UNDETERMINED
+16417,apparel,apparel,0.9999832,apparel,yellow,red,0.82596314,red
+8843,apparel,apparel,0.99999917,apparel,beige_nude,green,0.4351381,UNDETERMINED
+37298,accessories,accessories,0.9738158,accessories,blue,black,0.50438684,UNDETERMINED
+8167,apparel,apparel,0.9996712,apparel,green,white,0.42892188,UNDETERMINED
+39259,footwear,footwear,0.99986815,footwear,green,brown,0.820559,brown
+20966,accessories,accessories,0.99607086,accessories,beige_nude,yellow,0.580333,UNDETERMINED
+35007,accessories,accessories,0.8802232,accessories,brown,red,0.4668386,UNDETERMINED
+25401,accessories,apparel,0.6948013,apparel,red,purple,0.26749182,UNDETERMINED
+15763,apparel,apparel,0.99999976,apparel,black,grey_silver,0.9644666,grey_silver
+11757,apparel,apparel,0.9999969,apparel,purple,blue,0.5936666,UNDETERMINED
+57319,apparel,apparel,0.9999703,apparel,white,beige_nude,0.6312265,beige_nude
+7193,apparel,apparel,1.0,apparel,black,blue,0.5705764,UNDETERMINED
+24630,footwear,footwear,0.9999403,footwear,blue,red,0.27148232,UNDETERMINED
+25773,apparel,apparel,0.99916005,apparel,black,red,0.6133607,red
+8143,accessories,accessories,0.8994937,accessories,black,grey_silver,0.42457893,UNDETERMINED
+50298,accessories,accessories,0.8811971,accessories,purple,black,0.361999,UNDETERMINED
+25016,footwear,footwear,0.9900367,footwear,beige_nude,gold,0.35288683,UNDETERMINED
+31967,footwear,footwear,0.9996817,footwear,grey_silver,black,0.5678512,UNDETERMINED
+54723,apparel,apparel,0.9928231,apparel,pink,gold,0.33341706,UNDETERMINED
+48168,accessories,accessories,0.99478096,accessories,brown,red,0.58744025,UNDETERMINED
+9604,apparel,apparel,0.9998683,apparel,white,grey_silver,0.3810464,UNDETERMINED
+51635,accessories,accessories,0.99505335,accessories,white,grey_silver,0.41546702,UNDETERMINED
+57149,apparel,apparel,0.9999988,apparel,grey_silver,white,0.6199026,white
+25733,accessories,accessories,0.999134,accessories,green,brown,0.600772,brown
+52991,apparel,apparel,0.99618584,apparel,green,blue,0.42457023,UNDETERMINED
+8348,apparel,apparel,0.99999356,apparel,brown,orange,0.9328391,orange
+57329,apparel,apparel,0.998384,apparel,pink,beige_nude,0.47858658,UNDETERMINED
+54040,accessories,accessories,0.98885685,accessories,black,beige_nude,0.5996746,UNDETERMINED
+9166,apparel,apparel,0.99998295,apparel,blue,grey_silver,0.7397199,grey_silver
+52969,apparel,apparel,0.7589015,apparel,black,red,0.6404226,red
+5110,apparel,apparel,0.9999939,apparel,white,blue,0.8196903,blue
+15964,apparel,apparel,0.9981365,apparel,green,beige_nude,0.8132771,beige_nude
+14817,accessories,accessories,0.99994147,accessories,brown,beige_nude,0.7762685,beige_nude
+24715,footwear,footwear,0.99999154,footwear,blue,black,0.5532777,UNDETERMINED
+55887,personal care,personal care,0.99995065,personal care,orange,brown,0.46341205,UNDETERMINED
+7761,apparel,apparel,0.9997116,apparel,blue,black,0.4603453,UNDETERMINED
+6615,apparel,apparel,0.99996555,apparel,yellow,blue,0.35170057,UNDETERMINED
+51301,accessories,accessories,0.5234003,accessories,black,green,0.6322528,green
+28690,apparel,apparel,0.9999788,apparel,beige_nude,white,0.36832818,UNDETERMINED
+7834,apparel,apparel,0.9999925,apparel,grey_silver,white,0.70432496,white
+16460,apparel,apparel,0.9998653,apparel,blue,white,0.4793716,UNDETERMINED
+56612,personal care,personal care,0.9979843,personal care,orange,brown,0.21455176,UNDETERMINED
+35912,accessories,accessories,0.9998783,accessories,pink,red,0.944629,red
+8882,apparel,apparel,0.9999474,apparel,blue,grey_silver,0.42554978,UNDETERMINED
+20026,apparel,apparel,0.998628,apparel,white,grey_silver,0.5334131,UNDETERMINED
+50557,apparel,apparel,0.9999919,apparel,black,grey_silver,0.5500115,UNDETERMINED
+53981,accessories,accessories,0.9998876,accessories,yellow,orange,0.4675869,UNDETERMINED
+23792,accessories,accessories,0.99312085,accessories,red,black,0.26922765,UNDETERMINED
+13774,apparel,apparel,0.999985,apparel,black,red,0.96204543,red
+55920,personal care,personal care,0.999158,personal care,grey_silver,brown,0.4967111,UNDETERMINED
+55214,personal care,personal care,0.9994165,personal care,pink,purple,0.31507528,UNDETERMINED
+28725,apparel,apparel,0.9987929,apparel,green,beige_nude,0.4542651,UNDETERMINED
+33307,apparel,apparel,0.99985623,apparel,grey_silver,blue,0.9033051,blue
+9210,footwear,footwear,0.9998733,footwear,white,grey_silver,0.36762396,UNDETERMINED
+15926,accessories,accessories,0.9974215,accessories,grey_silver,blue,0.918267,blue
+23533,personal care,personal care,0.997928,personal care,red,orange,0.43281698,UNDETERMINED
+56393,personal care,personal care,0.9968719,personal care,green,gold,0.39640364,UNDETERMINED
+59650,apparel,apparel,0.9730233,apparel,red,orange,0.34355876,UNDETERMINED
+32930,apparel,apparel,0.99909174,apparel,black,blue,0.7178974,blue
+4521,footwear,footwear,0.9999144,footwear,white,grey_silver,0.5861364,UNDETERMINED
+49697,accessories,other,0.761999,other,red,red,0.98192066,red
+30602,apparel,apparel,0.99987304,apparel,black,blue,0.64455765,blue
+38186,accessories,accessories,0.98666614,accessories,grey_silver,black,0.44727948,UNDETERMINED
+48512,apparel,accessories,0.55987614,accessories,grey_silver,grey_silver,0.49803343,UNDETERMINED
+52179,accessories,accessories,0.9999987,accessories,white,grey_silver,0.8790102,grey_silver
+20284,apparel,apparel,0.99635386,apparel,green,brown,0.35696915,UNDETERMINED
+12843,apparel,apparel,1.0,apparel,blue,black,0.5981502,UNDETERMINED
+31707,accessories,accessories,0.99976236,accessories,gold,grey_silver,0.3834758,UNDETERMINED
+17743,footwear,footwear,0.9999541,footwear,blue,grey_silver,0.78211224,grey_silver
+7602,footwear,footwear,0.9999976,footwear,grey_silver,black,0.7815268,black
+53817,apparel,apparel,0.9973062,apparel,white,green,0.48485404,UNDETERMINED
+25829,apparel,accessories,0.7261206,accessories,green,beige_nude,0.62000287,beige_nude
+31085,accessories,apparel,0.8164675,apparel,brown,red,0.79461014,red
+47651,apparel,apparel,0.9998611,apparel,grey_silver,black,0.92315036,black
+39237,apparel,apparel,0.9974371,apparel,yellow,beige_nude,0.40972903,UNDETERMINED
+46389,apparel,apparel,0.9986772,apparel,red,orange,0.8674599,orange
+19231,accessories,accessories,0.99919254,accessories,blue,purple,0.875812,purple
+25081,accessories,accessories,0.9998915,accessories,black,brown,0.42030185,UNDETERMINED
+22925,accessories,accessories,0.9950374,accessories,black,green,0.64635557,green
+42810,apparel,apparel,0.9937861,apparel,black,grey_silver,0.6133633,grey_silver
+23259,accessories,accessories,0.967396,accessories,grey_silver,black,0.4050548,UNDETERMINED
+54071,footwear,footwear,0.99999905,footwear,black,red,0.56674784,UNDETERMINED
+26967,apparel,apparel,0.9999788,apparel,blue,black,0.4600591,UNDETERMINED
+32529,personal care,personal care,0.99736243,personal care,red,black,0.62285507,black
+35659,footwear,footwear,0.9999937,footwear,brown,black,0.84302384,black
+4044,footwear,footwear,0.9999573,footwear,grey_silver,white,0.6984527,white
+32369,accessories,accessories,0.89513004,accessories,black,blue,0.76904196,blue

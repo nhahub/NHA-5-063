@@ -1,0 +1,63 @@
+{
+  "sample_count": 15,
+  "mode": "REAL_NLP + deterministic canonical mismatch + SQLITE + explicit MOCK CV",
+  "measurement": "instrumented assessment pipeline, excludes HTTP body/image upload and UI; mock CV, no real model latency claim",
+  "stages": {
+    "total": {
+      "n": 15,
+      "min_ms": 2.056,
+      "mean_ms": 2.72647,
+      "median_ms": 2.498,
+      "max_ms": 6.577,
+      "p95_nearest_rank_ms": 6.577
+    },
+    "validate_input": {
+      "n": 15,
+      "min_ms": 0.0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "max_ms": 0.0,
+      "p95_nearest_rank_ms": 0.0
+    },
+    "cv": {
+      "n": 15,
+      "min_ms": 0.332,
+      "mean_ms": 0.97633,
+      "median_ms": 0.539,
+      "max_ms": 2.36,
+      "p95_nearest_rank_ms": 2.36
+    },
+    "nlp": {
+      "n": 15,
+      "min_ms": 1.163,
+      "mean_ms": 1.71053,
+      "median_ms": 1.49,
+      "max_ms": 5.238,
+      "p95_nearest_rank_ms": 5.238
+    },
+    "mismatch": {
+      "n": 13,
+      "min_ms": 0.251,
+      "mean_ms": 0.30938,
+      "median_ms": 0.302,
+      "max_ms": 0.463,
+      "p95_nearest_rank_ms": 0.463
+    },
+    "policy": {
+      "n": 15,
+      "min_ms": 0.0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "max_ms": 0.0,
+      "p95_nearest_rank_ms": 0.0
+    },
+    "suggestions": {
+      "n": 15,
+      "min_ms": 0.007,
+      "mean_ms": 0.03847,
+      "median_ms": 0.01,
+      "max_ms": 0.16,
+      "p95_nearest_rank_ms": 0.16
+    }
+  }
+}

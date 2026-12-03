@@ -1,0 +1,26 @@
+{
+  "status": "PASS_WITH_REVIEW_REQUESTS",
+  "frozen_manifest_sha256": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "mapping_version": "cc89b9419c8d",
+  "metadata_crosschecks": 43670,
+  "color_mapping_discrepancies": 0,
+  "manual_unique_cases": 60,
+  "manual_original_columns_preserved_except_prior_admission_and_final_label": true,
+  "approved_counts": {
+    "category": 52,
+    "color": 32,
+    "full_listing": 32
+  },
+  "manual_reference_hash_preserved": true,
+  "new_review_requests": 6,
+  "queue_rows": 42,
+  "historical_and_new_disagreements": 55,
+  "synthetic": {
+    "scoped_rule_checks": 12219,
+    "rule_fixtures_executed": 8730,
+    "mapping_only_fixtures": 878
+  },
+  "synthetic_rule_errors": [],
+  "real_model_metrics": null,
+  "human_independent_signoff": "PENDING"
+}

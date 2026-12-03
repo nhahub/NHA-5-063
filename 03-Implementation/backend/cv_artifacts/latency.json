@@ -1,0 +1,17 @@
+{
+  "n": 30,
+  "median_ms": 53.77705005230382,
+  "p95_ms": 69.87940007820725,
+  "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+  "device": "DirectML",
+  "device_string": "privateuseone:0",
+  "requested_device": "auto",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.12.10",
+  "torch": "2.4.1+cpu",
+  "backbone": "mobilenet_v3_small",
+  "image_count": 5,
+  "warmup_runs": 3,
+  "measurement_runs": 30
+}

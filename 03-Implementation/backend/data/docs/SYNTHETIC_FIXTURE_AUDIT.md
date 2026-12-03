@@ -1,0 +1,9 @@
+# Synthetic fixture audit
+
+Source 9,765; unique IDs and source/split joins confirmed. Reproduced 1,080 original `fixture_type` verdict disagreements when applying Master 5 and color-family scoped equality. 157 excluded by source quarantine; 9,608 retained (6,770 train, 1,416 val, 1,422 test). Retained corrected scoped verdicts: MATCH 4,563, MISMATCH 5,045. These counts include mapping-only cases and are not end-to-end seller labels.
+
+Original `fixture_type`, `mismatch_type`, `mismatch_reason`, generator metadata and source labels preserved. Corrected `expected_category_verdict`, `expected_color_verdict`, and `expected_scoped_verdict` are appended. Category differences within the same master are MATCH; a combined fixture with a valid color conflict remains MISMATCH even if category becomes MATCH. Non-generated attributes are NOT_IN_SCOPE. Color-family corruption cases do not change the literal seller color word; 878 retained mapping-only fixtures remain separate from the comparator rule suite.
+
+New executed deterministic regression: 8,730 retained rule fixtures, 12,219 scoped attribute checks, zero errors; 878 mapping-only fixtures excluded from runtime comparisons. Inputs are fabricated canonical claims and visual evidence with fixed fixture confidence, NOT inference from real images or actual NLP extraction. Source provenance, every expected verdict, scope and canonical vocabulary validated. Reproduced CSVs semantically equal frozen outputs.
+
+Audit trail: `synthetic/scope_disagreements.csv` (original verdict and corrected expected fields), `synthetic/synthetic_quarantined.csv`, `synthetic/synthetic_clean_scoped.csv`. New evidence: `evidence/completion/synthetic_reproduced/`, `cross_role_verification.json`. Reproduction commands in DATA_HANDOFF. No real model metrics calculated.

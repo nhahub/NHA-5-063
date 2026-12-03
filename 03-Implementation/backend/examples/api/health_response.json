@@ -1,0 +1,54 @@
+{
+  "status": "ok",
+  "service": "smartlisting-copilot-backend",
+  "contract_version": "1.0.0-draft",
+  "contract_status": "DRAFT (not frozen / not approved)",
+  "mode": "STUB",
+  "banner": "STUB / DEMO MODE - output is deterministic fixture data, NOT from trained or evaluated models.",
+  "providers": {
+    "cv": {
+      "name": "mock_cv",
+      "mode": "STUB",
+      "is_stub": true,
+      "available": true
+    },
+    "nlp": {
+      "name": "mock_nlp",
+      "mode": "STUB",
+      "is_stub": true,
+      "available": true
+    },
+    "mismatch": {
+      "name": "mock_mismatch",
+      "mode": "STUB",
+      "is_stub": true,
+      "available": true
+    }
+  },
+  "storage": {
+    "kind": "InMemoryStubRepository",
+    "durable": false
+  },
+  "application_status": "ok",
+  "provider_readiness": {
+    "cv": "STUB_READY",
+    "nlp": "STUB_READY",
+    "mismatch": "STUB_READY"
+  },
+  "real_integrations": {
+    "cv": "NOT_INTEGRATED",
+    "nlp": "NOT_INTEGRATED",
+    "mismatch": "NOT_INTEGRATED",
+    "database": "NOT_INTEGRATED"
+  },
+  "checks_performed": [
+    "application process responding",
+    "providers registered",
+    "provider modes read from metadata"
+  ],
+  "not_checked": [
+    "model weights / inference",
+    "image storage",
+    "database connectivity"
+  ]
+}

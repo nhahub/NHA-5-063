@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_REPRODUCTION_NOT_INDEPENDENT_HUMAN_QA",
+  "images_sha256_verified": 6460,
+  "weights_sha256": "ebf284f008c350ca5c307e907212eb536c1234278d8611efa74786d25c61569c",
+  "test_csv_sha256": "a843d6e3d30acfc2d097b8ef41f20dcf0fb899c6418a3b1c9a9073ed2f02d449",
+  "threshold_version": "thr-ab7d0b5c",
+  "device": "CPU",
+  "torch_version": "2.10.0+cpu",
+  "label_or_prediction_differences": {
+    "true_type": 0,
+    "true_colour": 0,
+    "pred_type_raw": 0,
+    "pred_colour_raw": 0,
+    "pred_type": 0,
+    "pred_colour": 0
+  },
+  "max_confidence_delta": {
+    "type_conf": 6.798646850603163e-06,
+    "colour_conf": 4.7149192810014284e-06
+  }
+}
+type accuracy 0.9871517027863778 colour accuracy 0.721216848673947

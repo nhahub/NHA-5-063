@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "visual_counts": {
+    "category": 52,
+    "color": 29,
+    "full": 29,
+    "category_only": 23,
+    "held": 8
+  },
+  "title_counts": {
+    "type": 56,
+    "color": 56,
+    "held_attributes": 8
+  },
+  "original_ground_truth_sha256": "262d00aea313f95d3812e8e72326209fb6bde3d2858900a6c0dccff41135584f",
+  "v2_ground_truth_sha256": "d4b767d0c13004374a385c787408e58ea4b9059d3d69f973825684a250653a12",
+  "human_signoff": "PENDING"
+}

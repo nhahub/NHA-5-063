@@ -1,0 +1,48 @@
+original_colour,colour_family
+Black,black
+Charcoal,black
+White,white
+Off White,white
+Cream,white
+Grey,grey_silver
+Grey Melange,grey_silver
+Steel,grey_silver
+Silver,grey_silver
+Metallic,grey_silver
+Blue,blue
+Navy Blue,blue
+Turquoise Blue,blue
+Teal,blue
+Brown,brown
+Coffee Brown,brown
+Mushroom Brown,brown
+Taupe,brown
+Rust,brown
+Tan,brown
+Beige,beige_nude
+Nude,beige_nude
+Skin,beige_nude
+Red,red
+Maroon,red
+Burgundy,red
+Pink,pink
+Rose,pink
+Magenta,pink
+Purple,purple
+Lavender,purple
+Mauve,purple
+Green,green
+Sea Green,green
+Lime Green,green
+Fluorescent Green,green
+Olive,green
+Khaki,green
+Yellow,yellow
+Mustard,yellow
+Orange,orange
+Peach,orange
+Gold,gold
+Bronze,gold
+Copper,gold
+Multi,multi
+Unknown,unknown

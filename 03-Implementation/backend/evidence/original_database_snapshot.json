@@ -1,0 +1,18 @@
+{
+  "integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_key_violations": [],
+  "tables": {
+    "schema_migrations": 1,
+    "listings": 18,
+    "assessments": 72,
+    "assessment_findings": 144,
+    "assessment_evidence_flags": 93,
+    "suggested_fixes": 7,
+    "assessment_suggested_fixes": 36,
+    "seller_decisions": 2
+  }
+}

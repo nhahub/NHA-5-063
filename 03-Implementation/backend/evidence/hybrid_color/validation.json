@@ -1,0 +1,197 @@
+{
+  "counts": {
+    "verified": 6467,
+    "low_color_confidence": 1871,
+    "hints": 28,
+    "eligible_hints": 28,
+    "correct_hints": 17
+  },
+  "by_category": {
+    "accessories": {
+      "hints": 16,
+      "eligible": 16,
+      "correct": 9
+    },
+    "apparel": {
+      "hints": 9,
+      "eligible": 9,
+      "correct": 7
+    },
+    "footwear": {
+      "hints": 3,
+      "eligible": 3,
+      "correct": 1
+    }
+  },
+  "examples": [
+    {
+      "id": "32035",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 2
+    },
+    {
+      "id": "20466",
+      "category": "accessories",
+      "hint": "beige_nude",
+      "catalog_label": 5
+    },
+    {
+      "id": "38584",
+      "category": "apparel",
+      "hint": "green",
+      "catalog_label": 9
+    },
+    {
+      "id": "28831",
+      "category": "apparel",
+      "hint": "red",
+      "catalog_label": 4
+    },
+    {
+      "id": "13376",
+      "category": "footwear",
+      "hint": "grey_silver",
+      "catalog_label": 3
+    },
+    {
+      "id": "26350",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 1
+    },
+    {
+      "id": "51176",
+      "category": "accessories",
+      "hint": "black",
+      "catalog_label": 0
+    },
+    {
+      "id": "51901",
+      "category": "accessories",
+      "hint": "beige_nude",
+      "catalog_label": 7
+    },
+    {
+      "id": "55316",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 2
+    },
+    {
+      "id": "17086",
+      "category": "accessories",
+      "hint": "orange",
+      "catalog_label": 11
+    },
+    {
+      "id": "30725",
+      "category": "apparel",
+      "hint": "pink",
+      "catalog_label": 7
+    },
+    {
+      "id": "22639",
+      "category": "apparel",
+      "hint": "orange",
+      "catalog_label": 11
+    },
+    {
+      "id": "20365",
+      "category": "apparel",
+      "hint": "black",
+      "catalog_label": 4
+    },
+    {
+      "id": "28077",
+      "category": "apparel",
+      "hint": "green",
+      "catalog_label": 9
+    },
+    {
+      "id": "16957",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 0
+    },
+    {
+      "id": "19545",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 2
+    },
+    {
+      "id": "7662",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 1
+    },
+    {
+      "id": "43083",
+      "category": "apparel",
+      "hint": "black",
+      "catalog_label": 0
+    },
+    {
+      "id": "33409",
+      "category": "accessories",
+      "hint": "red",
+      "catalog_label": 6
+    },
+    {
+      "id": "7066",
+      "category": "accessories",
+      "hint": "blue",
+      "catalog_label": 0
+    },
+    {
+      "id": "4188",
+      "category": "apparel",
+      "hint": "blue",
+      "catalog_label": 3
+    },
+    {
+      "id": "17221",
+      "category": "accessories",
+      "hint": "blue",
+      "catalog_label": 3
+    },
+    {
+      "id": "17579",
+      "category": "apparel",
+      "hint": "grey_silver",
+      "catalog_label": 2
+    },
+    {
+      "id": "11158",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 2
+    },
+    {
+      "id": "4340",
+      "category": "footwear",
+      "hint": "red",
+      "catalog_label": 6
+    },
+    {
+      "id": "58914",
+      "category": "accessories",
+      "hint": "grey_silver",
+      "catalog_label": 8
+    },
+    {
+      "id": "10173",
+      "category": "footwear",
+      "hint": "black",
+      "catalog_label": 4
+    },
+    {
+      "id": "51348",
+      "category": "accessories",
+      "hint": "black",
+      "catalog_label": 2
+    }
+  ],
+  "interpretation": "validation diagnostic using frozen logits and catalog labels, not independent visual truth; no automated promotion"
+}

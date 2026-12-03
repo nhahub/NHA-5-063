@@ -1,0 +1,8 @@
+{
+  "status": "PENDING",
+  "reviewer_id": "",
+  "approved_at": "",
+  "gold_sha256": "2c17d1b58d1faf6291188c9567d39bc5ae00f04fab6b26d1142bf4a09e340ff8",
+  "dataset_version": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "notes": "M4 approved the v2 labels in chat; formal signoff timestamp and independent QA remain pending."
+}

@@ -1,0 +1,8 @@
+tee-match apparel 0.9985 black 0.9684 [('MATCH', 'TYPE_MATCH'), ('MATCH', 'COLOR_MATCH')] NEEDS_REVIEW
+tee-color-conflict apparel 0.9985 black 0.9684 [('MATCH', 'TYPE_MATCH'), ('MISMATCH', 'COLOR_CONFLICT')] NEEDS_REVIEW
+tee-type-conflict apparel 0.9985 black 0.9684 [('MISMATCH', 'TYPE_CONFLICT'), ('MATCH', 'COLOR_MATCH')] HIGH_PRIORITY
+tee-ambiguous apparel 0.9985 black 0.9684 [('UNDETERMINED', 'TEXT_CLAIM_UNCERTAIN'), ('MATCH', 'COLOR_MATCH')] NEEDS_REVIEW
+bag accessories 0.9981 black 0.7597 [('MATCH', 'TYPE_MATCH'), ('MISMATCH', 'COLOR_CONFLICT')] NEEDS_REVIEW
+flip-flop footwear 1.0 None None [('MATCH', 'TYPE_MATCH'), ('UNDETERMINED', 'IMAGE_PREDICTION_UNKNOWN')] NEEDS_REVIEW
+bag-match accessories 0.9981 black 0.7597 [('MATCH', 'TYPE_MATCH'), ('MATCH', 'COLOR_MATCH')] READY
+HTTP integration, queue, seller decision and restart: PASS

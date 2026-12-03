@@ -1,0 +1,7 @@
+{
+  "file": "best.pt",
+  "sha256": "ebf284f008c350ca5c307e907212eb536c1234278d8611efa74786d25c61569c",
+  "size_bytes": 3859618,
+  "thresholds_version": "thr-ab7d0b5c",
+  "weights_sha256_in_thresholds": "ebf284f008c350ca5c307e907212eb536c1234278d8611efa74786d25c61569c"
+}

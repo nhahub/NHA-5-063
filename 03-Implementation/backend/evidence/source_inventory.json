@@ -1,0 +1,87 @@
+{
+  "archives": [
+    {
+      "name": "SQLite schema, migrations, data access functions (1).zip",
+      "sha256": "3e65e96ee4ee776ea25b1c39070077999dbab677c416759507f96bd0d8243608",
+      "entries": 4
+    },
+    {
+      "name": "SmartListing_M6_Final_Preparation_Day5(1).zip",
+      "sha256": "47a514488841c57d8773e291406e17e027767b70487add0eae3ebbe78c36eddc",
+      "entries": 24
+    },
+    {
+      "name": "manual_test_set-20261128T125437Z-1-001.zip",
+      "sha256": "1c97b561c0f3ef417adeb89383efb4ba5aca1a7015d19c4db18c9d60657daa7c",
+      "entries": 1
+    },
+    {
+      "name": "mapping-20261128T125426Z-1-001.zip",
+      "sha256": "fee17d32a976bc0f88b1681cc3b8a2ec98abcbcaa3cd94a67c153b9fef73670a",
+      "entries": 7
+    },
+    {
+      "name": "processed-20261128T125417Z-1-001.zip",
+      "sha256": "d9f77f5b858c6ac781f14730361903de1d8b4e156a7282d51b6ee510ef6895da",
+      "entries": 4
+    },
+    {
+      "name": "smartlisting-copilot-day5 (1).zip",
+      "sha256": "b9f9a991bbe263640bc94d691dc30dc4130b2c1db0a1f4f659783622e335ea8d",
+      "entries": 3549
+    },
+    {
+      "name": "smartlisting-copilot-day5_nlp_Eited(2)(1).zip",
+      "sha256": "2ecb74aa55336f73d900d1e15a46a79b9ca37e6a026de447e3cc073c0ed83b41",
+      "entries": 3591
+    }
+  ],
+  "reference_documents": [
+    {
+      "name": "03-Requirements-Gathering.pdf",
+      "sha256": "2c6eb68f90b9fd37a99ec2f69983eaa5ce8d39f92c58621472b13fdc803379d1"
+    },
+    {
+      "name": "DOC-20261116-WA0243(1).pdf",
+      "sha256": "6746216b49a41f88c04e445e252249b662e983fb419bc55dcb7a308241f0f578"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "fastapi": "0.128.2",
+      "pydantic": "2.13.5",
+      "uvicorn": "0.48.0",
+      "pytest": "9.0.2",
+      "httpx": "0.28.1",
+      "starlette": "0.50.0"
+    }
+  },
+  "original_test_files": {
+    "tests/conftest.py": "90791676fbef7d4e6a625cc944a50e6202aa381149d7ab37525ed9c621a33338",
+    "tests/day4_helpers.py": "3f1b78d2c818ab063e4f005e89f33d1907db1d41b21f0fec1dada8fb9c617c5e",
+    "tests/repository_contract.py": "ba08405d5fd84c793656ed01fc2eb653f9e1195fd829b95a6047965a3eae7031",
+    "tests/test_api_day2.py": "019a42564fac375252d212f988ceb2884f7ca8ee3e2a9b1e8029a91b25eeea43",
+    "tests/test_api_day3.py": "dc3c0a05ca1b805c049902487b63521cdf865e5c96bd8b48a4246ddfdda7fb65",
+    "tests/test_api_stubs.py": "5a13569167ddf0f4d42b59668592b37a49a4edf6963904875b47aa7afc244092",
+    "tests/test_canonical_data_validator_day5.py": "f09ba224212fe112c54f0fed8aefeb2efd02190905d06e43323f9e124930df4e",
+    "tests/test_contract_examples.py": "923359a5f95213c5abddc7a4f5c212ae7dd57582f822e895f61699f546f579e0",
+    "tests/test_contract_validation_script.py": "a2c6ab40061ea7530eeb4c0a3616e711cf0ff31ca6fe3b47996218a297e30efc",
+    "tests/test_orchestrator.py": "c844e975a0e7eac82ee1cf1069f8038c5bc3d3fd48eb0158ccf90071ecd277fc",
+    "tests/test_policy.py": "604ee6895abf5cbbf91292eb5b4f78fa142ef9891cf2464bbb04fc8dbf42015c",
+    "tests/test_provider_adapters.py": "feaba6801f1734f683487b2eb7c2ca60abd50006ad297f85080421352cba03e7",
+    "tests/test_provider_conformance.py": "9e0110b7608075641bdf2eb51462743c134757667ac2b69961593e6f01730b28",
+    "tests/test_provider_interfaces.py": "23de632c6d01f91b36e92affb52e78aaa04632fc5c3b3645412017bbb5460cfc",
+    "tests/test_repository_contract.py": "1221ec22ba62a0d985135c02d7ef2ed7a4a0010fcc1ff763dddaa117be930aac",
+    "tests/test_review_policy_day4.py": "3cf7b313581caf0c53bc7527fb262f45869e0903816bd201cda4ab3f3a75fa1d",
+    "tests/test_review_queue.py": "6183340ed45c5efcd48cb858fb2ad34f4aad45e69aeb1c5acca44b52449a7b63",
+    "tests/test_schemas.py": "8f32d2935c1068977dba7aa7bc0534c2c1305877e973628b200a4dcffa8d719f",
+    "tests/test_seller_decision.py": "e7862a805dc1563e9011f249d54935af5387795bbec3205f146fcbffd36da43f",
+    "tests/test_sqlite_api_day5.py": "1952738e48d62cca1d95f1028c70feaf158ebb0f9339f27af0872d016134bb52",
+    "tests/test_sqlite_repository.py": "540810b864d8856dc8da019bed076abf6ef3d2372b96864eef5d65b3421aa0ba",
+    "tests/test_suggestions_api_day4.py": "82d515e01a4bdd5ebbca3c368e3bc0b00280813224b0d3168de69284b901f25f",
+    "tests/test_suggestion_engine.py": "bfb67df6f6ed863248da492bf8188c8f622ac8a17761da156f59aba8a6256e80",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "error": {
+    "code": "LISTING_NOT_FOUND",
+    "message": "No such listing",
+    "details": null,
+    "planned_for": null,
+    "request_id": "demo-req-0001"
+  }
+}

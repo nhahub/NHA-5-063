@@ -1,0 +1,3 @@
+# Optional only; compatible with existing torch environment. No training.
+transformers==4.48.3
+safetensors>=0.4.5,<1

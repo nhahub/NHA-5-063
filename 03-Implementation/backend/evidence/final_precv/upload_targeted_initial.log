@@ -1,0 +1,14 @@
+...................F                                                     [100%]
+=================================== FAILURES ===================================
+___________________ test_real_rejects_unvalidated_reference ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-4/test_real_rejects_unvalidated_0')
+
+    def test_real_rejects_unvalidated_reference(tmp_path):
+>       from test_final_precv import ContractDouble
+E       ModuleNotFoundError: No module named 'test_final_precv'
+
+tests/test_image_upload.py:30: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_image_upload.py::test_real_rejects_unvalidated_reference - ModuleNotFoundError: No module named 'test_final_precv'
+1 failed, 19 passed in 0.65s

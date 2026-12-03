@@ -1,0 +1,18 @@
+# Environment that produced the reported results (Windows, Lenovo i7-13620H, 16 GB RAM, Intel iGPU, no NVIDIA GPU).
+# DirectML note: torch 2.4.1 / torchvision 0.19.1 / torch-directml 0.2.5.dev240914 are a matched set.
+# DO NOT upgrade any of the three without re-testing training AND inference on DirectML.
+# The CPU wheels are intentional: the DirectML plugin supplies the accelerator backend (device 'privateuseone:0').
+python==3.12.10          # interpreter, not pip-installable
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+torch-directml==0.2.5.dev240914
+transformers==4.56.1
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy==2.5.5
+tensorboard==2.21.0
+safetensors                # installed; version not recorded in the handoff (Needs verification: run `pip freeze`)
+pytest                     # installed; version not recorded in the handoff (Needs verification)
+# Also used by the reference code: scipy, pillow, matplotlib (versions not recorded in the handoff).
+# The repository's requirements.txt (torch>=2.2 etc.) is a generic file and does NOT pin this working set.
+# To capture exact versions: pip freeze > requirements_frozen.txt   (run inside the .venv)

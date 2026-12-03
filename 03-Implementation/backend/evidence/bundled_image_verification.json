@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "splits": {
+    "train": {
+      "verified_images": 30743,
+      "archive": "clean/train.zip"
+    },
+    "val": {
+      "verified_images": 6467,
+      "archive": "clean/val.zip"
+    },
+    "test": {
+      "verified_images": 6460,
+      "archive": "clean/test.zip"
+    }
+  },
+  "total": 43670,
+  "cross_split_exact_sha256_groups": 0,
+  "scope": "Every bundled image verified against signed clean manifest; no new near-duplicate inference."
+}

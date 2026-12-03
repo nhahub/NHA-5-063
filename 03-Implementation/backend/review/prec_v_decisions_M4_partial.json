@@ -1,0 +1,171 @@
+{
+  "status": "PARTIAL_M4_APPROVAL",
+  "reviewer_id": "M4",
+  "approved_at": "",
+  "basis": "Explicit user approvals in chat; independent QA pending; no invented timestamps",
+  "dataset_sha256": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "mapping_version": "cc89b9419c8d",
+  "ground_truth_sha256": "262d00aea313f95d3812e8e72326209fb6bde3d2858900a6c0dccff41135584f",
+  "review_register_sha256": "b70e4132c685ff9ec4db57bbfa7cb8b4151dbe5834fdbc9d4ffe15a2def0bce9",
+  "mapping_gaps": [
+    {
+      "product_id": "57699",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    },
+    {
+      "product_id": "43285",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    },
+    {
+      "product_id": "40826",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    },
+    {
+      "product_id": "44016",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    },
+    {
+      "product_id": "12529",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    },
+    {
+      "product_id": "37701",
+      "proposal": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "decision": "RETAIN_FROZEN_WITH_EXCEPTION",
+      "reason": "M4-MAP-001 source taxonomy exception"
+    }
+  ],
+  "manual_requests": [
+    {
+      "case_id": "MAN-000002",
+      "attribute": "color",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "HOLD",
+      "reason": "M4-GT-001 visual review decision"
+    },
+    {
+      "case_id": "MAN-000013",
+      "attribute": "color",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "RETAIN",
+      "reason": "M4-GT-001 visual review decision"
+    },
+    {
+      "case_id": "MAN-000015",
+      "attribute": "color",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "HOLD",
+      "reason": "M4-GT-001 visual review decision"
+    },
+    {
+      "case_id": "MAN-000042",
+      "attribute": "category",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "RETAIN",
+      "reason": "M4-GT-001 visual review decision"
+    },
+    {
+      "case_id": "MAN-000054",
+      "attribute": "category",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "RETAIN",
+      "reason": "M4-GT-001 visual review decision"
+    },
+    {
+      "case_id": "MAN-000054",
+      "attribute": "color",
+      "proposal": "REVIEW_IMAGE_HOLD_IF_AMBIGUOUS",
+      "decision": "HOLD",
+      "reason": "M4-GT-001 visual review decision"
+    }
+  ],
+  "technical_decisions": [
+    {
+      "id": "P01",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P02",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P03",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P04",
+      "decision": "APPROVED",
+      "reason": "M4-POL-001 cross-master category CRITICAL"
+    },
+    {
+      "id": "P05",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P06",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P07",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P08",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P09",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P10",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P11",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "id": "P12",
+      "decision": "APPROVED",
+      "reason": "M4-NLP-001 112 RETAIN 8 HOLD"
+    }
+  ],
+  "nlp_claim_gold_status": "M4_APPROVED_PARTIAL",
+  "independent_qa_status": "PENDING",
+  "ground_truth_v2_sha256": "d4b767d0c13004374a385c787408e58ea4b9059d3d69f973825684a250653a12",
+  "nlp_claim_gold_v2_sha256": "2c17d1b58d1faf6291188c9567d39bc5ae00f04fab6b26d1142bf4a09e340ff8",
+  "approved_manual_counts": {
+    "category": 52,
+    "color": 29,
+    "full_listing": 29
+  },
+  "approved_title_counts": {
+    "type": 56,
+    "color": 56,
+    "held_attributes": 8
+  },
+  "policy_implementation_notes": {
+    "M4-POL-001": "REAL cross-master CRITICAL; confirmed color MAJOR; Missing retains API NONE + MISSING status pending INFO enum decision; minor shade rule not enabled; other review policies still provisional"
+  }
+}

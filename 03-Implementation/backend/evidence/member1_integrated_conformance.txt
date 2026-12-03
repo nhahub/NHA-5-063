@@ -1,0 +1,6 @@
+PASS: Provider Interfaces
+PASS: NLP Provider Conformance
+PASS: Mismatch Provider Conformance
+
+--- ALL CONFORMANCE TESTS PASSED ---
+integrated conformance exit=0

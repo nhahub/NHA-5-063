@@ -1,0 +1,15 @@
+﻿id,owner,finding,status,change_or_disposition,evidence,human_review_required
+D-C01,M1,Arabic lexicalized lipstick falsely extracted red,FIXED,Mask recognized product phrase for color only; preserve offsets,targeted_extended.log; qa_targeted.log,Owner acceptance
+D-C02,M1/M2,Five source color aliases not extracted,FIXED,Added exact mapped synonyms; Skin excluded,targeted_extended.log,Owner acceptance
+D-C03,M6,Official CV color did not require frozen manifest; stub provenance could be blank,FIXED,Strict official CLI gate; historical helper unchanged,targeted_extended.log,Owner acceptance
+D-C04,M6,Freeze did not bind validation hash and dataset version,FIXED,"Bind actual validation-only reference digest, model version, dataset SHA",targeted_extended.log,Human freeze pending
+D-C05,M6,Manual final evaluation lacked new review adjudication gate,FIXED,Pending signoff and digest-bound adjudication,qa_targeted.log,Authorized reviewer pending
+D-C06,M2,Initial source archive exact member audit included desktop.ini,FIXED,Record non-image files separately; verify actual JPEG membership,data_audit_initial_failure.log; data_audit.json,No
+D-C07,M2,Six composite mapping gaps,OPEN,Retain original frozen mapping,data_audit.json,M2/M4 policy
+D-C08,M2/M6,Near-duplicate candidate groups not globally adjudicated,OPEN,Review report; no automatic removal,near_duplicate/report.json,Yes
+D-C09,M2/M6,Six new potential manual attribute issues,OPEN,"Proposed holds, approved file unchanged",review/independent_disagreement_register.csv,Yes
+D-C10,M3/M4,No real CV or frozen confidence thresholds,BLOCKED,Await real artifacts,evaluation/threshold_freeze_release_PENDING.json,Yes
+D-C11,M5/M4,No actual Streamlit or upload integration,BLOCKED,Await frontend and actual image handling,qa/docs/NFR_VERIFICATION.md,Yes
+D-C12,M4/team,Routing and severity policy unresolved,OPEN,Preserve provisional config,docs/DECISION_REGISTER.md,Yes
+D-C13,M1/M6,No separately approved claim-extraction gold,BLOCKED,Prepared pending claim manifest and executable evaluator,nlp_claim_pending.log,Yes
+D-C14,Environment,Global pip check preinstalled moviepy/Pillow conflict,OPEN,Use isolated environment; no runtime test failure,pip_check.log,No

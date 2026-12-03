@@ -1,0 +1,64 @@
+..........FF...........................                                  [100%]
+=================================== FAILURES ===================================
+_________________ test_manifest_ids_unique_and_splits_correct __________________
+
+    def test_manifest_ids_unique_and_splits_correct():
+        rows = load_rows()
+>       assert len(rows) == 44419
+E       AssertionError: assert 43670 == 44419
+E        +  where 43670 = len([{'image_path': 'train/13106.jpg', 'label_color': 'blue', 'label_type': 'apparel', 'product_id': '13106', ...}, {'imag..._path': 'train/10130.jpg', 'label_color': 'grey_silver', 'label_type': 'accessories', 'product_id': '10130', ...}, ...])
+
+qa/evaluation/test_master5_protocol.py:19: AssertionError
+______________________ test_other_limited_support_counts _______________________
+
+    def test_other_limited_support_counts():
+        counts = Counter(r['split'] for r in load_rows() if r['label_type'] == 'other')
+>       assert counts == {'train': 94, 'validation': 20, 'test': 17}
+E       AssertionError: assert Counter({'tra..., 'test': 16}) == {'test': 17, ...lidation': 20}
+E         
+E         Omitting 1 identical items, use -vv to show
+E         Differing items:
+E         {'test': 16} != {'test': 17}
+E         Left contains 1 more item:
+E         {'val': 20}
+E         Right contains 1 more item:
+E         {'validation': 20}
+E         
+E         Full diff:
+E         + Counter({
+E         - {
+E         -     'test': 17,
+E               'train': 94,
+E         -     'validation': 20,
+E         ?         -------
+E         +     'val': 20,
+E         - }
+E         +     'test': 16,
+E         + })
+
+qa/evaluation/test_master5_protocol.py:26: AssertionError
+=========================== short test summary info ============================
+FAILED qa/evaluation/test_master5_protocol.py::test_manifest_ids_unique_and_splits_correct - AssertionError: assert 43670 == 44419
+ +  where 43670 = len([{'image_path': 'train/13106.jpg', 'label_color': 'blue', 'label_type': 'apparel', 'product_id': '13106', ...}, {'imag..._path': 'train/10130.jpg', 'label_color': 'grey_silver', 'label_type': 'accessories', 'product_id': '10130', ...}, ...])
+FAILED qa/evaluation/test_master5_protocol.py::test_other_limited_support_counts - AssertionError: assert Counter({'tra..., 'test': 16}) == {'test': 17, ...lidation': 20}
+  
+  Omitting 1 identical items, use -vv to show
+  Differing items:
+  {'test': 16} != {'test': 17}
+  Left contains 1 more item:
+  {'val': 20}
+  Right contains 1 more item:
+  {'validation': 20}
+  
+  Full diff:
+  + Counter({
+  - {
+  -     'test': 17,
+        'train': 94,
+  -     'validation': 20,
+  ?         -------
+  +     'val': 20,
+  - }
+  +     'test': 16,
+  + })
+2 failed, 37 passed in 0.54s

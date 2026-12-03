@@ -1,0 +1,21 @@
+........................................................................ [  9%]
+........................................................................ [ 18%]
+........................................................................ [ 28%]
+........................................................................ [ 37%]
+........................................................................ [ 47%]
+........................................................................ [ 56%]
+........................................................................ [ 65%]
+........................................................................ [ 75%]
+........................................................................ [ 84%]
+........................................................................ [ 94%]
+.............................................                            [100%]
+============================= slowest 8 durations ==============================
+3.22s call     tests/test_provider_conformance.py::test_check_provider_script
+3.12s call     tests/test_m3_real_integration.py::test_real_m3_upload_assess_sqlite
+2.01s call     tests/test_contract_examples.py::test_examples_are_stable_and_deterministic
+1.94s call     tests/test_contract_validation_script.py::test_check_mode_detects_drift
+1.63s call     tests/test_contract_validation_script.py::test_check_mode_never_rewrites_files
+1.38s call     tests/test_provider_conformance.py::test_scenario_script_and_published_scenarios_file
+1.05s call     m3_tests/test_pipeline.py::test_evaluate_arrays_counts_abstentions_and_masks_neutral
+0.97s call     tests/test_provider_conformance.py::test_check_repository_script
+765 passed in 26.63s

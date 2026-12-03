@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/completion_work/smartlisting-copilot/backend/scripts/three_member_data_audit.py", line 45, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--source',type=Path,required=True);p.add_argument('--output',type=Path,default=Path('evidence/completion/data_audit.json'));a=p.parse_args();run(a.source,Path.cwd(),a.output)
+                                                                                                                                                                                             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/completion_work/smartlisting-copilot/backend/scripts/three_member_data_audit.py", line 33, in run
+    actual=[x.filename for x in z.infolist() if not x.is_dir()]; assert len(actual)==len(set(actual)); assert set(actual)=={r['archive_member'] for r in subset}
+                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

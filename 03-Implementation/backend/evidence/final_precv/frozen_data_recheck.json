@@ -1,0 +1,7 @@
+{
+  "clean/clean_image_manifest.csv": true,
+  "clean/quarantine.csv": true,
+  "clean/test.csv": true,
+  "clean/train.csv": true,
+  "clean/val.csv": true
+}

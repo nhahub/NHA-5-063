@@ -1,0 +1,87 @@
+INFO:     Started server process [25731]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:38403 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39488 - "GET /health HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 7.766, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-001", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "07def8f621904665", "review_state": "READY", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+INFO:     127.0.0.1:39502 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39512 - "GET /listings/DEMO-LST-001 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 3.068, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-003", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "f5bfa8e56e5746fc", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["REPLACEMENT_POLICY_DISABLED"]}
+INFO:     127.0.0.1:39522 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39526 - "GET /listings/DEMO-LST-003 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 3.082, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-002", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "b269a96ca0794b22", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+INFO:     127.0.0.1:39538 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39542 - "GET /listings/DEMO-LST-002 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.561, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-004", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "bb0dc54f771441fd", "review_state": "READY", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["MISSING_CLAIM_OBSERVED"]}
+INFO:     127.0.0.1:39552 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39558 - "GET /listings/DEMO-LST-004 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.999, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-005", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "4fa5aa26e3f84417", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39562 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39572 - "GET /listings/DEMO-LST-005 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 3.08, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-006", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "f6495c92ffb44271", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39582 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39594 - "GET /listings/DEMO-LST-006 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.883, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-UNSUPPORTED-TYPE", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "17532a7249254726", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39608 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39610 - "GET /listings/DEMO-UNSUPPORTED-TYPE HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.859, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-010", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "aef06356e159448c", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39620 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39622 - "GET /listings/DEMO-LST-010 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.53, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-LST-013", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "e654aa8b3c6e4f60", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39628 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39636 - "GET /listings/DEMO-LST-013 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 4.986, "error_codes": ["CV_PROVIDER_UNAVAILABLE"], "event": "assessment_completed", "listing_id": "DEMO-FAIL-CV", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "FAILED", "mismatch": "NOT_RUN", "nlp": "OK"}, "request_id": "c3870210285844c9", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39648 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39658 - "GET /listings/DEMO-FAIL-CV HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.28, "error_codes": ["PROVIDER_OUTPUT_INVALID"], "event": "assessment_completed", "listing_id": "DEMO-MALFORMED-CV", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "FAILED", "mismatch": "NOT_RUN", "nlp": "OK"}, "request_id": "09599b74ae634921", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39670 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39672 - "GET /listings/DEMO-MALFORMED-CV HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.469, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-UNKNOWN-CV", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "736d0ecd7ef749a6", "review_state": "NEEDS_REVIEW", "suggestion_count": 0, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+INFO:     127.0.0.1:39680 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39690 - "GET /listings/DEMO-UNKNOWN-CV HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 3.256, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-AR-002", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "026f35fe6feb4b79", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+INFO:     127.0.0.1:39692 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39696 - "GET /listings/DEMO-AR-002 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.24, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-AR-001", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "d8d3106417964d82", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["NO_DISPLAY_VOCABULARY"]}
+INFO:     127.0.0.1:39706 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39718 - "GET /listings/DEMO-AR-001 HTTP/1.1" 200 OK
+{"contract_version": "1.0.0-draft", "duration_ms": 2.906, "error_codes": [], "event": "assessment_completed", "listing_id": "DEMO-UNI-001", "mode": "STUB", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "68b1ba72a3254afc", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": []}
+INFO:     127.0.0.1:39728 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39740 - "GET /listings/DEMO-UNI-001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39752 - "GET /review-queue?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39758 - "POST /listings/DEMO-LST-002/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39766 - "POST /listings/DEMO-LST-002/decisions HTTP/1.1" 201 Created
+{"contract_version": "1.0.0-draft", "error_code": "SUGGESTION_ALREADY_DECIDED", "event": "request_error", "request_id": "2a8fd90a49cd48fe", "status": 409}
+INFO:     127.0.0.1:39774 - "POST /listings/DEMO-LST-002/decisions HTTP/1.1" 409 Conflict
+{"contract_version": "1.0.0-draft", "error_code": "INVALID_SELLER_DECISION", "event": "request_error", "request_id": "cdebe4f576de40f9", "status": 422}
+INFO:     127.0.0.1:39788 - "POST /listings/DEMO-AR-002/decisions HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:39802 - "POST /listings/DEMO-AR-002/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39810 - "POST /listings/DEMO-AR-002/decisions HTTP/1.1" 201 Created
+{"contract_version": "1.0.0-draft", "error_code": "SUGGESTION_ALREADY_DECIDED", "event": "request_error", "request_id": "37a5d8187be14ac3", "status": 409}
+INFO:     127.0.0.1:39814 - "POST /listings/DEMO-AR-002/decisions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:39828 - "POST /listings/DEMO-UNI-001/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39834 - "POST /listings/DEMO-UNI-001/decisions HTTP/1.1" 201 Created
+{"contract_version": "1.0.0-draft", "error_code": "SUGGESTION_ALREADY_DECIDED", "event": "request_error", "request_id": "802de1d2e47d4af2", "status": 409}
+INFO:     127.0.0.1:39850 - "POST /listings/DEMO-UNI-001/decisions HTTP/1.1" 409 Conflict
+{"contract_version": "1.0.0-draft", "error_code": "INVALID_LISTING_INPUT", "event": "request_error", "request_id": "96f9dc6ccdd84718", "status": 422}
+INFO:     127.0.0.1:39866 - "POST /assess HTTP/1.1" 422 Unprocessable Content
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [25731]
+INFO:     Started server process [25820]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:35669 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44568 - "GET /listings/DEMO-LST-002 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44574 - "POST /listings/DEMO-LST-002/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:44588 - "GET /listings/DEMO-AR-002 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44590 - "POST /listings/DEMO-AR-002/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:44606 - "GET /listings/DEMO-UNI-001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44616 - "POST /listings/DEMO-UNI-001/decisions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:44618 - "GET /review-queue?limit=100 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [25820]

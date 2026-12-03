@@ -1,0 +1,32 @@
+%% M3 as-built architecture (CV component) - paste into any Mermaid renderer
+flowchart LR
+  subgraph Data["M2 - frozen clean splits"]
+    TR[train.csv] --- VA[val.csv] --- TE[test.csv]
+    IMG[(images_split/)]
+  end
+  subgraph Offline["M3 offline pipeline (run order 1 to 6)"]
+    A1["1 audit_data<br/>ids disjoint, 0 exact duplicates,<br/>quality_config.json (train only)"]
+    A2["2 clip_baseline<br/>zero-shot type + colour"]
+    A3["3 train_transfer<br/>MobileNetV3 / ResNet18, 2 heads<br/>best epoch chosen on val"]
+    A4["4 calibrate<br/>temperature scaling + tau<br/>FROZEN on val -> thresholds.json"]
+    A5["5 evaluate<br/>test run, evidence package"]
+    A6["6 latency<br/>20 warmed inferences"]
+    A1 --> A3
+    A2 --> A5
+    A3 -->|val_logits.npz, best.pt| A4
+    A4 -->|thresholds.json| A5
+    A4 --> A6
+  end
+  subgraph Runtime["Runtime (inside M4 FastAPI process)"]
+    CV["cv_infer.CVInference<br/>versioned loader"]
+    QC["quality.py<br/>blur / size / brightness"]
+    VE["VisualEvidence"]
+    CV --> QC --> VE
+  end
+  Data --> A1
+  IMG --> A3
+  A3 -. weights .-> CV
+  A4 -. thresholds .-> CV
+  VE --> M4["M4 /assess orchestration"]
+  VE --> M1["M1 mismatch rules"]
+  A5 --> M6["M6 independent audit<br/>run_config, predictions, metrics,<br/>confusion matrices, error cases"]

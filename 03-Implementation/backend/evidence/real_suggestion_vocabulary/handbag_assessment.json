@@ -1,0 +1,261 @@
+{
+  "mode": "REAL",
+  "banner": "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+  "contract_version": "1.0.0-draft",
+  "review_policy_status": "PROPOSED",
+  "listing_id": "handbag-color-recheck",
+  "evidence_flags": [
+    "NLP_TYPE_TITLE_TAXONOMY_V1"
+  ],
+  "execution": {
+    "request_id": "ae5c2533c4d24298",
+    "contract_version": "1.0.0-draft",
+    "mode": "REAL",
+    "duration_ms": 48.868,
+    "steps": [
+      {
+        "name": "validate_input",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      },
+      {
+        "name": "cv",
+        "status": "OK",
+        "duration_ms": 46.636,
+        "error_code": null
+      },
+      {
+        "name": "nlp",
+        "status": "OK",
+        "duration_ms": 14.299,
+        "error_code": null
+      },
+      {
+        "name": "mismatch",
+        "status": "OK",
+        "duration_ms": 0.665,
+        "error_code": null
+      },
+      {
+        "name": "policy",
+        "status": "OK",
+        "duration_ms": 0.0,
+        "error_code": null
+      },
+      {
+        "name": "suggestions",
+        "status": "OK",
+        "duration_ms": 0.199,
+        "error_code": null
+      }
+    ]
+  },
+  "provider_status": {
+    "cv": {
+      "status": "OK",
+      "mode": "REAL",
+      "is_stub": false,
+      "error_code": null
+    },
+    "nlp": {
+      "status": "OK",
+      "mode": "REAL",
+      "is_stub": false,
+      "error_code": null
+    },
+    "mismatch": {
+      "status": "OK",
+      "mode": "REAL",
+      "is_stub": false,
+      "error_code": null
+    }
+  },
+  "policy": {
+    "policy_id": "INTERIM-PROPOSED-0",
+    "policy_status": "PROPOSED",
+    "rules_applied": [
+      {
+        "rule_id": "INV-MISMATCH-NEVER-READY",
+        "category": "APPROVED_INVARIANT",
+        "effect": "review required"
+      },
+      {
+        "rule_id": "Q-01-SINGLE-MAJOR",
+        "category": "UNRESOLVED",
+        "effect": "-> NEEDS_REVIEW (temporary default)"
+      }
+    ]
+  },
+  "visual_evidence": {
+    "listing_id": "handbag-color-recheck",
+    "predicted_type": "accessories",
+    "predicted_color": "brown",
+    "type_state": "PREDICTED",
+    "color_state": "PREDICTED",
+    "type_confidence": 0.9996,
+    "color_confidence": 0.9715,
+    "clip_type": null,
+    "image_flags": [],
+    "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+    "provider_meta": {
+      "provider_name": "m3_mobilenet_v3_small",
+      "mode": "REAL",
+      "is_stub": false,
+      "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+    }
+  },
+  "text_claims": {
+    "listing_id": "handbag-color-recheck",
+    "claimed_type": "accessories",
+    "claimed_color": "red",
+    "source_spans": [
+      {
+        "attribute": "COLOR",
+        "text": "Red",
+        "start": 8,
+        "end": 11,
+        "source_field": "title"
+      },
+      {
+        "attribute": "PRODUCT_TYPE",
+        "text": "Handbag",
+        "start": 20,
+        "end": 27,
+        "source_field": "title"
+      }
+    ],
+    "language_tag": "en",
+    "extraction_flags": [
+      "TYPE_TITLE_TAXONOMY_V1"
+    ],
+    "provider_meta": {
+      "provider_name": "real_nlp_catalog",
+      "mode": "REAL",
+      "is_stub": false,
+      "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+    }
+  },
+  "mismatch_report": {
+    "listing_id": "handbag-color-recheck",
+    "attributes": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 0.9996,
+        "image_value": "accessories",
+        "text_value": "accessories"
+      },
+      {
+        "name": "COLOR",
+        "status": "MISMATCH",
+        "reason_code": "COLOR_CONFLICT",
+        "severity": "MAJOR",
+        "confidence": 0.9715,
+        "image_value": "brown",
+        "text_value": "red"
+      }
+    ],
+    "rule_version": "day6-cc89b9419c8d-c2c4cbd96b",
+    "provider_meta": {
+      "provider_name": "real_mismatch",
+      "mode": "REAL",
+      "is_stub": false,
+      "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+    }
+  },
+  "assessment": {
+    "listing_id": "handbag-color-recheck",
+    "mismatch_report": {
+      "listing_id": "handbag-color-recheck",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9996,
+          "image_value": "accessories",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.9715,
+          "image_value": "brown",
+          "text_value": "red"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d-c2c4cbd96b",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "overall_severity": "MAJOR",
+    "inconsistency_level": "SINGLE_ATTRIBUTE",
+    "review_state": "NEEDS_REVIEW",
+    "evidence_flags": [
+      "NLP_TYPE_TITLE_TAXONOMY_V1"
+    ],
+    "assessed_at": "2026-12-03T06:50:09.029905Z",
+    "mode": "REAL"
+  },
+  "suggested_fixes": [
+    {
+      "suggestion_id": "SUG-3d29aafb6172ee3b6d9d",
+      "listing_id": "handbag-color-recheck",
+      "field": "COLOR",
+      "original_text": "Women's Red Leather Handbag",
+      "proposed_text": "Women's Brown Leather Handbag",
+      "reason_code": "COLOR_CONFLICT",
+      "template_id": "COLOR_CONFLICT_REPLACE_V1",
+      "status": "PROPOSED"
+    }
+  ],
+  "provider_issues": [],
+  "suggestion_views": [
+    {
+      "suggestion_id": "SUG-3d29aafb6172ee3b6d9d",
+      "field": "COLOR",
+      "kind": "REPLACEMENT",
+      "template_id": "COLOR_CONFLICT_REPLACE_V1",
+      "template_version": "1",
+      "reason_code": "COLOR_CONFLICT",
+      "status": "PROPOSED",
+      "requires_seller_decision": true,
+      "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+    }
+  ],
+  "suggestion_skipped": [],
+  "suggestion_issues": [],
+  "suggestion_policy": {
+    "config_id": "SUGGEST-INTERIM-0",
+    "status": "PROPOSED",
+    "min_confidence": 0.7,
+    "allow_type_replacement": false,
+    "suggest_missing_attribute": false,
+    "blocking_image_flags": [
+      "BLUR",
+      "BLURRY",
+      "IMAGE_BLUR",
+      "IMAGE_BLURRY",
+      "IMAGE_LOW_BRIGHTNESS",
+      "IMAGE_LOW_RESOLUTION",
+      "IMAGE_TOO_BRIGHT",
+      "IMAGE_UNREADABLE",
+      "LOW_BRIGHTNESS",
+      "LOW_RESOLUTION"
+    ]
+  },
+  "storage": {
+    "kind": "SqliteRepository",
+    "durable": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "USER_ATTESTED_APPROVAL",
+  "reviewer_id": "M4",
+  "date": "2026-11-28",
+  "delegation": "User states team delegated approval; not independently verified",
+  "user_statement": "أنا Member 4 وأعتمد القرارات السبعة بعد مراجعتها، ومفوض من الفريق بالاعتماد. جهز ملفات التسليم الموحدة وسجل الاعتماد باسم M4.",
+  "decisions": [
+    "Master 5 only",
+    "43670 clean images",
+    "9608 synthetic rule fixtures only",
+    "Exclude unclear color",
+    "Restore MAN-000025 and MAN-000031; hold five remaining flagged cases",
+    "Approve 52 category, 32 color, 32 full listing",
+    "Retain original mapping pending revised policy"
+  ],
+  "approved_counts": {
+    "category": 52,
+    "color": 32,
+    "full_listing": 32
+  },
+  "ground_truth_sha256": "262d00aea313f95d3812e8e72326209fb6bde3d2858900a6c0dccff41135584f",
+  "image_manifest_sha256": "ee63111fbd0a5b5bf81571a31c487454e0a81b4cf63c8e6081dd69a08d1d408a",
+  "model_metrics": null,
+  "threshold_freeze_status": "PENDING"
+}

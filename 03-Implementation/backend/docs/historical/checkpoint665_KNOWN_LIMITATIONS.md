@@ -1,0 +1,8 @@
+# Day 6 limitations and blockers
+
+- MOCK CV only; no verified model/weights, image data, calibration or real held-out predictions. Real image quality and model accuracy are not verified. Unknown CV fixture IDs are uncertain.
+- Five main classes cannot detect same-master detailed type differences. Ambiguous source mappings are not automatically resolved. Six composite mapping gaps and draft manual-label discrepancies await M2/M6 review.
+- NLP uses title-only EN/AR exact lexicons and rules, not a trained classifier; arbitrary unknown terms, mixed language and complex syntax remain limited. No new fuzzy algorithm, description extraction, unrelated attributes or external publishing. Multi-claim spans cannot be represented by the single-value shared schema; ambiguous claims are not treated as certain.
+- Existing provisional policy: one or multiple Major -> NEEDS_REVIEW; optional missing -> READY with explicit MISSING; Critical -> HIGH_PRIORITY. FRS differs on different-group Critical, two Major escalation and missing-claim routing. Q-01/Q-02 and missing rule remain open. Confidence 0.70 is provisional. Listing Quality Score not implemented/verified.
+- Raw CV/NLP provider objects not separately persisted; proposal status not materialized after decisions and GET listing does not expose full history. Existing database schema retained. No Streamlit implementation provided in sources; UI usability/demo and NFR verification remain pending.
+- Linux execution only; PowerShell instructions supplied but not executed on Windows. Dependency pins cover core packages tested, not all transitives. No production deployment/security/performance certification or supervisor approval.

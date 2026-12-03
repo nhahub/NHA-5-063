@@ -1,0 +1,69 @@
+{
+  "policy": "quarantine all cross-split exact byte duplicate groups, no reassignment",
+  "splits": {
+    "train": {
+      "before": 31093,
+      "removed": 350,
+      "after": 30743,
+      "classes_before": {
+        "apparel": 14952,
+        "footwear": 6484,
+        "accessories": 7904,
+        "personal care": 1659,
+        "other": 94
+      },
+      "classes_after": {
+        "apparel": 14620,
+        "footwear": 6484,
+        "accessories": 7889,
+        "personal care": 1656,
+        "other": 94
+      }
+    },
+    "val": {
+      "before": 6663,
+      "removed": 196,
+      "after": 6467,
+      "classes_before": {
+        "accessories": 1669,
+        "personal care": 345,
+        "apparel": 3254,
+        "footwear": 1375,
+        "other": 20
+      },
+      "classes_after": {
+        "accessories": 1663,
+        "personal care": 344,
+        "apparel": 3066,
+        "footwear": 1374,
+        "other": 20
+      }
+    },
+    "test": {
+      "before": 6663,
+      "removed": 203,
+      "after": 6460,
+      "classes_before": {
+        "apparel": 3186,
+        "accessories": 1701,
+        "footwear": 1360,
+        "personal care": 399,
+        "other": 17
+      },
+      "classes_after": {
+        "apparel": 2995,
+        "accessories": 1693,
+        "footwear": 1359,
+        "personal care": 397,
+        "other": 16
+      }
+    }
+  },
+  "original_cross_split_groups": 334,
+  "remaining_cross_split_groups": 0,
+  "quarantined_rows": 749,
+  "manual_ids_quarantined": [],
+  "images_written": false,
+  "requires_retraining_and_validation_recalibration": true,
+  "near_duplicate_audit_performed": false
+}

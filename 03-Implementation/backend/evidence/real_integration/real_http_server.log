@@ -1,0 +1,16 @@
+INFO:     Started server process [12239]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:48591 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60428 - "POST /uploads/images HTTP/1.1" 201 Created
+{"contract_version": "1.0.0-draft", "duration_ms": 94.632, "error_codes": [], "event": "assessment_completed", "listing_id": "REAL-SMOKE-93312a8fb15842cb", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "c2a0c9e144bb41ae", "review_state": "HIGH_PRIORITY", "suggestion_count": 2, "suggestion_issue_codes": [], "suggestion_skip_codes": ["REPLACEMENT_POLICY_DISABLED"]}
+INFO:     127.0.0.1:60428 - "POST /assess HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60428 - "GET /listings/REAL-SMOKE-93312a8fb15842cb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60444 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60460 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [12239]

@@ -1,0 +1,13 @@
+> Current handoff: REAL launcher uses proposed FRS_CANDIDATE routing (missing claims require review; two MAJOR escalate). See [PRE_FRONTEND_HANDOFF.md](PRE_FRONTEND_HANDOFF.md). Execution duration is orchestrator wall time; CV and NLP overlap. API remains draft.
+
+# Frontend integration handoff — REAL backend
+
+Start the backend from `backend/` with `python scripts/start_real.py`. Local base URL `http://127.0.0.1:8000`; `/docs`, `/openapi.json`. The API is still `1.0.0-draft`.
+
+1. `GET /health`: ensure `mode=REAL`, all providers `is_stub=false`, storage durable and database connected. Health is registration/connectivity only; a real inference smoke is separate.
+2. `POST /uploads/images` with raw JPEG/PNG bytes and `Content-Type: image/jpeg` or `image/png`. **Not multipart**. HTTP 201 returns `image_path_or_upload_ref` (`upload://<sha256>.jpg`), size, quality indicators. Provisional limits 10 MiB and 20M pixels. Handle 413/415/422/503. Keep the opaque upload reference, not a user's local filesystem path.
+3. `POST /assess` with JSON `{"listing_id":"LISTING-001","product_id":"PRODUCT-001","seller_title":"Blue shirt","image_path_or_upload_ref":"<reference returned by upload>"}`. Optional description is not NLP input; category optional. Do not invent missing fields from image predictions. Returned data contains visual evidence, title source spans/claims, mismatch findings, assessment/review state, flags, provider status/issues, controlled suggested fixes, policy status, storage and execution metadata.
+4. Use `assessment.review_state`: READY (can be presented as PASS), NEEDS_REVIEW, HIGH_PRIORITY. `UNDETERMINED`, `MISSING`, `UNKNOWN` and null are distinct from MATCH. Show confidence when available; null is not 0%. Respect the REAL model and its explicit abstentions. Never display `clip_type=null` as an error: CLIP inference is not enabled. Show quality and review flags. No automatic application or publication of suggestions.
+5. `GET /review-queue` for priority queue; `GET /listings/{listing_id}` for persisted data; `GET /listings/{listing_id}/decisions` for history; `POST /listings/{listing_id}/decisions` for ACCEPT/EDIT/IGNORE using the existing request schema. Retain decision IDs, listing/suggestion IDs, aware `decided_at`, `edited_text` if EDIT. Seller decision response has `published=false`; original seller title remains unchanged.
+
+Use the actual OpenAPI schema and `examples/` for exact field names. Example data are demo contracts, not actual model metrics. `evidence/real_integration/real_http_smoke.json` is an actual response from the real provider pipeline, and `manual_real_assessments.json` has 60 actual API responses. The current backend is ready for UI wiring, not a completed or independently verified frontend.

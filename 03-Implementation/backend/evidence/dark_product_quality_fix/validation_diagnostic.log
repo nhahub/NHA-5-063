@@ -1,0 +1,25 @@
+{
+  "scope": "Frozen clean validation split only; fixed rule diagnostic; source labels are not image-exposure ground truth. Not a new accuracy metric or independent evaluation.",
+  "counts": {
+    "verified_images": 6467,
+    "original_too_dark": 19,
+    "geometric_detail_gate_failed": 6,
+    "image_gate_passed": 13,
+    "color_confidence_or_other_gate_failed": 6,
+    "dark_flag_rechecked": 7,
+    "dark_flag_retained": 12
+  },
+  "original_dark_by_category": {
+    "accessories": 10,
+    "apparel": 7,
+    "personal care": 1,
+    "footwear": 1
+  },
+  "cleared_by_category": {
+    "accessories": 3,
+    "apparel": 4
+  },
+  "cleared_by_source_color": {
+    "black": 7
+  }
+}

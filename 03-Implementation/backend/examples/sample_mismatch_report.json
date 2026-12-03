@@ -1,0 +1,30 @@
+{
+  "listing_id": "DEMO-LST-002",
+  "attributes": [
+    {
+      "name": "PRODUCT_TYPE",
+      "status": "MATCH",
+      "reason_code": "TYPE_MATCH",
+      "severity": "NONE",
+      "confidence": 0.93,
+      "image_value": "dress",
+      "text_value": "dress"
+    },
+    {
+      "name": "COLOR",
+      "status": "MISMATCH",
+      "reason_code": "COLOR_CONFLICT",
+      "severity": "MAJOR",
+      "confidence": 0.9,
+      "image_value": "blue",
+      "text_value": "red"
+    }
+  ],
+  "rule_version": "STUB-RULES-0",
+  "provider_meta": {
+    "provider_name": "mock_mismatch",
+    "mode": "STUB",
+    "is_stub": true,
+    "note": "STUB: literal string comparison, not the real M1 rules"
+  }
+}

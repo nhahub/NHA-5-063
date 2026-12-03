@@ -1,0 +1,1 @@
+PASS: 15/15 assessments, 3/3 decisions, 3/3 reopen cases. Evidence: /mnt/data/latest_m4_release/smartlisting-copilot/backend/evidence/latest_merge_smoke.json

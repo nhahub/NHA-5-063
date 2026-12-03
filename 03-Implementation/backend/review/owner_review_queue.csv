@@ -1,0 +1,43 @@
+﻿case_id,product_id,attribute,current_approval,proposed_action,reason,human_adjudicator,approval_status
+MAN-000001,23270,color,HOLD,KEEP_HOLD,"Blue dial, silver strap; dial is target color per metadata.; NOT_FLAGGED_BY_EQUAL_DHASH",,PENDING
+MAN-000005,56614,category,HOLD,KEEP_HOLD,Blusher pan appears muted reddish peach; family unclear.; HOLD,,PENDING
+MAN-000005,56614,color,HOLD,KEEP_HOLD,Blusher pan appears muted reddish peach; family unclear.; HOLD,,PENDING
+MAN-000006,50302,color,HOLD,KEEP_HOLD,Tie looks grey/taupe; grey candidate but brown plausible.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000008,18735,color,HOLD,KEEP_HOLD,Multicolor printed dress with purple prominent.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000009,42738,color,HOLD,KEEP_HOLD,Gold/tan shoe; metallic family uncertain.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000011,2634,color,HOLD,KEEP_HOLD,Black sole and beige straps; target color ambiguous.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000016,44962,category,HOLD,KEEP_HOLD,"Watch visually, metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH",,PENDING
+MAN-000016,44962,color,HOLD,KEEP_HOLD,"Watch visually, metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH",,PENDING
+MAN-000017,10603,color,HOLD,KEEP_HOLD,Cap looks dark grey/black.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000019,57953,color,HOLD,KEEP_HOLD,Purple sari with contrasting sections.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000021,46690,color,HOLD,KEEP_HOLD,"Pale perfume bottle, brown cap; color target unclear.; NOT_FLAGGED_BY_EQUAL_DHASH",,PENDING
+MAN-000023,33968,color,HOLD,KEEP_HOLD,Pale khaki/gold shirt; metallic classification uncertain.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000024,24760,color,HOLD,KEEP_HOLD,"Metallic grey heel, warm tint.; NOT_FLAGGED_BY_EQUAL_DHASH",,PENDING
+MAN-000027,8258,color,HOLD,KEEP_HOLD,Orange and blue shoe; multi versus dominant orange policy.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000033,39031,color,HOLD,KEEP_HOLD,White watch; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000034,35808,color,HOLD,KEEP_HOLD,Cream/tan flat with brown sections.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000035,56165,category,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000035,56165,color,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000036,35086,color,HOLD,KEEP_HOLD,Tie appears silver/grey rather than white; lighting ambiguity.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000038,49917,color,HOLD,KEEP_HOLD,Dark olive/green sari; color difficult to distinguish.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000042,54967,color,HOLD,KEEP_HOLD,Black deodorant; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000046,52946,color,HOLD,KEEP_HOLD,Multicolor sari with red/pink and green.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000047,57652,category,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000047,57652,color,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000048,55896,category,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000048,55896,color,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000050,16937,category,HOLD,KEEP_HOLD,Brown tinted sunglasses; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000050,16937,color,HOLD,KEEP_HOLD,Brown tinted sunglasses; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000052,29461,category,HOLD,KEEP_HOLD,White watch; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000052,29461,color,HOLD,KEEP_HOLD,White watch; metadata Free Gifts maps to other.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000053,57794,color,HOLD,KEEP_HOLD,Cream jar with red/brown label; target color unclear.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000057,2653,color,HOLD,KEEP_HOLD,Bag looks muted teal/grey; family ambiguous.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000058,55951,category,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000058,55951,color,HOLD,KEEP_HOLD,Broad product type and apparent color visually consistent with candidate.; HOLD,,PENDING
+MAN-000059,17392,color,HOLD,KEEP_HOLD,Striped red/grey socks; multi versus dominant red policy.; NOT_FLAGGED_BY_EQUAL_DHASH,,PENDING
+MAN-000002,52428,color,APPROVED,HOLD,Printed garment appears multicolored; target orange may not be uniquely identifiable.,,PENDING
+MAN-000013,35007,color,APPROVED,HOLD,Rust/red-brown stole needs a consistent target-color policy.,,PENDING
+MAN-000015,55285,color,APPROVED,HOLD,Makeup pan appears bronze/peach; distinction between gold and skin-tone shade needs confirmation.,,PENDING
+MAN-000042,54967,category,APPROVED,HOLD,Physical deodorant vs dataset Free Gifts/other; confirm consistent object-versus-source taxonomy.,,PENDING
+MAN-000054,17394,category,APPROVED,HOLD,Socks have apparel/accessories mapping ambiguity; confirm physical category policy.,,PENDING
+MAN-000054,17394,color,APPROVED,HOLD,Dark brown versus black is visually ambiguous in the source image.,,PENDING

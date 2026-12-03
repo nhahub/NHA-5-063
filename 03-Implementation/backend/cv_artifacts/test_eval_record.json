@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "first_test_eval_utc": "2026-11-29T22:45:07+00:00",
+  "completed_at_utc": "2026-11-29T22:45:07+00:00",
+  "thresholds_version": "thr-ab7d0b5c",
+  "thresholds_frozen_at_utc": "2026-11-29T21:29:15+00:00",
+  "weights_sha256": "ebf284f008c350ca5c307e907212eb536c1234278d8611efa74786d25c61569c",
+  "test_csv_sha256": "a843d6e3d30acfc2d097b8ef41f20dcf0fb899c6418a3b1c9a9073ed2f02d449",
+  "evidence_dir": "artifacts/full_training\\evidence",
+  "retune_acknowledged": false
+}

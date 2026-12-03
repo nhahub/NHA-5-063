@@ -1,0 +1,70 @@
+{
+  "split": "validation",
+  "rows": 6467,
+  "eligible": 6406,
+  "source": "existing aligned M3 predictions; no live CLIP inference",
+  "limitations": "No quality flags, catalog labels not visual gold, diagnostic scores not production approval",
+  "baseline": {
+    "accuracy": 0.7316578207930066,
+    "macro_f1": 0.6633414106448788,
+    "coverage": 0.7138620043709023,
+    "selective_accuracy": 0.8510824404111087,
+    "ece": 0.01916858260794576
+  },
+  "clip": {
+    "accuracy": 0.6328442085544802,
+    "macro_f1": 0.5828623533105713,
+    "coverage": 0.5416796753044021,
+    "selective_accuracy": 0.7720461095100865,
+    "ece": 0.02597772477754681
+  },
+  "equal_weight_fusion": {
+    "accuracy": 0.7375897596003747,
+    "macro_f1": 0.6828172663401498,
+    "coverage": 0.5636902903527943,
+    "selective_accuracy": 0.8881196344502907,
+    "ece": 0.09394509031033464
+  },
+  "agreement_fallbacks": [
+    {
+      "clip_score_threshold": 0.6,
+      "added": 343,
+      "added_correct": 202,
+      "added_accuracy": 0.5889212827988338,
+      "coverage": 0.7674055572900406,
+      "selective_accuracy": 0.8327908868999186
+    },
+    {
+      "clip_score_threshold": 0.7,
+      "added": 229,
+      "added_correct": 147,
+      "added_accuracy": 0.6419213973799127,
+      "coverage": 0.7496097408679363,
+      "selective_accuracy": 0.8411078717201166
+    },
+    {
+      "clip_score_threshold": 0.8,
+      "added": 119,
+      "added_correct": 82,
+      "added_accuracy": 0.6890756302521008,
+      "coverage": 0.732438339057134,
+      "selective_accuracy": 0.8469735720375107
+    },
+    {
+      "clip_score_threshold": 0.9,
+      "added": 42,
+      "added_correct": 30,
+      "added_accuracy": 0.7142857142857143,
+      "coverage": 0.7204183577895723,
+      "selective_accuracy": 0.8498374864572048
+    },
+    {
+      "clip_score_threshold": 0.95,
+      "added": 13,
+      "added_correct": 9,
+      "added_accuracy": 0.6923076923076923,
+      "coverage": 0.7158913518576334,
+      "selective_accuracy": 0.8506323593545574
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "min_side_px": 60,
+  "blur_var_min": 32.967037200927734,
+  "dark_mean_max": 35.0,
+  "bright_mean_min": 230.0,
+  "bright_min_fg_frac": 0.05,
+  "fit": {
+    "n_images": 3000,
+    "blur_percentile": 2.0,
+    "blur_median": 279.2211456298828,
+    "fg_mean_p1": 45.02878634958901,
+    "fg_mean_p99": 223.150513234612
+  }
+}

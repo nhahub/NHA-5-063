@@ -1,0 +1,21 @@
+{
+  "source": "User pasted response in chat after restart instructions; process restart itself not logged in supplied response",
+  "listing_id": "REAL-TEST-001",
+  "decisions": [
+    {
+      "decision_id": "DEC-REAL-001",
+      "listing_id": "REAL-TEST-001",
+      "suggestion_id": "SUG-e8e08cb803adc69fbce4",
+      "choice": "ACCEPT",
+      "edited_text": null,
+      "decided_at": "2026-11-30T22:54:58.239655Z"
+    }
+  ],
+  "effective_status": {
+    "SUG-e8e08cb803adc69fbce4": "ACCEPTED"
+  },
+  "storage": {
+    "kind": "SqliteRepository",
+    "durable": true
+  }
+}

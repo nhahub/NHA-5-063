@@ -1,0 +1,26 @@
+{
+  "error": {
+    "code": "INVALID_LISTING_INPUT",
+    "message": "Request failed validation",
+    "details": [
+      {
+        "loc": [
+          "body",
+          "listing_id"
+        ],
+        "msg": "String should have at least 1 character",
+        "type": "string_too_short"
+      },
+      {
+        "loc": [
+          "body",
+          "seller_title"
+        ],
+        "msg": "String should have at least 1 character",
+        "type": "string_too_short"
+      }
+    ],
+    "planned_for": null,
+    "request_id": "demo-req-0001"
+  }
+}

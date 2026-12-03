@@ -1,0 +1,535 @@
+{
+  "status": "PROVISIONAL_DIAGNOSTIC_ONLY",
+  "reason": "Post-integration development diagnostic after source-taxonomy adapter change. Same 60 cases were previously inspected; not a new independent holdout. Evaluation protocol, mismatch confidence freeze, independent QA and API approval remain pending. No thresholds selected using test outcomes.",
+  "n_actual_api_assessments": 60,
+  "n_sqlite_reopen_reads": 60,
+  "cv_model_version": "cv-ebf284f0+thr-ab7d0b5c",
+  "pipeline_version": "e2e-8fbebf34b123af30",
+  "dataset_version": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "policy": "INTERIM (unapproved escalation/missing routing); M4-POL-001 CRITICAL cross-master; mismatch threshold 0.70 provisional",
+  "review_state_counts": {
+    "READY": 8,
+    "NEEDS_REVIEW": 36,
+    "HIGH_PRIORITY": 16
+  },
+  "visual_mask_diagnostics": {
+    "model_version": "e2e-8fbebf34b123af30",
+    "metrics": {
+      "category": {
+        "n": 52,
+        "covered": 48,
+        "undetermined": 4,
+        "coverage": 0.9230769230769231,
+        "undetermined_rate": 0.07692307692307693,
+        "accuracy": 0.8846153846153846,
+        "covered_accuracy": 0.9583333333333334,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1,
+        "tn": 35,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666,
+        "false_positive_rate": 0.027777777777777776,
+        "confusion_matrix": [
+          [
+            35,
+            1
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "covered_precision": 0.9166666666666666,
+        "covered_recall": 0.9166666666666666,
+        "covered_f1": 0.9166666666666666,
+        "missing": 0,
+        "missing_rate": 0.0,
+        "strict_recall": 0.9166666666666666,
+        "strict_f1": 0.9166666666666666,
+        "full_confusion_matrix": {
+          "MATCH": {
+            "MATCH": 35,
+            "MISMATCH": 1,
+            "MISSING": 0,
+            "UNDETERMINED": 4
+          },
+          "MISMATCH": {
+            "MATCH": 1,
+            "MISMATCH": 11,
+            "MISSING": 0,
+            "UNDETERMINED": 0
+          }
+        }
+      },
+      "color": {
+        "n": 29,
+        "covered": 18,
+        "undetermined": 11,
+        "coverage": 0.6206896551724138,
+        "undetermined_rate": 0.3793103448275862,
+        "accuracy": 0.6206896551724138,
+        "covered_accuracy": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "covered_precision": 1.0,
+        "covered_recall": 1.0,
+        "covered_f1": 1.0,
+        "missing": 0,
+        "missing_rate": 0.0,
+        "strict_recall": 0.6666666666666666,
+        "strict_f1": 0.8,
+        "full_confusion_matrix": {
+          "MATCH": {
+            "MATCH": 10,
+            "MISMATCH": 0,
+            "MISSING": 0,
+            "UNDETERMINED": 7
+          },
+          "MISMATCH": {
+            "MATCH": 0,
+            "MISMATCH": 8,
+            "MISSING": 0,
+            "UNDETERMINED": 4
+          }
+        }
+      },
+      "full_listing": {
+        "n": 29,
+        "exact_both_accuracy": 0.5517241379310345,
+        "both_coverage": 0.5862068965517241,
+        "any_mismatch": {
+          "n": 29,
+          "covered": 22,
+          "undetermined": 7,
+          "coverage": 0.7586206896551724,
+          "undetermined_rate": 0.2413793103448276,
+          "accuracy": 0.7241379310344828,
+          "covered_accuracy": 0.9545454545454546,
+          "tp": 15,
+          "fp": 1,
+          "fn": 0,
+          "tn": 6,
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "false_positive_rate": 0.14285714285714285,
+          "confusion_matrix": [
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              15
+            ]
+          ],
+          "covered_precision": 0.9375,
+          "covered_recall": 1.0,
+          "covered_f1": 0.967741935483871,
+          "missing": 0,
+          "missing_rate": 0.0,
+          "strict_recall": 0.9375,
+          "strict_f1": 0.9375,
+          "full_confusion_matrix": {
+            "MATCH": {
+              "MATCH": 6,
+              "MISMATCH": 1,
+              "MISSING": 0,
+              "UNDETERMINED": 6
+            },
+            "MISMATCH": {
+              "MATCH": 0,
+              "MISMATCH": 15,
+              "MISSING": 0,
+              "UNDETERMINED": 1
+            }
+          }
+        }
+      }
+    },
+    "errors": [
+      {
+        "case_id": "MAN-000014",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000015",
+        "attribute": "category",
+        "gold": "MISMATCH",
+        "prediction": "MATCH"
+      },
+      {
+        "case_id": "MAN-000021",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000041",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000043",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "MISMATCH"
+      },
+      {
+        "case_id": "MAN-000051",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000004",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000012",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000013",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000020",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000022",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000025",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000037",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000039",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000041",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000044",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000051",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      }
+    ]
+  },
+  "joint_title_visual_mask_diagnostics": {
+    "model_version": "e2e-8fbebf34b123af30",
+    "metrics": {
+      "category": {
+        "n": 48,
+        "covered": 48,
+        "undetermined": 0,
+        "coverage": 1.0,
+        "undetermined_rate": 0.0,
+        "accuracy": 0.9583333333333334,
+        "covered_accuracy": 0.9583333333333334,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1,
+        "tn": 35,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666,
+        "false_positive_rate": 0.027777777777777776,
+        "confusion_matrix": [
+          [
+            35,
+            1
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "covered_precision": 0.9166666666666666,
+        "covered_recall": 0.9166666666666666,
+        "covered_f1": 0.9166666666666666,
+        "missing": 0,
+        "missing_rate": 0.0,
+        "strict_recall": 0.9166666666666666,
+        "strict_f1": 0.9166666666666666,
+        "full_confusion_matrix": {
+          "MATCH": {
+            "MATCH": 35,
+            "MISMATCH": 1,
+            "MISSING": 0,
+            "UNDETERMINED": 0
+          },
+          "MISMATCH": {
+            "MATCH": 1,
+            "MISMATCH": 11,
+            "MISSING": 0,
+            "UNDETERMINED": 0
+          }
+        }
+      },
+      "color": {
+        "n": 26,
+        "covered": 17,
+        "undetermined": 9,
+        "coverage": 0.6538461538461539,
+        "undetermined_rate": 0.34615384615384615,
+        "accuracy": 0.6538461538461539,
+        "covered_accuracy": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "covered_precision": 1.0,
+        "covered_recall": 1.0,
+        "covered_f1": 1.0,
+        "missing": 0,
+        "missing_rate": 0.0,
+        "strict_recall": 0.7,
+        "strict_f1": 0.8235294117647058,
+        "full_confusion_matrix": {
+          "MATCH": {
+            "MATCH": 10,
+            "MISMATCH": 0,
+            "MISSING": 0,
+            "UNDETERMINED": 6
+          },
+          "MISMATCH": {
+            "MATCH": 0,
+            "MISMATCH": 7,
+            "MISSING": 0,
+            "UNDETERMINED": 3
+          }
+        }
+      },
+      "full_listing": {
+        "n": 26,
+        "exact_both_accuracy": 0.6153846153846154,
+        "both_coverage": 0.6538461538461539,
+        "any_mismatch": {
+          "n": 26,
+          "covered": 21,
+          "undetermined": 5,
+          "coverage": 0.8076923076923077,
+          "undetermined_rate": 0.19230769230769232,
+          "accuracy": 0.7692307692307693,
+          "covered_accuracy": 0.9523809523809523,
+          "tp": 14,
+          "fp": 1,
+          "fn": 0,
+          "tn": 6,
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "f1": 0.9655172413793104,
+          "false_positive_rate": 0.14285714285714285,
+          "confusion_matrix": [
+            [
+              6,
+              1
+            ],
+            [
+              0,
+              14
+            ]
+          ],
+          "covered_precision": 0.9333333333333333,
+          "covered_recall": 1.0,
+          "covered_f1": 0.9655172413793104,
+          "missing": 0,
+          "missing_rate": 0.0,
+          "strict_recall": 1.0,
+          "strict_f1": 0.9655172413793104,
+          "full_confusion_matrix": {
+            "MATCH": {
+              "MATCH": 6,
+              "MISMATCH": 1,
+              "MISSING": 0,
+              "UNDETERMINED": 5
+            },
+            "MISMATCH": {
+              "MATCH": 0,
+              "MISMATCH": 14,
+              "MISSING": 0,
+              "UNDETERMINED": 0
+            }
+          }
+        }
+      }
+    },
+    "errors": [
+      {
+        "case_id": "MAN-000015",
+        "attribute": "category",
+        "gold": "MISMATCH",
+        "prediction": "MATCH"
+      },
+      {
+        "case_id": "MAN-000043",
+        "attribute": "category",
+        "gold": "MATCH",
+        "prediction": "MISMATCH"
+      },
+      {
+        "case_id": "MAN-000004",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000012",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000013",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000020",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000022",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000025",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000037",
+        "attribute": "color",
+        "gold": "MISMATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000039",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      },
+      {
+        "case_id": "MAN-000044",
+        "attribute": "color",
+        "gold": "MATCH",
+        "prediction": "UNDETERMINED"
+      }
+    ]
+  },
+  "title_claim_diagnostics": {
+    "type": {
+      "n": 56,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_claim_accuracy": 1.0,
+      "coverage": 1.0,
+      "undetermined": 0
+    },
+    "color": {
+      "n": 56,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_claim_accuracy": 1.0,
+      "coverage": 1.0,
+      "undetermined": 0
+    }
+  },
+  "language_scope": "60 English titles; no real bilingual performance claim",
+  "source_hashes": {
+    "app/providers/catalog_nlp.py": "afd47106cdd0dc4e02c19c0e0b457ec96215bef1e961f01bf7fdead550b45f8a",
+    "app/providers/real_cv.py": "26f71f517dd6c17c3d9ddd4af36ed1f0ee69380065c3ee9a1e59ae396e9dbadc",
+    "app/providers/real_nlp.py": "1d264b276c7e4b2b9f8466c092856ce4767a57224b164664bea3d9e767d937ae",
+    "app/lexicons/clothes.py": "0aeffa8cc367fd5568ca870b9fd3a05b7430fb1696ba398ddc6473f168e9c594",
+    "app/lexicons/colors.py": "cc660f59ab7f3b0337c9b0074e9dca624e04612e361add693fa0c057353fe859",
+    "app/providers/canonical.py": "c999cea9fea3c4af66db62979bc6f070316239dfa1278def43c4cead35f81fc5",
+    "app/providers/real_mismatch_nlp.py": "dd082e36694670ce0dda289a2ade7825b599208d836d1d5977909279ff484159",
+    "app/services/orchestrator.py": "d4152fef1fcffbb41794bcd61a5cef8769f4ee6aaff53c9ce5df476b927beb01",
+    "app/config.py": "ece15c4d83ece424ae53ae5b02c71b7e0ed21caf16df0e3504e72cb509b8547d"
+  },
+  "ground_truth_sha256": "d4b767d0c13004374a385c787408e58ea4b9059d3d69f973825684a250653a12",
+  "title_gold_sha256": "2c17d1b58d1faf6291188c9567d39bc5ae00f04fab6b26d1142bf4a09e340ff8"
+}

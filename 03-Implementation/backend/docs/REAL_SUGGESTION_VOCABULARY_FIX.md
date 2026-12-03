@@ -1,0 +1,8 @@
+# Real suggestion display vocabulary fix
+
+The previous REAL app factory instantiated SuggestedFixEngine with the five-color DEMO_VOCABULARY. The canonical brown prediction could not be converted to a display word, causing NO_DISPLAY_VOCABULARY and a review-note fallback. REAL now explicitly uses a separate 13-family English/Arabic vocabulary aligned with the existing M2 canonical mapping and M3 labels. All display words round-trip through the current title parser. For grouped colors, the display word is a representative family label, not a verified specific shade. Unknown/multi, unsupported languages, missing/stale/multiple spans, low confidence and blocking image-quality flags remain guarded. Existing template identifiers, decision handling, review routing, model weights and thresholds are unchanged. Stub and REAL_NLP behavior are unchanged. No frontend code change is required.
+
+## Verification
+- 87 targeted tests passed; 846 backend regression tests passed (Linux, Python 3.13.5, CPU threads limited); 25 frontend API/presentation tests passed; 61/61 contract checks passed.
+- Real M3 inference using a product-only crop from the user's handbag screenshot (not the original uploaded image), through FastAPI TestClient and disposable SQLite: accessories confidence 0.9996, brown confidence 0.9715, red title claim, MAJOR color mismatch, no image flags, proposed title `Women's Brown Leather Handbag` using COLOR_CONFLICT_REPLACE_V1; no skipped suggestions. The diagnostic used default INTERIM review settings; the production start_real.py remains unchanged.
+- Browser and exact original image should be rechecked locally. These are functional tests, not independent accuracy estimates or independent QA signoff. Existing historical results are not rewritten.

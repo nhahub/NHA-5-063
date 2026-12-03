@@ -1,0 +1,1973 @@
+{
+  "purpose": "real HTTP integration smoke; screenshot crop and bundled demo images; not independent metrics",
+  "cases": [
+    {
+      "id": "tee-match",
+      "image": "rowan_screenshot_product_crop.jpg",
+      "title": "Oversize Men's Black Relaxed Fit Round Neck Short Sleeve Casual Everyday T-Shirt",
+      "visual_evidence": {
+        "listing_id": "tee-match",
+        "predicted_type": "apparel",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9985,
+        "color_confidence": 0.9684,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_DARK_FOREGROUND_RECHECK_PASSED"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "tee-match",
+        "claimed_type": "apparel",
+        "claimed_color": "black",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Black",
+            "start": 15,
+            "end": 20,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "T-Shirt",
+            "start": 73,
+            "end": 80,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9985,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9684,
+          "image_value": "black",
+          "text_value": "black"
+        }
+      ],
+      "review_state": "READY",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Apparel",
+            "note": "Model confidence 99.9%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Apparel",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 97%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Black",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "clean",
+        "tone": "success",
+        "icon": "check",
+        "headline": "No mismatch detected",
+        "summary": "No mismatch was detected in the supported attributes. This is not proof of correctness.",
+        "badge": "No mismatch"
+      },
+      "ui_notes": [
+        {
+          "tone": "success",
+          "icon": "check",
+          "title": "No mismatch detected",
+          "body": "This does not guarantee the listing is correct."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Dark product lighting recheck",
+          "body": "A conservative lighting recheck found a bright background and visible dark-product detail. The foreground-darkness warning alone was cleared; this is not proof of correct exposure."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "none",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "None",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "None",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Ready (review label only)",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "IMAGE_DARK_FOREGROUND_RECHECK_PASSED",
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": []
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": []
+    },
+    {
+      "id": "tee-color-conflict",
+      "image": "rowan_screenshot_product_crop.jpg",
+      "title": "Men Red T-Shirt",
+      "visual_evidence": {
+        "listing_id": "tee-color-conflict",
+        "predicted_type": "apparel",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9985,
+        "color_confidence": 0.9684,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_DARK_FOREGROUND_RECHECK_PASSED"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "tee-color-conflict",
+        "claimed_type": "apparel",
+        "claimed_color": "red",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Red",
+            "start": 4,
+            "end": 7,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "T-Shirt",
+            "start": 8,
+            "end": 15,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9985,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.9684,
+          "image_value": "black",
+          "text_value": "red"
+        }
+      ],
+      "review_state": "NEEDS_REVIEW",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Apparel",
+            "note": "Model confidence 99.9%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Apparel",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 97%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Red",
+            "note": "",
+            "muted": false
+          },
+          "status": "MISMATCH",
+          "status_label": "Possible mismatch",
+          "status_tone": "warning",
+          "status_icon": "alert"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "mismatch",
+        "tone": "warning",
+        "icon": "alert",
+        "headline": "Review recommended",
+        "summary": "The listing text and the image disagree on color.",
+        "badge": "Review recommended"
+      },
+      "ui_notes": [
+        {
+          "tone": "danger",
+          "icon": "alert",
+          "title": "Possible color contradiction · COLOR_CONFLICT · Major",
+          "body": "Image output: Black. Text claim: Red. The color read from the image differs from the color claimed in the title."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Dark product lighting recheck",
+          "body": "A conservative lighting recheck found a bright background and visible dark-product detail. The foreground-darkness warning alone was cleared; this is not proof of correct exposure."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "COLOR_CONFLICT",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Major",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Single attribute",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Needs review",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "IMAGE_DARK_FOREGROUND_RECHECK_PASSED",
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-MISMATCH-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "Q-01-SINGLE-MAJOR",
+            "category": "M4_APPROVED",
+            "effect": "-> NEEDS_REVIEW (M4-approved baseline)"
+          }
+        ]
+      },
+      "suggested_fixes": [
+        {
+          "suggestion_id": "SUG-0663f8b5ab0ca9f3ee65",
+          "listing_id": "tee-color-conflict",
+          "field": "COLOR",
+          "original_text": "Men Red T-Shirt",
+          "proposed_text": "Men Black T-Shirt",
+          "reason_code": "COLOR_CONFLICT",
+          "template_id": "COLOR_CONFLICT_REPLACE_V1",
+          "status": "PROPOSED"
+        }
+      ],
+      "suggestion_skipped": []
+    },
+    {
+      "id": "tee-type-conflict",
+      "image": "rowan_screenshot_product_crop.jpg",
+      "title": "Black handbag",
+      "visual_evidence": {
+        "listing_id": "tee-type-conflict",
+        "predicted_type": "apparel",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9985,
+        "color_confidence": 0.9684,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_DARK_FOREGROUND_RECHECK_PASSED"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "tee-type-conflict",
+        "claimed_type": "accessories",
+        "claimed_color": "black",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Black",
+            "start": 0,
+            "end": 5,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "handbag",
+            "start": 6,
+            "end": 13,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "CRITICAL",
+          "confidence": 0.9985,
+          "image_value": "apparel",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9684,
+          "image_value": "black",
+          "text_value": "black"
+        }
+      ],
+      "review_state": "HIGH_PRIORITY",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Apparel",
+            "note": "Model confidence 99.9%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Accessories",
+            "note": "",
+            "muted": false
+          },
+          "status": "MISMATCH",
+          "status_label": "Possible mismatch",
+          "status_tone": "warning",
+          "status_icon": "alert"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 97%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Black",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "priority",
+        "tone": "danger",
+        "icon": "alert",
+        "headline": "High-priority review",
+        "summary": "The listing text and the image disagree on product type. Review it before relying on this listing.",
+        "badge": "High priority"
+      },
+      "ui_notes": [
+        {
+          "tone": "danger",
+          "icon": "alert",
+          "title": "Possible product type contradiction · TYPE_CONFLICT · Critical",
+          "body": "Image output: Apparel. Text claim: Accessories. The product type read from the image differs from the type claimed in the title."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Dark product lighting recheck",
+          "body": "A conservative lighting recheck found a bright background and visible dark-product detail. The foreground-darkness warning alone was cleared; this is not proof of correct exposure."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "TYPE_CONFLICT",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Critical",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Single attribute",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "High priority",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "IMAGE_DARK_FOREGROUND_RECHECK_PASSED",
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-MISMATCH-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "PROV-CRITICAL-OUTRANKS",
+            "category": "M4_APPROVED",
+            "effect": "-> HIGH_PRIORITY"
+          }
+        ]
+      },
+      "suggested_fixes": [
+        {
+          "suggestion_id": "SUG-e23c865dad0592ad8d4d",
+          "listing_id": "tee-type-conflict",
+          "field": "PRODUCT_TYPE",
+          "original_text": "Black handbag",
+          "proposed_text": "Review: the title says product type 'accessories', but the image evidence suggests 'apparel'. Please verify the product type.",
+          "reason_code": "TYPE_CONFLICT",
+          "template_id": "TYPE_CONFLICT_REVIEW_V1",
+          "status": "PROPOSED"
+        }
+      ],
+      "suggestion_skipped": [
+        {
+          "field": "PRODUCT_TYPE",
+          "code": "REPLACEMENT_POLICY_DISABLED",
+          "detail": "title replacement for this attribute is disabled by default; review note proposed"
+        }
+      ]
+    },
+    {
+      "id": "tee-ambiguous",
+      "image": "rowan_screenshot_product_crop.jpg",
+      "title": "Black T-shirt and handbag",
+      "visual_evidence": {
+        "listing_id": "tee-ambiguous",
+        "predicted_type": "apparel",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9985,
+        "color_confidence": 0.9684,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_DARK_FOREGROUND_RECHECK_PASSED"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "tee-ambiguous",
+        "claimed_type": null,
+        "claimed_color": "black",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Black",
+            "start": 0,
+            "end": 5,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_AMBIGUOUS",
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "TEXT_CLAIM_UNCERTAIN",
+          "severity": "UNKNOWN",
+          "confidence": 0.9985,
+          "image_value": "apparel",
+          "text_value": null
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9684,
+          "image_value": "black",
+          "text_value": "black"
+        }
+      ],
+      "review_state": "NEEDS_REVIEW",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Apparel",
+            "note": "Model confidence 99.9% — comparison uncertain",
+            "muted": true
+          },
+          "claim": {
+            "text": "Unclear",
+            "note": "Title claim unresolved",
+            "muted": true
+          },
+          "status": "UNDETERMINED",
+          "status_label": "Uncertain",
+          "status_tone": "info",
+          "status_icon": "info"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 97%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Black",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "uncertain",
+        "tone": "info",
+        "icon": "info",
+        "headline": "Manual review recommended",
+        "summary": "Some attributes could not be confirmed. No match or mismatch is inferred for them.",
+        "badge": "Uncertain"
+      },
+      "ui_notes": [
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Product type: output uncertain or unavailable · TEXT_CLAIM_UNCERTAIN",
+          "body": "The title wording is ambiguous, unmapped or cannot be normalized to a supported claim. An image prediction may still be available. Use manual review."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Dark product lighting recheck",
+          "body": "A conservative lighting recheck found a bright background and visible dark-product detail. The foreground-darkness warning alone was cleared; this is not proof of correct exposure."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "TEXT_CLAIM_UNCERTAIN",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Not assigned",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Undetermined",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Needs review",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "IMAGE_DARK_FOREGROUND_RECHECK_PASSED",
+        "NLP_TYPE_AMBIGUOUS",
+        "NLP_TYPE_TITLE_TAXONOMY_V1",
+        "PRODUCT_TYPE_TEXT_CLAIM_UNCERTAIN"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-UNKNOWN-OR-LOW-CONFIDENCE-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          }
+        ]
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": [
+        {
+          "field": "PRODUCT_TYPE",
+          "code": "FINDING_NOT_ACTIONABLE",
+          "detail": "finding undetermined (TEXT_CLAIM_UNCERTAIN)"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "image": "21954.jpg",
+      "title": "Fossil Women White Handbag",
+      "visual_evidence": {
+        "listing_id": "bag",
+        "predicted_type": "accessories",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9981,
+        "color_confidence": 0.7597,
+        "clip_type": null,
+        "image_flags": [],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "bag",
+        "claimed_type": "accessories",
+        "claimed_color": "white",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "White",
+            "start": 13,
+            "end": 18,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "Handbag",
+            "start": 19,
+            "end": 26,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9981,
+          "image_value": "accessories",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.7597,
+          "image_value": "black",
+          "text_value": "white"
+        }
+      ],
+      "review_state": "NEEDS_REVIEW",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Accessories",
+            "note": "Model confidence 99.8%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Accessories",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 76%",
+            "muted": false
+          },
+          "claim": {
+            "text": "White",
+            "note": "",
+            "muted": false
+          },
+          "status": "MISMATCH",
+          "status_label": "Possible mismatch",
+          "status_tone": "warning",
+          "status_icon": "alert"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "mismatch",
+        "tone": "warning",
+        "icon": "alert",
+        "headline": "Review recommended",
+        "summary": "The listing text and the image disagree on color.",
+        "badge": "Review recommended"
+      },
+      "ui_notes": [
+        {
+          "tone": "danger",
+          "icon": "alert",
+          "title": "Possible color contradiction · COLOR_CONFLICT · Major",
+          "body": "Image output: Black. Text claim: White. The color read from the image differs from the color claimed in the title."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "COLOR_CONFLICT",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Major",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Single attribute",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Needs review",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-MISMATCH-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "Q-01-SINGLE-MAJOR",
+            "category": "M4_APPROVED",
+            "effect": "-> NEEDS_REVIEW (M4-approved baseline)"
+          }
+        ]
+      },
+      "suggested_fixes": [
+        {
+          "suggestion_id": "SUG-5f67ab22477d118f19e0",
+          "listing_id": "bag",
+          "field": "COLOR",
+          "original_text": "Fossil Women White Handbag",
+          "proposed_text": "Fossil Women Black Handbag",
+          "reason_code": "COLOR_CONFLICT",
+          "template_id": "COLOR_CONFLICT_REPLACE_V1",
+          "status": "PROPOSED"
+        }
+      ],
+      "suggestion_skipped": []
+    },
+    {
+      "id": "flip-flop",
+      "image": "3821.jpg",
+      "title": "Crocs Men Red Flip Flops",
+      "visual_evidence": {
+        "listing_id": "flip-flop",
+        "predicted_type": "footwear",
+        "predicted_color": null,
+        "type_state": "PREDICTED",
+        "color_state": "UNKNOWN",
+        "type_confidence": 1.0,
+        "color_confidence": null,
+        "clip_type": null,
+        "image_flags": [
+          "LOW_CONFIDENCE_COLOR"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "flip-flop",
+        "claimed_type": "footwear",
+        "claimed_color": "red",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Red",
+            "start": 10,
+            "end": 13,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "Flip Flops",
+            "start": 14,
+            "end": 24,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 1.0,
+          "image_value": "footwear",
+          "text_value": "footwear"
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+          "severity": "UNKNOWN",
+          "confidence": null,
+          "image_value": null,
+          "text_value": "red"
+        }
+      ],
+      "review_state": "NEEDS_REVIEW",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Footwear",
+            "note": "Model confidence 100%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Footwear",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Unavailable",
+            "note": "No usable reading",
+            "muted": true
+          },
+          "claim": {
+            "text": "Red",
+            "note": "",
+            "muted": false
+          },
+          "status": "UNDETERMINED",
+          "status_label": "Uncertain",
+          "status_tone": "info",
+          "status_icon": "info"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "uncertain",
+        "tone": "info",
+        "icon": "info",
+        "headline": "Manual review recommended",
+        "summary": "Some attributes could not be confirmed. No match or mismatch is inferred for them.",
+        "badge": "Uncertain"
+      },
+      "ui_notes": [
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Color: output uncertain or unavailable · IMAGE_PREDICTION_UNKNOWN",
+          "body": "The model did not produce a usable reading for this attribute. No match or mismatch is inferred. Use manual review."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "IMAGE_PREDICTION_UNKNOWN",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Not assigned",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Undetermined",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Needs review",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "COLOR_IMAGE_PREDICTION_UNKNOWN",
+        "IMAGE_LOW_CONFIDENCE_COLOR",
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-UNKNOWN-OR-LOW-CONFIDENCE-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          }
+        ]
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": [
+        {
+          "field": "COLOR",
+          "code": "FINDING_NOT_ACTIONABLE",
+          "detail": "finding undetermined (IMAGE_PREDICTION_UNKNOWN)"
+        }
+      ]
+    },
+    {
+      "id": "bag-match",
+      "image": "21954.jpg",
+      "title": "Fossil Women Black Handbag",
+      "visual_evidence": {
+        "listing_id": "bag-match",
+        "predicted_type": "accessories",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.9981,
+        "color_confidence": 0.7597,
+        "clip_type": null,
+        "image_flags": [],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "bag-match",
+        "claimed_type": "accessories",
+        "claimed_color": "black",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Black",
+            "start": 13,
+            "end": 18,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "Handbag",
+            "start": 19,
+            "end": 26,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.9981,
+          "image_value": "accessories",
+          "text_value": "accessories"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.7597,
+          "image_value": "black",
+          "text_value": "black"
+        }
+      ],
+      "review_state": "READY",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Accessories",
+            "note": "Model confidence 99.8%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Accessories",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 76%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Black",
+            "note": "",
+            "muted": false
+          },
+          "status": "MATCH",
+          "status_label": "Consistent",
+          "status_tone": "success",
+          "status_icon": "check"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "clean",
+        "tone": "success",
+        "icon": "check",
+        "headline": "No mismatch detected",
+        "summary": "No mismatch was detected in the supported attributes. This is not proof of correctness.",
+        "badge": "No mismatch"
+      },
+      "ui_notes": [
+        {
+          "tone": "success",
+          "icon": "check",
+          "title": "No mismatch detected",
+          "body": "This does not guarantee the listing is correct."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "none",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "None",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "None",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Ready (review label only)",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": []
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": []
+    },
+    {
+      "id": "darkened-tee",
+      "image": "darkened.jpg",
+      "title": "Men Red T-Shirt",
+      "visual_evidence": {
+        "listing_id": "darkened-tee",
+        "predicted_type": "accessories",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.818,
+        "color_confidence": 0.6923,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_LOW_BRIGHTNESS"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "darkened-tee",
+        "claimed_type": "apparel",
+        "claimed_color": "red",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Red",
+            "start": 4,
+            "end": 7,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "T-Shirt",
+            "start": 8,
+            "end": 15,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "CRITICAL",
+          "confidence": 0.818,
+          "image_value": "accessories",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "UNDETERMINED",
+          "reason_code": "LOW_CONFIDENCE",
+          "severity": "UNKNOWN",
+          "confidence": 0.6923,
+          "image_value": "black",
+          "text_value": "red"
+        }
+      ],
+      "review_state": "HIGH_PRIORITY",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Accessories",
+            "note": "Model confidence 82%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Apparel",
+            "note": "",
+            "muted": false
+          },
+          "status": "MISMATCH",
+          "status_label": "Possible mismatch",
+          "status_tone": "warning",
+          "status_icon": "alert"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Low confidence (69%) — not confirmed",
+            "muted": true
+          },
+          "claim": {
+            "text": "Red",
+            "note": "",
+            "muted": false
+          },
+          "status": "UNDETERMINED",
+          "status_label": "Uncertain",
+          "status_tone": "info",
+          "status_icon": "info"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "priority",
+        "tone": "danger",
+        "icon": "alert",
+        "headline": "High-priority review",
+        "summary": "The listing text and the image disagree on product type. Review it before relying on this listing.",
+        "badge": "High priority"
+      },
+      "ui_notes": [
+        {
+          "tone": "danger",
+          "icon": "alert",
+          "title": "Possible product type contradiction · TYPE_CONFLICT · Critical",
+          "body": "Image output: Accessories. Text claim: Apparel. The product type read from the image differs from the type claimed in the title."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Color: output uncertain or unavailable · LOW_CONFIDENCE",
+          "body": "Model confidence is below the review threshold. No match or mismatch is inferred. Use manual review."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Image quality · IMAGE_LOW_BRIGHTNESS",
+          "body": "The image was flagged as dark. Check lighting or use a clearer photo."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "TYPE_CONFLICT, LOW_CONFIDENCE, IMAGE_LOW_BRIGHTNESS",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Critical",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Undetermined",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "High priority",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "COLOR_LOW_CONFIDENCE",
+        "IMAGE_LOW_BRIGHTNESS",
+        "NLP_TYPE_TITLE_TAXONOMY_V1"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-UNKNOWN-OR-LOW-CONFIDENCE-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "INV-MISMATCH-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "PROV-IMAGE-QUALITY-FLAG-TO-REVIEW",
+            "category": "M4_APPROVED",
+            "effect": "review required (plan s.15: blur goes to review)"
+          },
+          {
+            "rule_id": "PROV-CRITICAL-OUTRANKS",
+            "category": "M4_APPROVED",
+            "effect": "-> HIGH_PRIORITY"
+          }
+        ]
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": [
+        {
+          "field": "COLOR",
+          "code": "FINDING_NOT_ACTIONABLE",
+          "detail": "finding undetermined (LOW_CONFIDENCE)"
+        },
+        {
+          "field": "PRODUCT_TYPE",
+          "code": "IMAGE_QUALITY_BLOCKS",
+          "detail": "image-quality flags make a specific correction unreliable"
+        }
+      ]
+    },
+    {
+      "id": "blurred-tee",
+      "image": "blurred.jpg",
+      "title": "Men Red T-Shirt",
+      "visual_evidence": {
+        "listing_id": "blurred-tee",
+        "predicted_type": "accessories",
+        "predicted_color": "black",
+        "type_state": "PREDICTED",
+        "color_state": "PREDICTED",
+        "type_confidence": 0.5792,
+        "color_confidence": 0.9314,
+        "clip_type": null,
+        "image_flags": [
+          "IMAGE_BLUR"
+        ],
+        "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+        "provider_meta": {
+          "provider_name": "m3_mobilenet_v3_small",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+        }
+      },
+      "text_claims": {
+        "listing_id": "blurred-tee",
+        "claimed_type": "apparel",
+        "claimed_color": "red",
+        "source_spans": [
+          {
+            "attribute": "COLOR",
+            "text": "Red",
+            "start": 4,
+            "end": 7,
+            "source_field": "title"
+          },
+          {
+            "attribute": "PRODUCT_TYPE",
+            "text": "T-Shirt",
+            "start": 8,
+            "end": 15,
+            "source_field": "title"
+          }
+        ],
+        "language_tag": "en",
+        "extraction_flags": [
+          "TYPE_TITLE_TAXONOMY_V1"
+        ],
+        "provider_meta": {
+          "provider_name": "real_nlp_catalog",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 bilingual title parser + M2 groups + title-taxonomy-v1 lexical rules; no image inference"
+        }
+      },
+      "findings": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "UNDETERMINED",
+          "reason_code": "LOW_CONFIDENCE",
+          "severity": "UNKNOWN",
+          "confidence": 0.5792,
+          "image_value": "accessories",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.9314,
+          "image_value": "black",
+          "text_value": "red"
+        }
+      ],
+      "review_state": "NEEDS_REVIEW",
+      "ui_rows": [
+        {
+          "attribute": "Product type",
+          "image": {
+            "text": "Accessories",
+            "note": "Low confidence (58%) — not confirmed",
+            "muted": true
+          },
+          "claim": {
+            "text": "Apparel",
+            "note": "",
+            "muted": false
+          },
+          "status": "UNDETERMINED",
+          "status_label": "Uncertain",
+          "status_tone": "info",
+          "status_icon": "info"
+        },
+        {
+          "attribute": "Color",
+          "image": {
+            "text": "Black",
+            "note": "Model confidence 93%",
+            "muted": false
+          },
+          "claim": {
+            "text": "Red",
+            "note": "",
+            "muted": false
+          },
+          "status": "MISMATCH",
+          "status_label": "Possible mismatch",
+          "status_tone": "warning",
+          "status_icon": "alert"
+        }
+      ],
+      "ui_outcome": {
+        "kind": "mismatch",
+        "tone": "warning",
+        "icon": "alert",
+        "headline": "Review recommended",
+        "summary": "The listing text and the image disagree on color.",
+        "badge": "Review recommended"
+      },
+      "ui_notes": [
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Product type: output uncertain or unavailable · LOW_CONFIDENCE",
+          "body": "Model confidence is below the review threshold. No match or mismatch is inferred. Use manual review."
+        },
+        {
+          "tone": "danger",
+          "icon": "alert",
+          "title": "Possible color contradiction · COLOR_CONFLICT · Major",
+          "body": "Image output: Black. Text claim: Red. The color read from the image differs from the color claimed in the title."
+        },
+        {
+          "tone": "info",
+          "icon": "info",
+          "title": "Image quality · IMAGE_BLUR",
+          "body": "The image was flagged as blurred. Try a sharper photo."
+        }
+      ],
+      "ui_chips": [
+        {
+          "label": "Reason code",
+          "value": "LOW_CONFIDENCE, COLOR_CONFLICT, IMAGE_BLUR",
+          "title": ""
+        },
+        {
+          "label": "Severity",
+          "value": "Major",
+          "title": ""
+        },
+        {
+          "label": "Inconsistency level",
+          "value": "Undetermined",
+          "title": ""
+        },
+        {
+          "label": "Queue",
+          "value": "Needs review",
+          "title": ""
+        },
+        {
+          "label": "Routing policy",
+          "value": "M4 approved",
+          "title": "Routing baseline approved by Member 4; independent and supervisor approval are separate."
+        }
+      ],
+      "evidence_flags": [
+        "IMAGE_BLUR",
+        "NLP_TYPE_TITLE_TAXONOMY_V1",
+        "PRODUCT_TYPE_LOW_CONFIDENCE"
+      ],
+      "stored_readback": "PASS",
+      "provider_status": {
+        "cv": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "nlp": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        },
+        "mismatch": {
+          "status": "OK",
+          "mode": "REAL",
+          "is_stub": false,
+          "error_code": null
+        }
+      },
+      "policy": {
+        "policy_id": "M4-APPROVED-1",
+        "policy_status": "M4_APPROVED",
+        "rules_applied": [
+          {
+            "rule_id": "INV-UNKNOWN-OR-LOW-CONFIDENCE-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "INV-MISMATCH-NEVER-READY",
+            "category": "APPROVED_INVARIANT",
+            "effect": "review required"
+          },
+          {
+            "rule_id": "PROV-IMAGE-QUALITY-FLAG-TO-REVIEW",
+            "category": "M4_APPROVED",
+            "effect": "review required (plan s.15: blur goes to review)"
+          },
+          {
+            "rule_id": "Q-01-SINGLE-MAJOR",
+            "category": "M4_APPROVED",
+            "effect": "-> NEEDS_REVIEW (M4-approved baseline)"
+          }
+        ]
+      },
+      "suggested_fixes": [],
+      "suggestion_skipped": [
+        {
+          "field": "COLOR",
+          "code": "IMAGE_QUALITY_BLOCKS",
+          "detail": "image-quality flags make a specific correction unreliable"
+        },
+        {
+          "field": "PRODUCT_TYPE",
+          "code": "FINDING_NOT_ACTIONABLE",
+          "detail": "finding undetermined (LOW_CONFIDENCE)"
+        }
+      ]
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "smartlisting-copilot-backend",
+    "contract_version": "1.0.0-draft",
+    "contract_status": "DRAFT (not frozen / not approved)",
+    "mode": "REAL",
+    "banner": "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "providers": {
+      "cv": {
+        "name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      },
+      "nlp": {
+        "name": "real_nlp_catalog",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      },
+      "mismatch": {
+        "name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      }
+    },
+    "storage": {
+      "kind": "SqliteRepository",
+      "durable": true
+    },
+    "application_status": "ok",
+    "provider_readiness": {
+      "cv": "REAL_REGISTERED_NOT_PROBED",
+      "nlp": "REAL_REGISTERED_NOT_PROBED",
+      "mismatch": "REAL_REGISTERED_NOT_PROBED"
+    },
+    "real_integrations": {
+      "cv": "REGISTERED_NOT_VERIFIED",
+      "nlp": "REGISTERED_NOT_VERIFIED",
+      "mismatch": "REGISTERED_NOT_VERIFIED",
+      "database": "CONNECTED"
+    },
+    "checks_performed": [
+      "application process responding",
+      "providers registered",
+      "provider modes read from metadata",
+      "database SELECT 1 connectivity"
+    ],
+    "not_checked": [
+      "model weights / inference",
+      "image storage"
+    ]
+  },
+  "seller_decision": {
+    "decision_id": "smoke-accept",
+    "listing_id": "tee-color-conflict",
+    "suggestion_id": "SUG-0663f8b5ab0ca9f3ee65",
+    "choice": "ACCEPT",
+    "suggestion_status": "ACCEPTED",
+    "persisted": true,
+    "published": false,
+    "replay": false
+  },
+  "queue_ids": [
+    "bag",
+    "blurred-tee",
+    "darkened-tee",
+    "flip-flop",
+    "tee-ambiguous",
+    "tee-color-conflict",
+    "tee-type-conflict"
+  ],
+  "restart_readback": "PASS",
+  "status": "PASS"
+}

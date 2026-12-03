@@ -1,0 +1,76 @@
+........................................................................ [ 10%]
+........................................................................ [ 20%]
+......F................................................................. [ 30%]
+........................................................................ [ 41%]
+........................................................................ [ 51%]
+........................................................................ [ 61%]
+........................................................................ [ 72%]
+........................................................................ [ 82%]
+........................................................................ [ 92%]
+....................F............................                        [100%]
+=================================== FAILURES ===================================
+________________ test_mapping_failure_converted_to_safe_review _________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-9/test_mapping_failure_converted0')
+mm = <app.providers.canonical.CanonicalMismatchProvider object at 0x7f41c474ae40>
+
+    def test_mapping_failure_converted_to_safe_review(tmp_path,mm):
+        class BadMapping:
+            def normalize(self,*a):raise RuntimeError('private mapping error')
+>       provider=CanonicalMismatchProvider(BadMapping())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_day6_integration.py:322: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <app.providers.canonical.CanonicalMismatchProvider object at 0x7f41c47b74d0>
+mapping = <tests.test_day6_integration.test_mapping_failure_converted_to_safe_review.<locals>.BadMapping object at 0x7f41c4748ec0>
+type_threshold = 0.7, color_threshold = 0.7
+cross_master_severity = <Severity.MAJOR: 'MAJOR'>
+
+    def __init__(self, mapping=None, type_threshold=CONFIDENCE_THRESHOLD, color_threshold=CONFIDENCE_THRESHOLD, cross_master_severity=Severity.MAJOR):
+        super().__init__(type_threshold, color_threshold)
+        self.mapping = mapping or CanonicalMapping()
+        self.cross_master_severity = Severity(cross_master_severity)
+        if self.cross_master_severity not in (Severity.MAJOR, Severity.CRITICAL):
+            raise ValueError('Cross-master severity must be MAJOR or CRITICAL')
+>       self.rule_version = 'day6-' + self.mapping.version
+                                      ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'BadMapping' object has no attribute 'version'
+
+app/providers/canonical.py:151: AttributeError
+_________________ test_official_accepts_complete_known_fixture _________________
+
+case = ([{'confidence': '.9', 'dataset_version': '80164591826e208f8a8a742b51d2f732ffd9ed5a7c4025be92252c96d39603a6', 'gold': ...2b51d2f732ffd9ed5a7c4025be92252c96d39603a6', ...}, <app.providers.canonical.CanonicalMapping object at 0x7f41b6924910>)
+
+    def test_official_accepts_complete_known_fixture(case):
+>       assert validate_official(*case[:3],'cv_type',case[3])==case[3].categories
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+qa/evaluation/test_release_gate.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+rows = [{'confidence': '.9', 'dataset_version': '80164591826e208f8a8a742b51d2f732ffd9ed5a7c4025be92252c96d39603a6', 'gold': '...ersion': '80164591826e208f8a8a742b51d2f732ffd9ed5a7c4025be92252c96d39603a6', 'gold': 'other', 'is_stub': 'false', ...}]
+manifest = PosixPath('/tmp/pytest-of-root/pytest-9/test_official_accepts_complete0/manifest.csv')
+freeze = {'approved_at': 'TEST', 'approved_by': 'TEST', 'class_order': {'color': ['beige_nude', 'black', 'blue', 'brown', 'gold...her', 'personal care']}, 'cv_manifest_sha256': '80164591826e208f8a8a742b51d2f732ffd9ed5a7c4025be92252c96d39603a6', ...}
+task = 'cv_type'
+mapping = <app.providers.canonical.CanonicalMapping object at 0x7f41b6924910>
+
+    def validate_official(rows,manifest,freeze,task,mapping):
+        if task not in ('cv_type','cv_color','nlp_type','nlp_color'):raise ValueError('Use manual_evaluate.py for mismatch/full listing evaluation')
+        if task.startswith('nlp_'):raise ValueError('NLP gold must come from title claims, not image metadata; use reviewed claim contract')
+        refs=unique(read(manifest),'product_id'); pred=unique(rows,'product_id'); test={k:r for k,r in refs.items() if r['split']=='test'}
+        if set(pred)!=set(test):raise ValueError('Incomplete or unexpected frozen test IDs')
+        if any(r['split'] not in ('train','validation','test') for r in refs.values()):raise ValueError('Invalid reference split')
+        attr='type' if task=='cv_type' else 'color'; labels=mapping.categories if attr=='type' else mapping.color_families
+        order=freeze.get('class_order',{}).get(attr,[]) if isinstance(freeze.get('class_order'),dict) else []
+        if len(order)!=len(labels) or set(order)!=set(labels):raise ValueError('Class order vocabulary mismatch')
+>       if attr == 'type' and list(order) != list(mapping.class_order):raise ValueError('Type index order differs from frozen target_labels.csv')
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: Type index order differs from frozen target_labels.csv
+
+qa/evaluation/release_gate.py:47: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_day6_integration.py::test_mapping_failure_converted_to_safe_review - AttributeError: 'BadMapping' object has no attribute 'version'
+FAILED qa/evaluation/test_release_gate.py::test_official_accepts_complete_known_fixture - ValueError: Type index order differs from frozen target_labels.csv
+2 failed, 695 passed in 16.01s

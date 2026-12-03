@@ -1,0 +1,18 @@
+9 [('RepositoryStorageError', "OperationalError('database is locked')")]
+15 [('RepositoryStorageError', "OperationalError('database is locked')")]
+20 [('RepositoryStorageError', "OperationalError('database is locked')")]
+25 concurrent-startup rounds, failed rounds=3
+Traceback (most recent call last):
+  File "/tmp/day6/1/smartlisting-copilot-day5/smartlisting-copilot/backend/app/repositories/sqlite_repository.py", line 101, in __init__
+    conn.execute("PRAGMA journal_mode = WAL")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 9, in start
+  File "/tmp/day6/1/smartlisting-copilot-day5/smartlisting-copilot/backend/app/repositories/sqlite_repository.py", line 106, in __init__
+    raise RepositoryStorageError("cannot open storage") from exc
+app.repositories.sqlite_repository.RepositoryStorageError: cannot open storage
+

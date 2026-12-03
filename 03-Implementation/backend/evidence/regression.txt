@@ -1,0 +1,32 @@
+........................................................................ [ 15%]
+........................................................................ [ 31%]
+........................................................................ [ 47%]
+........................................................................ [ 63%]
+.......F................................................................ [ 79%]
+........................................................................ [ 95%]
+......................                                                   [100%]
+=================================== FAILURES ===================================
+_____________ TestMigrations.test_concurrent_startup_applies_once ______________
+
+self = <tests.test_sqlite_repository.TestMigrations object at 0x7fd7812b9ef0>
+db_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_concurrent_startup_applie0/sub/smartlisting.db')
+
+    def test_concurrent_startup_applies_once(self, db_path):
+        errors = []
+    
+        def start():
+            try:
+                SqliteRepository(db_path).close()
+            except Exception as exc:  # pragma: no cover
+                errors.append(exc)
+    
+        threads = [threading.Thread(target=start) for _ in range(6)]
+        [t.start() for t in threads]
+        [t.join() for t in threads]
+>       assert not errors
+E       AssertionError: assert not [RepositoryStorageError('cannot open storage')]
+
+tests/test_sqlite_repository.py:279: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_sqlite_repository.py::TestMigrations::test_concurrent_startup_applies_once - AssertionError: assert not [RepositoryStorageError('cannot open storage')]
+1 failed, 453 passed in 12.26s

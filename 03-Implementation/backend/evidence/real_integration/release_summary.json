@@ -1,0 +1,34 @@
+{
+  "status": "TECHNICAL_REAL_INTEGRATION_RC",
+  "full_regression": "765 passed in 26.63s",
+  "contract_examples": "61/61 passed",
+  "cv_reproduction_images_verified": 6460,
+  "cv_label_prediction_differences": {
+    "true_type": 0,
+    "true_colour": 0,
+    "pred_type_raw": 0,
+    "pred_colour_raw": 0,
+    "pred_type": 0,
+    "pred_colour": 0
+  },
+  "real_http_smoke": "PASS",
+  "real_manual_assessments": 60,
+  "real_sqlite_reopen_reads": 60,
+  "m4_groups_approved_in_chat": 4,
+  "manual_v2_counts": {
+    "category": 52,
+    "color": 29,
+    "full_listing": 29
+  },
+  "nlp_v2_counts": {
+    "type": 56,
+    "color": 56,
+    "hold_attributes": 8
+  },
+  "original_ground_truth_hash_preserved": true,
+  "independent_qa": "PENDING",
+  "windows_merged_release_verification": "PENDING",
+  "frontend": "NOT_INCLUDED",
+  "formal_evaluation": "PENDING",
+  "note": "Post-catalog adapter manual results are development diagnostics on reused cases, not independent holdout."
+}

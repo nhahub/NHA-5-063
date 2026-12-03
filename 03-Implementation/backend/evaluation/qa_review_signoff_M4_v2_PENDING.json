@@ -1,0 +1,46 @@
+{
+  "status": "PENDING",
+  "reviewer_id": "",
+  "approved_at": "",
+  "review_register_sha256": "b70e4132c685ff9ec4db57bbfa7cb8b4151dbe5834fdbc9d4ffe15a2def0bce9",
+  "decisions": [
+    {
+      "case_id": "MAN-000002",
+      "attribute": "color",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "case_id": "MAN-000013",
+      "attribute": "color",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "case_id": "MAN-000015",
+      "attribute": "color",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "case_id": "MAN-000042",
+      "attribute": "category",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "case_id": "MAN-000054",
+      "attribute": "category",
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "case_id": "MAN-000054",
+      "attribute": "color",
+      "decision": "",
+      "reason": ""
+    }
+  ],
+  "ground_truth_sha256": "d4b767d0c13004374a385c787408e58ea4b9059d3d69f973825684a250653a12",
+  "notes": "Independent QA remains PENDING; M4 chat approvals are recorded separately. No independent signoff fabricated."
+}

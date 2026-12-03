@@ -1,0 +1,46 @@
+{
+  "scanned": 43670,
+  "dhash_groups": 614,
+  "dhash_flagged": 2201,
+  "decoded_pixel_groups": 0,
+  "decoded_pixel_flagged": 0,
+  "decoded_pixel_flagged_by_split": {},
+  "manual_flagged": [
+    {
+      "manual_case_id": "MAN-000005",
+      "source_product_id": "56614",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000025",
+      "source_product_id": "44386",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000031",
+      "source_product_id": "41215",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000035",
+      "source_product_id": "56165",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000047",
+      "source_product_id": "57652",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000048",
+      "source_product_id": "55896",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000058",
+      "source_product_id": "55951",
+      "decoded_pixel_duplicate": false
+    }
+  ],
+  "policy": "Report only; identical decoded RGB pixels are confirmed image duplicates; dHash alone is a candidate, not confirmation. No changes to data. No nonzero Hamming distance search."
+}

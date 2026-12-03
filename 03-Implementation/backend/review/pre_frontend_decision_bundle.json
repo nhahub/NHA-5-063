@@ -1,0 +1,51 @@
+{
+  "status": "M4_APPROVED_HANDOFF_BASELINE",
+  "prior_explicit_M4_record": "review/prec_v_decisions_M4_partial.json",
+  "basis": "Explicit user approval in conversation: يا عم انا اعتمد كل ده عادى (recorded verbatim in attestation). Approval of seven documented choices, not independent QA or final evaluation.",
+  "decisions": [
+    {
+      "group": "escalation",
+      "choice": "FRS_CANDIDATE: one MAJOR/MINOR -> NEEDS_REVIEW; >=2 MAJOR or CRITICAL -> HIGH_PRIORITY; highest routing wins; uncertainty never READY",
+      "implementation": "REAL launcher default changed to FRS_CANDIDATE"
+    },
+    {
+      "group": "missing claim",
+      "choice": "MISSING -> NEEDS_REVIEW; no invented claim; retain current NONE severity in draft API until INFO reconciliation",
+      "implementation": "FRS_CANDIDATE; MISSING distinct from MATCH"
+    },
+    {
+      "group": "confidence",
+      "choice": "M3 frozen 0.30 type / 0.60 color; M4 comparison/suggestion threshold 0.70 remains provisional, no test tuning",
+      "implementation": "existing thresholds preserved"
+    },
+    {
+      "group": "image validation",
+      "choice": "JPEG/PNG 10 MiB / 20M pixels; optional description unused by NLP; omit optional numeric score; preserve flags",
+      "implementation": "existing safeguards preserved"
+    },
+    {
+      "group": "dataset",
+      "choice": "retain 43670 clean images and six mapping exceptions; source taxonomy; no test exclusions beyond existing protocol",
+      "implementation": "prior M4 approvals preserved; no data changes"
+    },
+    {
+      "group": "evaluation",
+      "choice": "validation-only freeze, separate CV/title/mismatch/manual/synthetic evidence; require independent labels/signoff for official evaluation",
+      "implementation": "existing gates retained; new 50-case metadata diagnostic"
+    },
+    {
+      "group": "API contract",
+      "choice": "retain seven shared schemas and additive endpoints; description optional title-only; preserve draft status and enum until explicit approval",
+      "implementation": "Swagger descriptions corrected; no JSON field changes"
+    }
+  ],
+  "independent_human_QA": "PENDING",
+  "official_evaluation": "BLOCKED_PENDING_REQUIRED_SIGNOFFS",
+  "approval": {
+    "role": "Member 4",
+    "date": "2026-12-01",
+    "source": "explicit user message in conversation",
+    "verbatim": "ياعم انا اعتمد كل ده عادى",
+    "scope": "all seven choices as documented, including provisional thresholds and draft API baseline; no independent signoff"
+  }
+}

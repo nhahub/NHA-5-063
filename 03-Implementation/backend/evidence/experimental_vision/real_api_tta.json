@@ -1,0 +1,206 @@
+[
+  {
+    "id": "4340-Black",
+    "visual": {
+      "listing_id": "4340-Black",
+      "predicted_type": "footwear",
+      "predicted_color": null,
+      "type_state": "PREDICTED",
+      "color_state": "UNKNOWN",
+      "type_confidence": 1.0,
+      "color_confidence": null,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_NOT_CONFIGURED",
+        "IMAGE_EXPERIMENTAL_TTA_1_RED_05890",
+        "IMAGE_EXPERIMENTAL_TTA_2_ORANGE_04011",
+        "IMAGE_EXPERIMENTAL_TTA_3_PINK_00041",
+        "IMAGE_HYBRID_COLOR_HINT_RED",
+        "IMAGE_TENTATIVE_COLOR_RED_05817",
+        "LOW_CONFIDENCE_COLOR"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "findings": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 1.0,
+        "image_value": "footwear",
+        "text_value": "footwear"
+      },
+      {
+        "name": "COLOR",
+        "status": "UNDETERMINED",
+        "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": "black"
+      }
+    ],
+    "review_state": "NEEDS_REVIEW",
+    "suggestions": []
+  },
+  {
+    "id": "4340-Red",
+    "visual": {
+      "listing_id": "4340-Red",
+      "predicted_type": "footwear",
+      "predicted_color": null,
+      "type_state": "PREDICTED",
+      "color_state": "UNKNOWN",
+      "type_confidence": 1.0,
+      "color_confidence": null,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_NOT_CONFIGURED",
+        "IMAGE_EXPERIMENTAL_TTA_1_RED_05890",
+        "IMAGE_EXPERIMENTAL_TTA_2_ORANGE_04011",
+        "IMAGE_EXPERIMENTAL_TTA_3_PINK_00041",
+        "IMAGE_HYBRID_COLOR_HINT_RED",
+        "IMAGE_TENTATIVE_COLOR_RED_05817",
+        "LOW_CONFIDENCE_COLOR"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "findings": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 1.0,
+        "image_value": "footwear",
+        "text_value": "footwear"
+      },
+      {
+        "name": "COLOR",
+        "status": "UNDETERMINED",
+        "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": "red"
+      }
+    ],
+    "review_state": "NEEDS_REVIEW",
+    "suggestions": []
+  },
+  {
+    "id": "10173-Black",
+    "visual": {
+      "listing_id": "10173-Black",
+      "predicted_type": "footwear",
+      "predicted_color": null,
+      "type_state": "PREDICTED",
+      "color_state": "UNKNOWN",
+      "type_confidence": 1.0,
+      "color_confidence": null,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_NOT_CONFIGURED",
+        "IMAGE_EXPERIMENTAL_TTA_1_BLACK_05096",
+        "IMAGE_EXPERIMENTAL_TTA_2_BROWN_04700",
+        "IMAGE_EXPERIMENTAL_TTA_3_GREY_SILVER_00100",
+        "IMAGE_HYBRID_COLOR_HINT_BLACK",
+        "IMAGE_TENTATIVE_COLOR_BLACK_05072",
+        "LOW_CONFIDENCE_COLOR"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "findings": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 1.0,
+        "image_value": "footwear",
+        "text_value": "footwear"
+      },
+      {
+        "name": "COLOR",
+        "status": "UNDETERMINED",
+        "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": "black"
+      }
+    ],
+    "review_state": "NEEDS_REVIEW",
+    "suggestions": []
+  },
+  {
+    "id": "10173-Red",
+    "visual": {
+      "listing_id": "10173-Red",
+      "predicted_type": "footwear",
+      "predicted_color": null,
+      "type_state": "PREDICTED",
+      "color_state": "UNKNOWN",
+      "type_confidence": 1.0,
+      "color_confidence": null,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_NOT_CONFIGURED",
+        "IMAGE_EXPERIMENTAL_TTA_1_BLACK_05096",
+        "IMAGE_EXPERIMENTAL_TTA_2_BROWN_04700",
+        "IMAGE_EXPERIMENTAL_TTA_3_GREY_SILVER_00100",
+        "IMAGE_HYBRID_COLOR_HINT_BLACK",
+        "IMAGE_TENTATIVE_COLOR_BLACK_05072",
+        "LOW_CONFIDENCE_COLOR"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "findings": [
+      {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 1.0,
+        "image_value": "footwear",
+        "text_value": "footwear"
+      },
+      {
+        "name": "COLOR",
+        "status": "UNDETERMINED",
+        "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+        "severity": "UNKNOWN",
+        "confidence": null,
+        "image_value": null,
+        "text_value": "red"
+      }
+    ],
+    "review_state": "NEEDS_REVIEW",
+    "suggestions": []
+  }
+]

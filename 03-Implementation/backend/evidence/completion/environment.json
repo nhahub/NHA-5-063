@@ -1,0 +1,20 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "fastapi": "0.128.2",
+    "pydantic": "2.13.5",
+    "uvicorn": "0.48.0",
+    "pytest": "9.0.2",
+    "httpx": "0.28.1",
+    "starlette": "0.50.0",
+    "Pillow": "12.3.0",
+    "pandas": "2.2.3"
+  },
+  "commands": [
+    "python -m pytest -q tests qa/evaluation",
+    "PYTHONPATH=. python scripts/three_member_data_audit.py --source /mnt/data",
+    "python synthetic/audit_synthetic.py --archive /mnt/data/processed-20261128T125417Z-1-001.zip --quarantine clean/quarantine.csv --output evidence/completion/synthetic_reproduced",
+    "python scripts/smoke_day6.py --output evidence/completion/http_smoke_final.json"
+  ]
+}

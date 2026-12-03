@@ -1,0 +1,24 @@
+{
+  "http_status": 201,
+  "response": {
+    "image_path_or_upload_ref": "upload://bafd75980f8b420a7d3aece4951849a0eb9e6efbfc9cb3429c5503a42a3b3477.png",
+    "sha256": "bafd75980f8b420a7d3aece4951849a0eb9e6efbfc9cb3429c5503a42a3b3477",
+    "format": "PNG",
+    "width": 32,
+    "height": 24,
+    "mean_luminance": 120.0,
+    "edge_variance": 0.0,
+    "image_flags": [],
+    "quality_threshold_status": "NOT_APPROVED"
+  },
+  "corrupt_http_status": 422,
+  "corrupt_response": {
+    "error": {
+      "code": "INVALID_IMAGE",
+      "message": "Unreadable image",
+      "details": null,
+      "planned_for": null,
+      "request_id": "bef3cba7f36e401b"
+    }
+  }
+}

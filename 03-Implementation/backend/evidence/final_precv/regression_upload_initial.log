@@ -1,0 +1,36 @@
+........................................................................ [ 10%]
+........................................................................ [ 21%]
+..............................F......................................... [ 32%]
+........................................................................ [ 42%]
+........................................................................ [ 53%]
+........................................................................ [ 64%]
+........................................................................ [ 74%]
+........................................................................ [ 85%]
+........................................................................ [ 96%]
+.........................                                                [100%]
+=================================== FAILURES ===================================
+___________________ test_real_rejects_unvalidated_reference ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_real_rejects_unvalidated_0')
+
+    def test_real_rejects_unvalidated_reference(tmp_path):
+        from app.schemas import ProviderMeta
+        from app.enums import ProcessingMode
+        class ContractDouble:
+            meta = ProviderMeta(provider_name="contract-double", mode=ProcessingMode.REAL, is_stub=False)
+            def predict(self, listing):
+                raise AssertionError("must not run")
+        with TestClient(create_app(cv=ContractDouble(),settings=Settings(provider_mode='REAL',image_upload_root=str(tmp_path)))) as c:
+            r=c.post('/assess',json={'listing_id':'X','product_id':'X','image_path_or_upload_ref':'../../secret.jpg','seller_title':'Blue shirt'})
+>           assert r.status_code==422 and r.json()['code']=='INVALID_IMAGE'
+                                          ^^^^^^^^^^^^^^^^
+E           KeyError: 'code'
+
+tests/test_image_upload.py:38: KeyError
+----------------------------- Captured stderr call -----------------------------
+{"contract_version": "1.0.0-draft", "error_code": "INVALID_LISTING_INPUT", "event": "request_error", "request_id": "5b1adcbf3f514c47", "status": 422}
+------------------------------ Captured log call -------------------------------
+INFO     smartlisting:logging_utils.py:26 {"contract_version": "1.0.0-draft", "error_code": "INVALID_LISTING_INPUT", "event": "request_error", "request_id": "5b1adcbf3f514c47", "status": 422}
+=========================== short test summary info ============================
+FAILED tests/test_image_upload.py::test_real_rejects_unvalidated_reference - KeyError: 'code'
+1 failed, 672 passed in 14.49s

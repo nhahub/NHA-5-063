@@ -1,0 +1,54 @@
+USER-SUPPLIED WINDOWS LOG: checkpoint 665 with local UTF-8 fix; not current candidate.
+665 passed in 27.37s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> python scripts/verify_three_member_artifacts.py
+{
+  "status": "PASS_WITH_REVIEW_REQUESTS",
+  "frozen_manifest_sha256": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "mapping_version": "cc89b9419c8d",
+  "metadata_crosschecks": 43670,
+  "color_mapping_discrepancies": 0,
+  "manual_unique_cases": 60,
+  "manual_original_columns_preserved_except_prior_admission_and_final_label": true,
+  "approved_counts": {
+    "category": 52,
+    "color": 32,
+    "full_listing": 32
+  },
+  "manual_reference_hash_preserved": true,
+  "new_review_requests": 6,
+  "queue_rows": 42,
+  "historical_and_new_disagreements": 55,
+  "synthetic": {
+    "scoped_rule_checks": 12219,
+    "rule_fixtures_executed": 8730,
+    "mapping_only_fixtures": 878
+  },
+  "synthetic_rule_errors": [],
+  "real_model_metrics": null,
+  "human_independent_signoff": "PENDING"
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> python qa/evaluation/manual_evaluate.py
+Approved category: 52
+Approved color: 32
+Approved full listing: 32
+Cross-split exact duplicate groups (global): 0
+PREPARATION ONLY - no model metrics
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> python scripts/smoke_day6.py
+PASS: 15/15 assessments, 3/3 decisions, 3/3 reopen cases. Evidence: C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend\evidence\day6_http_smoke.json
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> $source = "$HOME\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> Copy-Item "$source\train.zip" .\clean\
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> Copy-Item "$source\val.zip" .\clean\
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> Copy-Item "$source\test.zip" .\clean\
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> python scripts/verify_clean_images.py
+{
+  "status": "PASS",
+  "splits": {
+    "train": 30743,
+    "val": 6467,
+    "test": 6460
+  },
+  "total": 43670,
+  "cross_split_exact_sha256_groups": 0
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> 

@@ -1,0 +1,30 @@
+{
+  "candidate_crops": 1487,
+  "same_color_and_category": {
+    "0.6": {
+      "hints": 229,
+      "eligible": 228,
+      "correct": 140
+    },
+    "0.7": {
+      "hints": 103,
+      "eligible": 102,
+      "correct": 68
+    },
+    "0.8": {
+      "hints": 37,
+      "eligible": 36,
+      "correct": 25
+    },
+    "0.9": {
+      "hints": 7,
+      "eligible": 7,
+      "correct": 2
+    },
+    "0.95": {
+      "hints": 2,
+      "eligible": 2,
+      "correct": 2
+    }
+  }
+}

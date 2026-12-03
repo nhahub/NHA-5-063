@@ -1,0 +1,280 @@
+{
+  "provenance": "actual HTTP smoke, synthetic MockCV; not model metrics",
+  "request": {
+    "listing_id": "DEMO-LST-003",
+    "product_id": "SYNTHETIC-DEMO-LST-003",
+    "image_path_or_upload_ref": "upload://synthetic/DEMO-LST-003.jpg",
+    "seller_title": "Blue sneakers",
+    "seller_description": null,
+    "seller_category": null
+  },
+  "response": {
+    "mode": "STUB",
+    "banner": "MIXED PROVIDERS - at least one provider is STUB; not real multimodal inference.",
+    "contract_version": "1.0.0-draft",
+    "review_policy_status": "PROPOSED",
+    "listing_id": "DEMO-LST-003",
+    "evidence_flags": [
+      "IMAGE_DETAIL_TYPE_DRESS",
+      "NLP_DETAIL_TYPE_SPORTS_SHOES"
+    ],
+    "execution": {
+      "request_id": "544a68df1b8e481a",
+      "contract_version": "1.0.0-draft",
+      "mode": "STUB",
+      "duration_ms": 2.719,
+      "steps": [
+        {
+          "name": "validate_input",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "cv",
+          "status": "OK",
+          "duration_ms": 1.699,
+          "error_code": null
+        },
+        {
+          "name": "nlp",
+          "status": "OK",
+          "duration_ms": 1.238,
+          "error_code": null
+        },
+        {
+          "name": "mismatch",
+          "status": "OK",
+          "duration_ms": 0.341,
+          "error_code": null
+        },
+        {
+          "name": "policy",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "suggestions",
+          "status": "OK",
+          "duration_ms": 0.16,
+          "error_code": null
+        }
+      ]
+    },
+    "provider_status": {
+      "cv": {
+        "status": "OK",
+        "mode": "STUB",
+        "is_stub": true,
+        "error_code": null
+      },
+      "nlp": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      },
+      "mismatch": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      }
+    },
+    "policy": {
+      "policy_id": "INTERIM-PROPOSED-0",
+      "policy_status": "PROPOSED",
+      "rules_applied": [
+        {
+          "rule_id": "INV-MISMATCH-NEVER-READY",
+          "category": "APPROVED_INVARIANT",
+          "effect": "review required"
+        },
+        {
+          "rule_id": "Q-01-SINGLE-MAJOR",
+          "category": "UNRESOLVED",
+          "effect": "-> NEEDS_REVIEW (temporary default)"
+        }
+      ]
+    },
+    "visual_evidence": {
+      "listing_id": "DEMO-LST-003",
+      "predicted_type": "apparel",
+      "predicted_color": "blue",
+      "type_state": "PREDICTED",
+      "color_state": "PREDICTED",
+      "type_confidence": 0.92,
+      "color_confidence": 0.89,
+      "clip_type": null,
+      "image_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "model_version": "STUB-CV-0",
+      "provider_meta": {
+        "provider_name": "mock_cv",
+        "mode": "STUB",
+        "is_stub": true,
+        "note": "STUB: deterministic fixture, not a trained CV model"
+      }
+    },
+    "text_claims": {
+      "listing_id": "DEMO-LST-003",
+      "claimed_type": "footwear",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "sneakers",
+          "start": 5,
+          "end": 13,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SPORTS_SHOES"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "DEMO-LST-003",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.92,
+          "image_value": "apparel",
+          "text_value": "footwear"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.89,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "assessment": {
+      "listing_id": "DEMO-LST-003",
+      "mismatch_report": {
+        "listing_id": "DEMO-LST-003",
+        "attributes": [
+          {
+            "name": "PRODUCT_TYPE",
+            "status": "MISMATCH",
+            "reason_code": "TYPE_CONFLICT",
+            "severity": "MAJOR",
+            "confidence": 0.92,
+            "image_value": "apparel",
+            "text_value": "footwear"
+          },
+          {
+            "name": "COLOR",
+            "status": "MATCH",
+            "reason_code": "COLOR_MATCH",
+            "severity": "NONE",
+            "confidence": 0.89,
+            "image_value": "blue",
+            "text_value": "blue"
+          }
+        ],
+        "rule_version": "day6-cc89b9419c8d",
+        "provider_meta": {
+          "provider_name": "real_mismatch",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+        }
+      },
+      "overall_severity": "MAJOR",
+      "inconsistency_level": "SINGLE_ATTRIBUTE",
+      "review_state": "NEEDS_REVIEW",
+      "evidence_flags": [
+        "IMAGE_DETAIL_TYPE_DRESS",
+        "NLP_DETAIL_TYPE_SPORTS_SHOES"
+      ],
+      "assessed_at": "2026-11-28T23:34:32.333055Z",
+      "mode": "STUB"
+    },
+    "suggested_fixes": [
+      {
+        "suggestion_id": "SUG-7c445e18267fa22b2126",
+        "listing_id": "DEMO-LST-003",
+        "field": "PRODUCT_TYPE",
+        "original_text": "Blue sneakers",
+        "proposed_text": "Review: the title says product type 'footwear', but the image evidence suggests 'apparel'. Please verify the product type.",
+        "reason_code": "TYPE_CONFLICT",
+        "template_id": "TYPE_CONFLICT_REVIEW_V1",
+        "status": "PROPOSED"
+      }
+    ],
+    "provider_issues": [],
+    "suggestion_views": [
+      {
+        "suggestion_id": "SUG-7c445e18267fa22b2126",
+        "field": "PRODUCT_TYPE",
+        "kind": "REVIEW_NOTE",
+        "template_id": "TYPE_CONFLICT_REVIEW_V1",
+        "template_version": "1",
+        "reason_code": "TYPE_CONFLICT",
+        "status": "PROPOSED",
+        "requires_seller_decision": true,
+        "explanation": "Review note: the title product type and the image evidence disagree."
+      }
+    ],
+    "suggestion_skipped": [
+      {
+        "field": "PRODUCT_TYPE",
+        "code": "REPLACEMENT_POLICY_DISABLED",
+        "detail": "title replacement for this attribute is disabled by default; review note proposed"
+      }
+    ],
+    "suggestion_issues": [],
+    "suggestion_policy": {
+      "config_id": "SUGGEST-INTERIM-0",
+      "status": "PROPOSED",
+      "min_confidence": 0.7,
+      "allow_type_replacement": false,
+      "suggest_missing_attribute": false,
+      "blocking_image_flags": [
+        "BLUR",
+        "BLURRY",
+        "IMAGE_BLUR",
+        "IMAGE_BLURRY",
+        "IMAGE_LOW_BRIGHTNESS",
+        "IMAGE_LOW_RESOLUTION",
+        "LOW_BRIGHTNESS",
+        "LOW_RESOLUTION"
+      ]
+    },
+    "storage": {
+      "kind": "SqliteRepository",
+      "durable": true
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PENDING",
+  "validation_only": false,
+  "thresholds": {},
+  "approved_by": "",
+  "approved_at": "",
+  "model_version": "e2e-8fbebf34b123af30",
+  "ground_truth_sha256": "d4b767d0c13004374a385c787408e58ea4b9059d3d69f973825684a250653a12",
+  "image_manifest_sha256": "ee63111fbd0a5b5bf81571a31c487454e0a81b4cf63c8e6081dd69a08d1d408a",
+  "cv_manifest_sha256": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821",
+  "validation_manifest_sha256": "93e9a1862dae879c3f684a9d4727ee364688bd0952dfaadc898f955fd4fc2ab3",
+  "class_order": {
+    "type": [
+      "accessories",
+      "apparel",
+      "footwear",
+      "personal care",
+      "other"
+    ],
+    "color": [
+      "black",
+      "white",
+      "grey_silver",
+      "blue",
+      "brown",
+      "beige_nude",
+      "red",
+      "pink",
+      "purple",
+      "green",
+      "yellow",
+      "orange",
+      "gold"
+    ]
+  },
+  "mapping_version": "cc89b9419c8d",
+  "notes": "Manual E2E pipeline; M4 confidence freeze and QA not yet approved."
+}

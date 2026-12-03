@@ -1,0 +1,1897 @@
+{
+  "contract_version": "1.0.0-draft",
+  "mode": "STUB - synthetic fixtures; plumbing only, no model accuracy",
+  "note": "expect.provisional_review_state reflects INTERIM policy (Q-01/Q-02/missing-claim OPEN) and must be revised, not defended, if the team decides otherwise.",
+  "scenarios": [
+    {
+      "id": "A",
+      "name": "correct_listing",
+      "listing_input": {
+        "listing_id": "DEMO-LST-001",
+        "product_id": "DEMO-PROD-LST-001",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-001.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "READY"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "READY",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-001",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-001",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.88,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "product_type_mismatch",
+      "listing_input": {
+        "listing_id": "DEMO-LST-003",
+        "product_id": "DEMO-PROD-LST-003",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-003.jpg",
+        "seller_title": "DEMO Blue Canvas Sneakers"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "PRODUCT_TYPE",
+            "REVIEW_NOTE"
+          ]
+        ],
+        "type": "MISMATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "PRODUCT_TYPE",
+            "template_id": "TYPE_CONFLICT_REVIEW_V1",
+            "proposed_text": "Review: the title says product type 'sneakers', but the image evidence suggests 'dress'. Please verify the product type."
+          }
+        ],
+        "suggestion_skip_codes": [
+          "REPLACEMENT_POLICY_DISABLED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MISMATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-003",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-003",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MISMATCH",
+                "reason_code": "TYPE_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.92,
+                "image_value": "dress",
+                "text_value": "sneakers"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.89,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "C",
+      "name": "color_mismatch",
+      "listing_input": {
+        "listing_id": "DEMO-LST-002",
+        "product_id": "DEMO-PROD-LST-002",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-002.jpg",
+        "seller_title": "DEMO Red Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REPLACEMENT"
+          ]
+        ],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "proposed_text": "DEMO Blue Summer Dress"
+          }
+        ],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-002",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-002",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.93,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "D",
+      "name": "missing_color_claim",
+      "listing_input": {
+        "listing_id": "DEMO-LST-004",
+        "product_id": "DEMO-PROD-LST-004",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-004.jpg",
+        "seller_title": "DEMO Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MISSING",
+        "issues": [],
+        "provisional_review_state": "READY"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "MISSING_CLAIM_OBSERVED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISSING"
+        },
+        "review_state": "READY",
+        "evidence_flags": [
+          "COLOR_TEXT_CLAIM_ABSENT"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-004",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-004",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.9,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISSING",
+                "reason_code": "TEXT_CLAIM_ABSENT",
+                "severity": "NONE",
+                "confidence": 0.87,
+                "image_value": "blue",
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [
+            "COLOR_TEXT_CLAIM_ABSENT"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "E",
+      "name": "missing_product_type_claim",
+      "listing_input": {
+        "listing_id": "DEMO-LST-010",
+        "product_id": "DEMO-PROD-LST-010",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-010.jpg",
+        "seller_title": "DEMO Blue Summer"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MISSING",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "READY"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "MISSING_CLAIM_OBSERVED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MISSING",
+          "COLOR": "MATCH"
+        },
+        "review_state": "READY",
+        "evidence_flags": [
+          "PRODUCT_TYPE_TEXT_CLAIM_ABSENT"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-010",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-010",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MISSING",
+                "reason_code": "TEXT_CLAIM_ABSENT",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": null
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.89,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [
+            "PRODUCT_TYPE_TEXT_CLAIM_ABSENT"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "F",
+      "name": "low_confidence_visual",
+      "listing_input": {
+        "listing_id": "DEMO-LST-005",
+        "product_id": "DEMO-PROD-LST-005",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-005.jpg",
+        "seller_title": "DEMO Blue Summer Dress (blurry photo)"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "UNDETERMINED",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "UNDETERMINED"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_LOW_CONFIDENCE",
+          "IMAGE_BLURRY",
+          "IMAGE_LOW_CONFIDENCE_COLOR",
+          "IMAGE_LOW_CONFIDENCE_TYPE",
+          "PRODUCT_TYPE_LOW_CONFIDENCE"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-005",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-005",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "LOW_CONFIDENCE",
+                "severity": "UNKNOWN",
+                "confidence": 0.31,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "UNDETERMINED",
+                "reason_code": "LOW_CONFIDENCE",
+                "severity": "UNKNOWN",
+                "confidence": 0.28,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "COLOR_LOW_CONFIDENCE",
+            "IMAGE_BLURRY",
+            "IMAGE_LOW_CONFIDENCE_COLOR",
+            "IMAGE_LOW_CONFIDENCE_TYPE",
+            "PRODUCT_TYPE_LOW_CONFIDENCE"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "unknown_product_type",
+      "listing_input": {
+        "listing_id": "DEMO-LST-008",
+        "product_id": "DEMO-PROD-LST-008",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-008.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "MATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "PRODUCT_TYPE_IMAGE_PREDICTION_UNKNOWN"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-008",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-008",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.87,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "PRODUCT_TYPE_IMAGE_PREDICTION_UNKNOWN"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "H",
+      "name": "blurry_image_flag",
+      "listing_input": {
+        "listing_id": "DEMO-LST-009",
+        "product_id": "DEMO-PROD-LST-009",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-009.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "flags": [
+          "IMAGE_BLURRY"
+        ]
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "IMAGE_BLURRY"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-009",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-009",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.9,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.86,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "IMAGE_BLURRY"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "I",
+      "name": "cv_provider_unavailable",
+      "listing_input": {
+        "listing_id": "DEMO-FAIL-CV",
+        "product_id": "DEMO-PROD-FAIL-CV",
+        "image_path_or_upload_ref": "upload://demo/DEMO-FAIL-CV.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "UNDETERMINED",
+        "issues": [
+          "CV_PROVIDER_UNAVAILABLE"
+        ],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "UNDETERMINED"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_PROVIDER_FAILURE",
+          "CV_PROVIDER_FAILURE",
+          "NLP_STUB_NO_FIXTURE",
+          "PRODUCT_TYPE_PROVIDER_FAILURE"
+        ],
+        "provider_issues": [
+          "CV_PROVIDER_UNAVAILABLE"
+        ],
+        "assessment": {
+          "listing_id": "DEMO-FAIL-CV",
+          "mismatch_report": {
+            "listing_id": "DEMO-FAIL-CV",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              },
+              {
+                "name": "COLOR",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-FALLBACK-0",
+            "provider_meta": {
+              "provider_name": "assessment_fallback",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "Fallback report produced because a provider failed"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "COLOR_PROVIDER_FAILURE",
+            "CV_PROVIDER_FAILURE",
+            "NLP_STUB_NO_FIXTURE",
+            "PRODUCT_TYPE_PROVIDER_FAILURE"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "J",
+      "name": "nlp_provider_unavailable",
+      "listing_input": {
+        "listing_id": "DEMO-FAIL-NLP",
+        "product_id": "DEMO-PROD-FAIL-NLP",
+        "image_path_or_upload_ref": "upload://demo/DEMO-FAIL-NLP.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "UNDETERMINED",
+        "issues": [
+          "NLP_PROVIDER_UNAVAILABLE"
+        ],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "UNDETERMINED"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_PROVIDER_FAILURE",
+          "IMAGE_STUB_NO_FIXTURE",
+          "NLP_PROVIDER_FAILURE",
+          "PRODUCT_TYPE_PROVIDER_FAILURE"
+        ],
+        "provider_issues": [
+          "NLP_PROVIDER_UNAVAILABLE"
+        ],
+        "assessment": {
+          "listing_id": "DEMO-FAIL-NLP",
+          "mismatch_report": {
+            "listing_id": "DEMO-FAIL-NLP",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              },
+              {
+                "name": "COLOR",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-FALLBACK-0",
+            "provider_meta": {
+              "provider_name": "assessment_fallback",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "Fallback report produced because a provider failed"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "COLOR_PROVIDER_FAILURE",
+            "IMAGE_STUB_NO_FIXTURE",
+            "NLP_PROVIDER_FAILURE",
+            "PRODUCT_TYPE_PROVIDER_FAILURE"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "K",
+      "name": "invalid_provider_payload",
+      "listing_input": {
+        "listing_id": "DEMO-MALFORMED-CV",
+        "product_id": "DEMO-PROD-MALFORMED-CV",
+        "image_path_or_upload_ref": "upload://demo/DEMO-MALFORMED-CV.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "UNDETERMINED",
+        "issues": [
+          "PROVIDER_OUTPUT_INVALID"
+        ],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "UNDETERMINED"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_PROVIDER_FAILURE",
+          "CV_CONTRACT_VIOLATION",
+          "NLP_STUB_NO_FIXTURE",
+          "PRODUCT_TYPE_PROVIDER_FAILURE"
+        ],
+        "provider_issues": [
+          "PROVIDER_OUTPUT_INVALID"
+        ],
+        "assessment": {
+          "listing_id": "DEMO-MALFORMED-CV",
+          "mismatch_report": {
+            "listing_id": "DEMO-MALFORMED-CV",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              },
+              {
+                "name": "COLOR",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-FALLBACK-0",
+            "provider_meta": {
+              "provider_name": "assessment_fallback",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "Fallback report produced because a provider failed"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "COLOR_PROVIDER_FAILURE",
+            "CV_CONTRACT_VIOLATION",
+            "NLP_STUB_NO_FIXTURE",
+            "PRODUCT_TYPE_PROVIDER_FAILURE"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "L",
+      "name": "multiple_mismatches",
+      "listing_input": {
+        "listing_id": "DEMO-LST-006",
+        "product_id": "DEMO-PROD-LST-006",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-006.jpg",
+        "seller_title": "DEMO Red Canvas Sneakers"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REVIEW_NOTE"
+          ],
+          [
+            "PRODUCT_TYPE",
+            "REVIEW_NOTE"
+          ]
+        ],
+        "type": "MISMATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "inconsistency": "MULTI_ATTRIBUTE"
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REVIEW_V1",
+            "proposed_text": "Review: the title says color 'red', but the image evidence suggests 'blue'. Consider checking the product title."
+          },
+          {
+            "field": "PRODUCT_TYPE",
+            "template_id": "TYPE_CONFLICT_REVIEW_V1",
+            "proposed_text": "Review: the title says product type 'sneakers', but the image evidence suggests 'dress'. Please verify the product type."
+          }
+        ],
+        "suggestion_skip_codes": [
+          "REPLACEMENT_POLICY_DISABLED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MISMATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-006",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-006",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MISMATCH",
+                "reason_code": "TYPE_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.92,
+                "image_value": "dress",
+                "text_value": "sneakers"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "MULTI_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "M",
+      "name": "description_present_unused",
+      "listing_input": {
+        "listing_id": "DEMO-LST-007",
+        "product_id": "DEMO-PROD-LST-007",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-007.jpg",
+        "seller_title": "DEMO Blue Summer Dress",
+        "seller_description": "Synthetic seller description (unused by the MVP; no title-description matching)."
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "READY"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "READY",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-007",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-007",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.88,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "N",
+      "name": "arabic_title",
+      "listing_input": {
+        "listing_id": "DEMO-AR-001",
+        "product_id": "DEMO-PROD-AR-001",
+        "image_path_or_upload_ref": "upload://demo/DEMO-AR-001.jpg",
+        "seller_title": "فستان أزرق صيفي"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "READY",
+        "language": "ar"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "READY",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-AR-001",
+          "mismatch_report": {
+            "listing_id": "DEMO-AR-001",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.92,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "O",
+      "name": "english_title",
+      "listing_input": {
+        "listing_id": "DEMO-LST-001",
+        "product_id": "DEMO-PROD-LST-001",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-001.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "READY",
+        "language": "en"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "READY",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-001",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-001",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.88,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "P",
+      "name": "unsupported_category",
+      "listing_input": {
+        "listing_id": "DEMO-UNSUPPORTED-TYPE",
+        "product_id": "DEMO-PROD-UNSUPPORTED-TYPE",
+        "image_path_or_upload_ref": "upload://demo/DEMO-UNSUPPORTED-TYPE.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {
+        "supported_product_types": [
+          "dress",
+          "sneakers"
+        ]
+      },
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "flags": [
+          "IMAGE_UNSUPPORTED_PRODUCT_TYPE"
+        ]
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "MATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "IMAGE_UNSUPPORTED_PRODUCT_TYPE",
+          "PRODUCT_TYPE_IMAGE_PREDICTION_UNKNOWN"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-UNSUPPORTED-TYPE",
+          "mismatch_report": {
+            "listing_id": "DEMO-UNSUPPORTED-TYPE",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "IMAGE_PREDICTION_UNKNOWN",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "blue"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "IMAGE_UNSUPPORTED_PRODUCT_TYPE",
+            "PRODUCT_TYPE_IMAGE_PREDICTION_UNKNOWN"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "Q",
+      "name": "cv_timeout",
+      "listing_input": {
+        "listing_id": "DEMO-SLOW-CV",
+        "product_id": "DEMO-PROD-SLOW-CV",
+        "image_path_or_upload_ref": "upload://demo/DEMO-SLOW-CV.jpg",
+        "seller_title": "DEMO Blue Summer Dress"
+      },
+      "orchestrator_config": {
+        "timeout": 0.05
+      },
+      "expect": {
+        "suggestions": [],
+        "type": "UNDETERMINED",
+        "color": "UNDETERMINED",
+        "issues": [
+          "CV_PROVIDER_TIMEOUT"
+        ],
+        "provisional_review_state": "NEEDS_REVIEW"
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "FINDING_NOT_ACTIONABLE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "UNDETERMINED",
+          "COLOR": "UNDETERMINED"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_PROVIDER_FAILURE",
+          "CV_PROVIDER_TIMEOUT",
+          "PRODUCT_TYPE_PROVIDER_FAILURE"
+        ],
+        "provider_issues": [
+          "CV_PROVIDER_TIMEOUT"
+        ],
+        "assessment": {
+          "listing_id": "DEMO-SLOW-CV",
+          "mismatch_report": {
+            "listing_id": "DEMO-SLOW-CV",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              },
+              {
+                "name": "COLOR",
+                "status": "UNDETERMINED",
+                "reason_code": "PROVIDER_FAILURE",
+                "severity": "UNKNOWN",
+                "confidence": null,
+                "image_value": null,
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-FALLBACK-0",
+            "provider_meta": {
+              "provider_name": "assessment_fallback",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "Fallback report produced because a provider failed"
+            }
+          },
+          "overall_severity": "UNKNOWN",
+          "inconsistency_level": "UNDETERMINED",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "COLOR_PROVIDER_FAILURE",
+            "CV_PROVIDER_TIMEOUT",
+            "PRODUCT_TYPE_PROVIDER_FAILURE"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "R",
+      "name": "type_mismatch_black_shirt",
+      "listing_input": {
+        "listing_id": "DEMO-LST-012",
+        "product_id": "DEMO-PROD-LST-012",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-012.jpg",
+        "seller_title": "DEMO Black Shirt"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "PRODUCT_TYPE",
+            "REVIEW_NOTE"
+          ]
+        ],
+        "type": "MISMATCH",
+        "color": "MATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "skip_codes": [
+          "REPLACEMENT_POLICY_DISABLED"
+        ]
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "PRODUCT_TYPE",
+            "template_id": "TYPE_CONFLICT_REVIEW_V1",
+            "proposed_text": "Review: the title says product type 'shirt', but the image evidence suggests 'jacket'. Please verify the product type."
+          }
+        ],
+        "suggestion_skip_codes": [
+          "REPLACEMENT_POLICY_DISABLED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MISMATCH",
+          "COLOR": "MATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-012",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-012",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MISMATCH",
+                "reason_code": "TYPE_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "jacket",
+                "text_value": "shirt"
+              },
+              {
+                "name": "COLOR",
+                "status": "MATCH",
+                "reason_code": "COLOR_MATCH",
+                "severity": "NONE",
+                "confidence": 0.92,
+                "image_value": "black",
+                "text_value": "black"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "S",
+      "name": "missing_color_observed_no_suggestion",
+      "listing_input": {
+        "listing_id": "DEMO-LST-013",
+        "product_id": "DEMO-PROD-LST-013",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-013.jpg",
+        "seller_title": "DEMO Cotton T-Shirt"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MISSING",
+        "issues": [],
+        "provisional_review_state": "READY",
+        "skip_codes": [
+          "MISSING_CLAIM_OBSERVED"
+        ]
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "MISSING_CLAIM_OBSERVED"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISSING"
+        },
+        "review_state": "READY",
+        "evidence_flags": [
+          "COLOR_TEXT_CLAIM_ABSENT"
+        ],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-013",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-013",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.92,
+                "image_value": "t-shirt",
+                "text_value": "t-shirt"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISSING",
+                "reason_code": "TEXT_CLAIM_ABSENT",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "white",
+                "text_value": null
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "NONE",
+          "inconsistency_level": "NONE",
+          "review_state": "READY",
+          "evidence_flags": [
+            "COLOR_TEXT_CLAIM_ABSENT"
+          ],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "T",
+      "name": "low_confidence_mismatch_no_suggestion",
+      "listing_input": {
+        "listing_id": "DEMO-LST-014",
+        "product_id": "DEMO-PROD-LST-014",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-014.jpg",
+        "seller_title": "DEMO Red Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "skip_codes": [
+          "LOW_CONFIDENCE"
+        ]
+      },
+      "actual": {
+        "suggestions": [],
+        "suggestion_skip_codes": [
+          "LOW_CONFIDENCE"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-014",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-014",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.9,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.38,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "U",
+      "name": "arabic_color_replacement",
+      "listing_input": {
+        "listing_id": "DEMO-AR-002",
+        "product_id": "DEMO-PROD-AR-002",
+        "image_path_or_upload_ref": "upload://demo/DEMO-AR-002.jpg",
+        "seller_title": "فستان أحمر صيفي"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REPLACEMENT"
+          ]
+        ],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "language": "ar",
+        "proposed_titles": {
+          "COLOR": "فستان أزرق صيفي"
+        }
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "proposed_text": "فستان أزرق صيفي"
+          }
+        ],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-AR-002",
+          "mismatch_report": {
+            "listing_id": "DEMO-AR-002",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "V",
+      "name": "unicode_title_replacement",
+      "listing_input": {
+        "listing_id": "DEMO-UNI-001",
+        "product_id": "DEMO-PROD-UNI-001",
+        "image_path_or_upload_ref": "upload://demo/DEMO-UNI-001.jpg",
+        "seller_title": "Café 👗 Red Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REPLACEMENT"
+          ]
+        ],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "proposed_titles": {
+          "COLOR": "Café 👗 Blue Dress"
+        }
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "proposed_text": "Café 👗 Blue Dress"
+          }
+        ],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-UNI-001",
+          "mismatch_report": {
+            "listing_id": "DEMO-UNI-001",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "W",
+      "name": "multiple_occurrences_review_note",
+      "listing_input": {
+        "listing_id": "DEMO-LST-011",
+        "product_id": "DEMO-PROD-LST-011",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-011.jpg",
+        "seller_title": "DEMO Red Red Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REVIEW_NOTE"
+          ]
+        ],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "skip_codes": [
+          "AMBIGUOUS_SOURCE_SPANS"
+        ]
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REVIEW_V1",
+            "proposed_text": "Review: the title says color 'red', but the image evidence suggests 'blue'. Consider checking the product title."
+          }
+        ],
+        "suggestion_skip_codes": [
+          "AMBIGUOUS_SOURCE_SPANS"
+        ],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-011",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-011",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    },
+    {
+      "id": "X",
+      "name": "color_replacement_english",
+      "listing_input": {
+        "listing_id": "DEMO-LST-002",
+        "product_id": "DEMO-PROD-LST-002",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-002.jpg",
+        "seller_title": "DEMO Red Summer Dress"
+      },
+      "orchestrator_config": {},
+      "expect": {
+        "suggestions": [
+          [
+            "COLOR",
+            "REPLACEMENT"
+          ]
+        ],
+        "type": "MATCH",
+        "color": "MISMATCH",
+        "issues": [],
+        "provisional_review_state": "NEEDS_REVIEW",
+        "proposed_titles": {
+          "COLOR": "DEMO Blue Summer Dress"
+        }
+      },
+      "actual": {
+        "suggestions": [
+          {
+            "field": "COLOR",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "proposed_text": "DEMO Blue Summer Dress"
+          }
+        ],
+        "suggestion_skip_codes": [],
+        "mismatch_statuses": {
+          "PRODUCT_TYPE": "MATCH",
+          "COLOR": "MISMATCH"
+        },
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "provider_issues": [],
+        "assessment": {
+          "listing_id": "DEMO-LST-002",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-002",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.93,
+                "image_value": "dress",
+                "text_value": "dress"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "STUB-RULES-0",
+            "provider_meta": {
+              "provider_name": "mock_mismatch",
+              "mode": "STUB",
+              "is_stub": true,
+              "note": "STUB: literal string comparison, not the real M1 rules"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [],
+          "assessed_at": "2026-11-16T10:00:00Z",
+          "mode": "STUB"
+        }
+      }
+    }
+  ]
+}

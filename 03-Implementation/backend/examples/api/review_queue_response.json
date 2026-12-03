@@ -1,0 +1,164 @@
+{
+  "mode": "STUB",
+  "banner": "STUB / DEMO MODE - output is deterministic fixture data, NOT from trained or evaluated models.",
+  "queue_status": "STUB_NON_DURABLE_DEMO",
+  "note": "Demonstration view over the in-memory stub store; not the final persistent review queue.",
+  "review_policy_status": "PROPOSED",
+  "state_filter": null,
+  "total": 2,
+  "total_matching": 2,
+  "limit": 50,
+  "offset": 0,
+  "sort": "priority",
+  "has_more": false,
+  "scan_truncated": false,
+  "items": [
+    {
+      "mode": "STUB",
+      "banner": "STUB / DEMO MODE - output is deterministic fixture data, NOT from trained or evaluated models.",
+      "listing": {
+        "listing_id": "DEMO-LST-002",
+        "product_id": "DEMO-PROD-002",
+        "image_path_or_upload_ref": "upload://demo/DEMO-LST-002.jpg",
+        "seller_title": "DEMO Red Summer Dress",
+        "seller_description": null,
+        "seller_category": null
+      },
+      "assessment": {
+        "listing_id": "DEMO-LST-002",
+        "mismatch_report": {
+          "listing_id": "DEMO-LST-002",
+          "attributes": [
+            {
+              "name": "PRODUCT_TYPE",
+              "status": "MATCH",
+              "reason_code": "TYPE_MATCH",
+              "severity": "NONE",
+              "confidence": 0.93,
+              "image_value": "dress",
+              "text_value": "dress"
+            },
+            {
+              "name": "COLOR",
+              "status": "MISMATCH",
+              "reason_code": "COLOR_CONFLICT",
+              "severity": "MAJOR",
+              "confidence": 0.9,
+              "image_value": "blue",
+              "text_value": "red"
+            }
+          ],
+          "rule_version": "STUB-RULES-0",
+          "provider_meta": {
+            "provider_name": "mock_mismatch",
+            "mode": "STUB",
+            "is_stub": true,
+            "note": "STUB: literal string comparison, not the real M1 rules"
+          }
+        },
+        "overall_severity": "MAJOR",
+        "inconsistency_level": "SINGLE_ATTRIBUTE",
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [],
+        "assessed_at": "2026-11-16T10:00:00Z",
+        "mode": "STUB"
+      },
+      "suggested_fixes": [
+        {
+          "suggestion_id": "SUG-d3285651794547e71938",
+          "listing_id": "DEMO-LST-002",
+          "field": "COLOR",
+          "original_text": "DEMO Red Summer Dress",
+          "proposed_text": "DEMO Blue Summer Dress",
+          "reason_code": "COLOR_CONFLICT",
+          "template_id": "COLOR_CONFLICT_REPLACE_V1",
+          "status": "PROPOSED"
+        }
+      ],
+      "suggestion_views": [
+        {
+          "suggestion_id": "SUG-d3285651794547e71938",
+          "field": "COLOR",
+          "kind": "REPLACEMENT",
+          "template_id": "COLOR_CONFLICT_REPLACE_V1",
+          "template_version": "1",
+          "reason_code": "COLOR_CONFLICT",
+          "status": "PROPOSED",
+          "requires_seller_decision": true,
+          "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+        }
+      ],
+      "storage": {
+        "kind": "InMemoryStubRepository",
+        "durable": false
+      }
+    },
+    {
+      "mode": "STUB",
+      "banner": "STUB / DEMO MODE - output is deterministic fixture data, NOT from trained or evaluated models.",
+      "listing": {
+        "listing_id": "DEMO-FAIL-CV",
+        "product_id": "DEMO-PROD--CV",
+        "image_path_or_upload_ref": "upload://demo/DEMO-FAIL-CV.jpg",
+        "seller_title": "DEMO Blue Summer Dress (CV unavailable)",
+        "seller_description": null,
+        "seller_category": null
+      },
+      "assessment": {
+        "listing_id": "DEMO-FAIL-CV",
+        "mismatch_report": {
+          "listing_id": "DEMO-FAIL-CV",
+          "attributes": [
+            {
+              "name": "PRODUCT_TYPE",
+              "status": "UNDETERMINED",
+              "reason_code": "PROVIDER_FAILURE",
+              "severity": "UNKNOWN",
+              "confidence": null,
+              "image_value": null,
+              "text_value": null
+            },
+            {
+              "name": "COLOR",
+              "status": "UNDETERMINED",
+              "reason_code": "PROVIDER_FAILURE",
+              "severity": "UNKNOWN",
+              "confidence": null,
+              "image_value": null,
+              "text_value": null
+            }
+          ],
+          "rule_version": "STUB-FALLBACK-0",
+          "provider_meta": {
+            "provider_name": "assessment_fallback",
+            "mode": "STUB",
+            "is_stub": true,
+            "note": "Fallback report produced because a provider failed"
+          }
+        },
+        "overall_severity": "UNKNOWN",
+        "inconsistency_level": "UNDETERMINED",
+        "review_state": "NEEDS_REVIEW",
+        "evidence_flags": [
+          "COLOR_PROVIDER_FAILURE",
+          "CV_PROVIDER_FAILURE",
+          "NLP_STUB_NO_FIXTURE",
+          "PRODUCT_TYPE_PROVIDER_FAILURE"
+        ],
+        "assessed_at": "2026-11-16T10:00:00Z",
+        "mode": "STUB"
+      },
+      "suggested_fixes": [],
+      "suggestion_views": [],
+      "storage": {
+        "kind": "InMemoryStubRepository",
+        "durable": false
+      }
+    }
+  ],
+  "resolutions": {},
+  "storage": {
+    "kind": "InMemoryStubRepository",
+    "durable": false
+  }
+}

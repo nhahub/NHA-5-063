@@ -1,0 +1,63 @@
+PASS contract version present and equals app version
+PASS contract status says DRAFT (not frozen/approved)
+PASS provisional list names Q-01/Q-02 policy
+PASS changelog present
+PASS [1,2] ListingInput: loads and round-trips
+PASS [1,2] VisualEvidence: loads and round-trips
+PASS [1,2] TextClaims: loads and round-trips
+PASS [1,2] MismatchReport: loads and round-trips
+PASS [1,2] ListingAssessment: loads and round-trips
+PASS [1,2] SuggestedFix: loads and round-trips
+PASS [1,2] SellerDecision: loads and round-trips
+PASS [3] same listing_id across the seven examples
+PASS [3] scenario image_and_title_agree: one listing_id
+PASS [3] scenario color_disagreement: one listing_id
+PASS [3] scenario product_type_disagreement: one listing_id
+PASS [3] scenario missing_color_claim: one listing_id
+PASS [3] scenario low_confidence_visual_evidence: one listing_id
+PASS [3] scenario unknown_unavailable_visual_evidence: one listing_id
+PASS [3] scenario cv_provider_unavailable: one listing_id
+PASS [3] scenario nlp_provider_unavailable: one listing_id
+PASS [3] scenario invalid_provider_output: one listing_id
+PASS [3] scenario edit_seller_decision: one listing_id
+PASS [4] all confidence values within 0..1
+PASS [5] UNKNOWN/UNAVAILABLE carry null value+confidence
+PASS [5] unknown/unavailable evidence is never READY
+PASS [5] cv_provider_unavailable never READY
+PASS [5] nlp_provider_unavailable never READY
+PASS [5] invalid_provider_output never READY
+PASS [6] no MATCH finding without a text claim
+PASS [6] missing_color_claim scenario reports MISSING
+PASS [7] invalid ListingInput rejected
+PASS [7] invalid SellerDecision rejected
+PASS [7] invalid VisualEvidence rejected
+PASS [8] API response marks review policy PROPOSED
+PASS [9] api/assess_response_stub.json matches AssessResponse
+PASS [9] api/assess_response_cv_unavailable.json matches AssessResponse
+PASS [9] api/review_queue_response.json matches QueueResponse
+PASS [9] api/health_response.json matches HealthResponse
+PASS [9] api/error_422_invalid_listing.json matches ErrorResponse
+PASS [9] api/error_404_listing_not_found.json matches ErrorResponse
+PASS [9] api/error_501_decision_not_persisted.json matches ErrorResponse
+PASS [9] api/error_422_invalid_decision.json matches ErrorResponse
+PASS [9] stub responses labelled STUB
+PASS [10] no undocumented example files
+PASS [10] schemas forbid undocumented fields
+PASS [11] scenario B suggestion has template + text <=300
+PASS [11] scenario C suggestion has template + text <=300
+PASS [11] scenario L suggestion has template + text <=300
+PASS [11] scenario L suggestion has template + text <=300
+PASS [11] scenario R suggestion has template + text <=300
+PASS [11] scenario U suggestion has template + text <=300
+PASS [11] scenario V suggestion has template + text <=300
+PASS [11] scenario W suggestion has template + text <=300
+PASS [11] scenario X suggestion has template + text <=300
+PASS [11] scenarios file contains suggestion outcomes
+PASS [11] SuggestedFix example is PROPOSED
+PASS [11] SellerDecision example references the SuggestedFix example
+PASS [11] suggestion ids are content-derived
+PASS [11] API response: one view per suggested fix, same ids
+PASS [11] api/decision_request.json targets a suggestion from assess_response_stub
+PASS [11] 501 example states nothing persisted/published
+
+61/61 checks passed

@@ -1,0 +1,482 @@
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `                                                                                                                                      
+>> qa/evaluation/test_cv_type_manifest_gate.py `                                                                                                                                 
+>> qa/evaluation/test_metrics_regression.py `                                                                                                                                    
+>> qa/evaluation/test_manual_gate.py 2>&1 |                                                                                                                                      
+>> Tee-Object -FilePath ..\evidence\m6_gate_tests.txt                                                                                                                            
+..............................                                           [100%]
+30 passed in 1.99s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive -Path "$HOME\Downloads\SmartListing_M6_Manual_Adapter.zip" -DestinationPath ".\m6_engine_temp\qa\evaluation" -Force
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\m6_engine_temp\qa\evaluation\manual_evaluate.py
+Candidate category: 57
+Candidate color: 36
+Candidate full listing: 36
+Cross-split exact duplicate groups (global): 334
+PREPARATION ONLY - no model metrics
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `
+>> qa/evaluation/test_cv_type_manifest_gate.py `
+>> qa/evaluation/test_metrics_regression.py `
+>> qa/evaluation/test_manual_gate.py `
+>> qa/evaluation/test_manual_evaluate.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_final_evaluation_tests.txt
+.......................................                                  [100%]
+39 passed in 0.67s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $items = @(
+>>     ".\m6_engine_temp\qa",
+>>     ".\evaluation",
+>>     ".\evidence",
+>>     ".\manual_visual_review.csv",
+>>     ".\candidate_evaluation_subset.csv",
+>>     ".\held_cases.csv",
+>>     ".\mapping_discrepancies.csv",
+>>     ".\normalization_changes.csv",                                                                                                                                            
+>>     ".\test_duplicate_flags.csv",                                                                                                                                             
+>>     ".\reproduce_image_audit.py",                                                                                                                                             
+>>     ".\README.md",                                                                                                                                                            
+>>     ".\audit.json",                                                                                                                                                           
+>>     ".\visual_sheet_*.jpg"                                                                                                                                                    
+>> )                                                                                                                                                                             
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review>                                                                                          
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Compress-Archive -Path $items `                                                          
+>> -DestinationPath "$HOME\Downloads\SmartListing_M2_M6_Day6_Prepared.zip" `                                                                                                     
+>> -Force                                                                                                                                                                        
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive `                                                                         
+>> -Path "$HOME\Downloads\SmartListing_M2_M6_Clean_Dataset_Handoff.zip" `                                                                                                        
+>> -DestinationPath ".\clean_handoff" -Force                                                                                                                                     
+Expand-Archive : The path 'C:\Users\PCCV\Downloads\SmartListing_M2_M6_Clean_Dataset_Handoff.zip' either does not exist or is not a valid file system path.                       
+At line:1 char:1
++ Expand-Archive `
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\PCCV\D...set_Handoff.zip:String) [Expand-Archive], InvalidOperationException
+    + FullyQualifiedErrorId : ArchiveCmdletPathNotFound,Expand-Archive
+ 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $zip = Get-ChildItem "$HOME\Downloads" -Filter "SmartListing_M2_M6_Clean_Dataset_Handoff*.zip" |                                                                                                                                                                          
+>> Sort-Object LastWriteTime -Descending |                                                                                                                                       
+>> Select-Object -First 1                                                                                                                                                        
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review>                                                                                          
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> if ($zip) {                                                                              
+>>     Expand-Archive -Path $zip.FullName -DestinationPath ".\clean_handoff" -Force
+>>     Copy-Item .\clean_handoff\prepare_clean_splits.py .
+>>     python prepare_clean_splits.py --input . --output clean_dataset --images
+>> } else {
+>>     Write-Host "ZIP NOT FOUND"
+>> }
+{
+  "policy": "quarantine all cross-split exact byte duplicate groups, no reassignment",
+  "splits": {
+    "train": {
+      "before": 31093,
+      "removed": 350,
+      "after": 30743,
+      "classes_before": {
+        "apparel": 14952,
+        "footwear": 6484,
+        "accessories": 7904,
+        "personal care": 1659,
+        "other": 94
+      },
+      "classes_after": {
+        "apparel": 14620,
+        "footwear": 6484,
+        "accessories": 7889,
+        "personal care": 1656,
+        "other": 94
+      }
+    },
+    "val": {
+      "before": 6663,
+      "removed": 196,
+      "after": 6467,
+      "classes_before": {
+        "accessories": 1669,
+        "personal care": 345,
+        "apparel": 3254,
+        "footwear": 1375,
+        "other": 20
+      },
+      "classes_after": {
+        "accessories": 1663,
+        "personal care": 344,
+        "apparel": 3066,
+        "footwear": 1374,
+        "other": 20
+      }
+    },
+    "test": {
+      "before": 6663,
+      "removed": 203,
+      "after": 6460,
+      "classes_before": {
+        "apparel": 3186,
+        "accessories": 1701,
+        "footwear": 1360,
+        "personal care": 399,
+        "other": 17
+      },
+      "classes_after": {
+        "apparel": 2995,
+        "accessories": 1693,
+        "footwear": 1359,
+        "personal care": 397,
+        "other": 16
+      }
+    }
+  },
+  "original_cross_split_groups": 334,
+  "remaining_cross_split_groups": 0,
+  "quarantined_rows": 749,
+  "manual_ids_quarantined": [],
+  "images_written": true,
+  "requires_retraining_and_validation_recalibration": true,
+  "near_duplicate_audit_performed": false
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Mapping Conflicts:"
+Mapping Conflicts:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Import-Csv mapping_discrepancies.csv |
+>> Format-Table -AutoSize
+
+split product_id articleType               subCategory     masterCategory original_master_5 original_group         mapping_candidates resolution                                
+----- ---------- -----------               -----------     -------------- ----------------- --------------         ------------------ ----------                                
+val   57699      Face Scrub and Exfoliator Skin            Personal Care  personal care     skin                   []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+val   43285      Backpacks                 Free Gifts      Free Items     other             other - other          []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+val   40826      Cushion Covers            Home Furnishing Home           other             other - other          []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+test  44016      Body Wash and Scrub       Bath and Body   Personal Care  personal care     personal care - other  []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+test  12529      Flip Flops                Sandal          Footwear       footwear          sandals and flip flops []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+test  37701      Backpacks                 Free Gifts      Free Items     other             other - other          []                 PENDING_SOURCE_OWNER; DO NOT CHANGE FRO...
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Clean Dataset Files:"
+Clean Dataset Files:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Get-ChildItem .\clean_dataset -Recurse -Filter *.csv |
+>> Select-Object Name, DirectoryName
+
+Name                     DirectoryName                                                                            
+----                     -------------                                                                            
+clean_image_manifest.csv C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset
+quarantine.csv           C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset
+test.csv                 C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset
+train.csv                C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset
+val.csv                  C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\clean_dataset
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Original Data Files:"
+Original Data Files:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Get-ChildItem *.zip -Name
+processed-20261128T125417Z-1-001.zip
+test.zip
+train.zip
+val.zip
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import zipfile
+>> from pathlib import Path
+>> import pandas as pd
+>> 
+>> for path in Path(".").glob("processed*.zip"):
+>>     with zipfile.ZipFile(path) as z:
+>>         for name in z.namelist():
+>>             if not name.lower().endswith(".csv"):
+>>                 continue
+>> 
+>>             df = pd.read_csv(z.open(name))
+>> 
+>>             print("\nFILE:", name)
+>>             print("ROWS:", len(df))
+>>             print("COLUMNS:", df.columns.tolist())
+>> 
+>>             for col in df.columns:
+>>                 if any(word in col.lower() for word in [
+>>                     "origin", "synthetic", "source",
+>>                     "split", "language", "mismatch"
+>>                 ]):
+>>                     print("\n", col)
+>>                     print(df[col].value_counts(
+>>                         dropna=False
+>>                     ).head(20).to_string())
+>> '@ | python -
+
+FILE: processed/val.csv
+ROWS: 6663
+COLUMNS: ['id', 'gender', 'masterCategory', 'subCategory', 'articleType', 'baseColour', 'season', 'usage', 'productDisplayName', 'image_path', 'name_clean', 'colour_family', 'master_5', 'canonical_group']
+
+FILE: processed/test.csv
+ROWS: 6663
+COLUMNS: ['id', 'gender', 'masterCategory', 'subCategory', 'articleType', 'baseColour', 'season', 'usage', 'productDisplayName', 'image_path', 'name_clean', 'colour_family', 'master_5', 'canonical_group']
+
+FILE: processed/Synthetic Match.csv
+ROWS: 9765
+COLUMNS: ['fixture_id', 'source_product_id', 'split', 'fixture_type', 'fixture_scope', 'case_id', 'generation_method', 'mismatch_type', 'mismatch_reason', 'modified_attributes', 'category_modified', 'color_modified', 'orig_master_5', 'gen_master_5', 'orig_canonical_group', 'gen_canonical_group', 'orig_baseColour', 'gen_baseColour', 'orig_colour_family', 'gen_colour_family', 'source_image_ref', 'random_seed', 'is_synthetic', 'data_origin', 'label_source']
+
+ source_product_id
+source_product_id
+14031    5
+52525    4
+14563    4
+30320    3
+7592     3
+54574    3
+4223     3
+41231    3
+46293    3
+2123     3
+43064    3
+43370    3
+41408    3
+38845    3
+38044    3
+28977    3
+6587     3
+34073    3
+48474    3
+28058    3
+
+ split
+split
+train    6839
+val      1464
+test     1462
+
+ mismatch_type
+mismatch_type
+NaN                                        3554
+color_claim_wrong                          1776
+category_cross_master                      1579
+category_same_master                       1080
+color_family_wrong                          888
+category_cross_master+color_claim_wrong     660
+category_same_master+color_claim_wrong      228
+
+ mismatch_reason
+mismatch_reason
+NaN                                                                                                         3554
+claimed category 'apparel / apparel set' but the source product is 'apparel / topwear'                        69
+claimed category 'apparel / loungewear and nightwear' but the source product is 'apparel / topwear'           67
+claimed category 'apparel / innerwear' but the source product is 'apparel / topwear'                          63
+claimed category 'apparel / dress' but the source product is 'apparel / topwear'                              62
+claimed category 'apparel / saree' but the source product is 'apparel / topwear'                              59
+claimed category 'footwear / heels' but the source product is 'footwear / closed shoes'                       59
+claimed category 'apparel / bottomwear' but the source product is 'apparel / topwear'                         57
+claimed category 'footwear / sandals and flip flops' but the source product is 'footwear / closed shoes'      54
+claimed category 'accessories / cufflinks' but the source product is 'apparel / topwear'                      39
+color 'Black' was assigned to color family 'gold' but its canonical family is 'black'                         36
+claimed category 'accessories / accessories' but the source product is 'apparel / topwear'                    33
+claimed category 'accessories / bags' but the source product is 'apparel / topwear'                           33
+claimed category 'accessories / jewellery' but the source product is 'apparel / topwear'                      31
+claimed category 'personal care / nails' but the source product is 'apparel / topwear'                        29
+claimed category 'accessories / eyewear' but the source product is 'apparel / topwear'                        29
+claimed category 'other / free gifts' but the source product is 'apparel / topwear'                           28
+claimed category 'footwear / closed shoes' but the source product is 'footwear / sandals and flip flops'      27
+claimed category 'personal care / skin care' but the source product is 'apparel / topwear'                    26
+claimed category 'footwear / sandals and flip flops' but the source product is 'apparel / topwear'            26
+
+ source_image_ref
+source_image_ref
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/14031.jpg    5
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/52525.jpg    4
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/val/14563.jpg      4
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/30320.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/7592.jpg     3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/54574.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/4223.jpg     3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/41231.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/46293.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/2123.jpg     3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/43064.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/43370.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/41408.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/train/38845.jpg    3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/val/38044.jpg      3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/val/28977.jpg      3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/val/6587.jpg       3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/test/34073.jpg     3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/test/48474.jpg     3
+/content/drive/MyDrive/Colab Notebooks/depi/Final Project/data/raw/images_split/test/28058.jpg     3
+
+ is_synthetic
+is_synthetic
+True    9765
+
+ data_origin
+data_origin
+synthetic_rule_based    9765
+
+ label_source                                                                                                                                                                    
+label_source                                                                                                                                                                     
+auto_generated_by_rule    9765                                                                                                                                                   
+                                                                                                                                                                                 
+FILE: processed/train.csv                                                                                                                                                        
+ROWS: 31093
+COLUMNS: ['id', 'gender', 'masterCategory', 'subCategory', 'articleType', 'baseColour', 'season', 'usage', 'productDisplayName', 'image_path', 'name_clean', 'colour_family', 'master_5', 'canonical_group']
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive `
+>> -Path "$HOME\Downloads\SmartListing_Synthetic_Scope_Audit.zip" `
+>> -DestinationPath ".\synthetic_audit" -Force
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\synthetic_audit\audit_synthetic.py `
+>> --archive ".\processed-20261128T125417Z-1-001.zip" `
+>> --quarantine ".\clean_dataset\quarantine.csv" `
+>> --output ".\synthetic_verified"
+{
+  "original_fixtures": 9765,
+  "source_id_or_split_errors": 0,
+  "source_label_disagreements": 0,
+  "duplicate_fixture_ids": 0,
+  "quarantined_fixtures": 157,
+  "retained_fixtures": 9608,
+  "retained_by_split": {
+    "train": 6770,
+    "test": 1422,
+    "val": 1416
+  },
+  "original_scoped_verdicts": {
+    "MISMATCH": 5131,
+    "MATCH": 4634
+  },
+  "retained_scoped_verdicts": {
+    "MISMATCH": 5045,
+    "MATCH": 4563
+  },
+  "original_fixture_type_disagreements": 1080,
+  "mapping_inconsistency_fixtures_retained": 878,
+  "real_model_metrics": null
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import zipfile
+>> import io
+>> import csv
+>> from pathlib import Path
+>> from PIL import Image
+>> 
+>> manifest = Path("clean_dataset/clean_image_manifest.csv")
+>> 
+>> with manifest.open(encoding="utf-8-sig") as f:
+>>     rows = list(csv.DictReader(f))
+>> 
+>> groups = {}
+>> 
+>> for split in ["train", "val", "test"]:
+>>     print("Scanning:", split, flush=True)
+>> 
+>>     with zipfile.ZipFile(split + ".zip") as z:
+>>         for row in rows:
+>>             if row["split"] != split:
+>>                 continue
+>> 
+>>             with Image.open(io.BytesIO(
+>>                 z.read(row["archive_member"])
+>>             )) as img:
+>>                 pixels = list(
+>>                     img.convert("L").resize(
+>>                         (9, 8), Image.Resampling.LANCZOS
+>>                     ).getdata()
+>>                 )
+>> 
+>>             bits = "".join(
+>>                 "1" if pixels[y*9+x] > pixels[y*9+x+1]
+>>                 else "0"
+>>                 for y in range(8)
+>>                 for x in range(8)
+>>             )
+>> 
+>>             groups.setdefault(bits, []).append({
+>>                 "split": split,
+>>                 "product_id": row["product_id"]
+>>             })
+>> 
+>> result = []
+>> 
+>> for fingerprint, members in groups.items():
+>>     if len({r["split"] for r in members}) > 1:
+>>         for row in members:
+>>             result.append({
+>>                 "dhash": fingerprint,
+>>                 **row
+>>             })
+>> 
+>> output = Path("evidence/near_duplicate_candidates.csv")
+>> 
+>> with output.open("w", encoding="utf-8", newline="") as f:
+>>     writer = csv.DictWriter(
+>>         f, fieldnames=["dhash", "split", "product_id"]
+>>     )
+>>     writer.writeheader()
+>>     writer.writerows(result)
+>> 
+>> print("Images scanned:", len(rows))
+>> print("Cross-split dHash groups:",
+>>       len({r["dhash"] for r in result}))
+>> print("Flagged images:", len(result))
+>> print("Evidence saved:", output)
+>> '@ | python -
+Scanning: train
+<stdin>:28: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+Scanning: val
+Scanning: test
+Images scanned: 43670
+Cross-split dHash groups: 614
+Flagged images: 2201
+Evidence saved: evidence\near_duplicate_candidates.csv
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Copy-Item "$HOME\Downloads\refine_near_duplicates.py" .
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python refine_near_duplicates.py
+C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\refine_near_duplicates.py:17: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  g=list(im.convert('L').resize((9,8),Image.Resampling.LANCZOS).getdata());dh=''.join('1' if g[y*9+x]>g[y*9+x+1] else '0' for y in range(8) for x in range(8))
+{
+  "scanned": 43670,
+  "dhash_groups": 614,
+  "dhash_flagged": 2201,
+  "decoded_pixel_groups": 0,
+  "decoded_pixel_flagged": 0,
+  "decoded_pixel_flagged_by_split": {},
+  "manual_flagged": [
+    {
+      "manual_case_id": "MAN-000005",
+      "source_product_id": "56614",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000025",
+      "source_product_id": "44386",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000031",
+      "source_product_id": "41215",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000035",
+      "source_product_id": "56165",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000047",
+      "source_product_id": "57652",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000048",
+      "source_product_id": "55896",
+      "decoded_pixel_duplicate": false
+    },
+    {
+      "manual_case_id": "MAN-000058",
+      "source_product_id": "55951",
+      "decoded_pixel_duplicate": false
+    }
+  ],
+  "policy": "Report only; identical decoded RGB pixels are confirmed image duplicates; dHash alone is a candidate, not confirmation. No changes to data. No nonzero Hamming distance search."
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 

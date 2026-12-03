@@ -1,0 +1,240 @@
+{
+  "provenance": "actual HTTP smoke, synthetic MockCV; not model metrics",
+  "request": {
+    "listing_id": "DEMO-LST-001",
+    "product_id": "SYNTHETIC-DEMO-LST-001",
+    "image_path_or_upload_ref": "upload://bafd75980f8b420a7d3aece4951849a0eb9e6efbfc9cb3429c5503a42a3b3477.png",
+    "seller_title": "Blue shirt",
+    "seller_description": null,
+    "seller_category": null
+  },
+  "response": {
+    "mode": "STUB",
+    "banner": "MIXED PROVIDERS - at least one provider is STUB; not real multimodal inference.",
+    "contract_version": "1.0.0-draft",
+    "review_policy_status": "PROPOSED",
+    "listing_id": "DEMO-LST-001",
+    "evidence_flags": [
+      "IMAGE_DETAIL_TYPE_DRESS",
+      "NLP_DETAIL_TYPE_SHIRT"
+    ],
+    "execution": {
+      "request_id": "d1bb6916d0ec4d16",
+      "contract_version": "1.0.0-draft",
+      "mode": "STUB",
+      "duration_ms": 6.577,
+      "steps": [
+        {
+          "name": "validate_input",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "cv",
+          "status": "OK",
+          "duration_ms": 0.576,
+          "error_code": null
+        },
+        {
+          "name": "nlp",
+          "status": "OK",
+          "duration_ms": 5.238,
+          "error_code": null
+        },
+        {
+          "name": "mismatch",
+          "status": "OK",
+          "duration_ms": 0.463,
+          "error_code": null
+        },
+        {
+          "name": "policy",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "suggestions",
+          "status": "OK",
+          "duration_ms": 0.016,
+          "error_code": null
+        }
+      ]
+    },
+    "provider_status": {
+      "cv": {
+        "status": "OK",
+        "mode": "STUB",
+        "is_stub": true,
+        "error_code": null
+      },
+      "nlp": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      },
+      "mismatch": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      }
+    },
+    "policy": {
+      "policy_id": "INTERIM-PROPOSED-0",
+      "policy_status": "PROPOSED",
+      "rules_applied": []
+    },
+    "visual_evidence": {
+      "listing_id": "DEMO-LST-001",
+      "predicted_type": "apparel",
+      "predicted_color": "blue",
+      "type_state": "PREDICTED",
+      "color_state": "PREDICTED",
+      "type_confidence": 0.91,
+      "color_confidence": 0.88,
+      "clip_type": null,
+      "image_flags": [
+        "DETAIL_TYPE_DRESS"
+      ],
+      "model_version": "STUB-CV-0",
+      "provider_meta": {
+        "provider_name": "mock_cv",
+        "mode": "STUB",
+        "is_stub": true,
+        "note": "STUB: deterministic fixture, not a trained CV model"
+      }
+    },
+    "text_claims": {
+      "listing_id": "DEMO-LST-001",
+      "claimed_type": "apparel",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHIRT"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Deterministic bilingual title lexicon and regex; not a trained NLP model"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "DEMO-LST-001",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MATCH",
+          "reason_code": "TYPE_MATCH",
+          "severity": "NONE",
+          "confidence": 0.91,
+          "image_value": "apparel",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MATCH",
+          "reason_code": "COLOR_MATCH",
+          "severity": "NONE",
+          "confidence": 0.88,
+          "image_value": "blue",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "assessment": {
+      "listing_id": "DEMO-LST-001",
+      "mismatch_report": {
+        "listing_id": "DEMO-LST-001",
+        "attributes": [
+          {
+            "name": "PRODUCT_TYPE",
+            "status": "MATCH",
+            "reason_code": "TYPE_MATCH",
+            "severity": "NONE",
+            "confidence": 0.91,
+            "image_value": "apparel",
+            "text_value": "apparel"
+          },
+          {
+            "name": "COLOR",
+            "status": "MATCH",
+            "reason_code": "COLOR_MATCH",
+            "severity": "NONE",
+            "confidence": 0.88,
+            "image_value": "blue",
+            "text_value": "blue"
+          }
+        ],
+        "rule_version": "day6-cc89b9419c8d",
+        "provider_meta": {
+          "provider_name": "real_mismatch",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+        }
+      },
+      "overall_severity": "NONE",
+      "inconsistency_level": "NONE",
+      "review_state": "READY",
+      "evidence_flags": [
+        "IMAGE_DETAIL_TYPE_DRESS",
+        "NLP_DETAIL_TYPE_SHIRT"
+      ],
+      "assessed_at": "2026-11-28T23:34:32.325356Z",
+      "mode": "STUB"
+    },
+    "suggested_fixes": [],
+    "provider_issues": [],
+    "suggestion_views": [],
+    "suggestion_skipped": [],
+    "suggestion_issues": [],
+    "suggestion_policy": {
+      "config_id": "SUGGEST-INTERIM-0",
+      "status": "PROPOSED",
+      "min_confidence": 0.7,
+      "allow_type_replacement": false,
+      "suggest_missing_attribute": false,
+      "blocking_image_flags": [
+        "BLUR",
+        "BLURRY",
+        "IMAGE_BLUR",
+        "IMAGE_BLURRY",
+        "IMAGE_LOW_BRIGHTNESS",
+        "IMAGE_LOW_RESOLUTION",
+        "LOW_BRIGHTNESS",
+        "LOW_RESOLUTION"
+      ]
+    },
+    "storage": {
+      "kind": "SqliteRepository",
+      "durable": true
+    }
+  }
+}

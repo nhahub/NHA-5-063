@@ -1,0 +1,41 @@
+{
+  "scope": "Low-confidence CNN candidates on historical validation; image-only; no test data used.",
+  "weights": {
+    "accessories": 0.3,
+    "apparel": 0.4,
+    "footwear": 0.2,
+    "personal care": 0.5,
+    "other": 0.0
+  },
+  "selection": {
+    "n": 1266,
+    "cnn": {
+      "correct": 599,
+      "accuracy": 0.4731437598736177
+    },
+    "clip": {
+      "correct": 552,
+      "accuracy": 0.43601895734597157
+    },
+    "fusion": {
+      "correct": 659,
+      "accuracy": 0.5205371248025277
+    }
+  },
+  "comparison": {
+    "n": 1249,
+    "cnn": {
+      "correct": 625,
+      "accuracy": 0.500400320256205
+    },
+    "clip": {
+      "correct": 555,
+      "accuracy": 0.44435548438751
+    },
+    "fusion": {
+      "correct": 663,
+      "accuracy": 0.5308246597277823
+    }
+  },
+  "limitations": "Not independent validation: CNN calibration previously used full validation. No live quality gates or TTA comparison; no comparison to existing majority vote. Fused scores not calibrated. No change to confirmed findings or mismatch policy."
+}

@@ -1,0 +1,14 @@
+USER-SUPPLIED WINDOWS STARTUP LOG: checkpoint 665, not current candidate.
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> $env:PYTHONIOENCODING = "utf-8"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> $env:SMARTLISTING_PROVIDER_MODE = "REAL_NLP"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> $env:SMARTLISTING_STORAGE_MODE = "SQLITE"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> $env:SMARTLISTING_SQLITE_PATH = "data/checkpoint-demo.db"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_PreCV_Checkpoint_665\smartlisting-copilot\backend> python -m uvicorn app.main:app --port 8000
+INFO:     Started server process [55916]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52827 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52827 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56645 - "GET /docs?utm_source=chatgpt.com HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56645 - "GET /openapi.json HTTP/1.1" 200 OK

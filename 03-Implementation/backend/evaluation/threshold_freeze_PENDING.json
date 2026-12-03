@@ -1,0 +1,10 @@
+{
+  "status": "PENDING",
+  "validation_only": false,
+  "thresholds": {},
+  "approved_by": "",
+  "model_version": "",
+  "ground_truth_sha256": "262d00aea313f95d3812e8e72326209fb6bde3d2858900a6c0dccff41135584f",
+  "image_manifest_sha256": "ee63111fbd0a5b5bf81571a31c487454e0a81b4cf63c8e6081dd69a08d1d408a",
+  "cv_manifest_sha256": "d7a59f52c1ebe1605a816a321dfab0ad18b4307b5f2ddde1f2db82dc8fd93821"
+}

@@ -1,0 +1,13 @@
+{"contract_version": "1.0.0-draft", "duration_ms": 43.307, "error_codes": [], "event": "assessment_completed", "listing_id": "real-1626", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "9e96d560eaa9414c", "review_state": "HIGH_PRIORITY", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE", "REPLACEMENT_POLICY_DISABLED"]}
+{"contract_version": "1.0.0-draft", "duration_ms": 13.502, "error_codes": [], "event": "assessment_completed", "listing_id": "real-21954", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "640cef27ad5641b7", "review_state": "HIGH_PRIORITY", "suggestion_count": 2, "suggestion_issue_codes": [], "suggestion_skip_codes": ["REPLACEMENT_POLICY_DISABLED"]}
+{"contract_version": "1.0.0-draft", "duration_ms": 12.675, "error_codes": [], "event": "assessment_completed", "listing_id": "real-3821", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "bdee4c3e5eed49cc", "review_state": "HIGH_PRIORITY", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE", "REPLACEMENT_POLICY_DISABLED"]}
+{"contract_version": "1.0.0-draft", "duration_ms": 12.929, "error_codes": [], "event": "assessment_completed", "listing_id": "real-44016", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "88e3f907c7374c57", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["FINDING_NOT_ACTIONABLE"]}
+{"contract_version": "1.0.0-draft", "duration_ms": 13.728, "error_codes": [], "event": "assessment_completed", "listing_id": "real-50613", "mode": "REAL", "policy_id": "INTERIM-PROPOSED-0", "policy_status": "PROPOSED", "provider_status": {"cv": "OK", "mismatch": "OK", "nlp": "OK"}, "request_id": "e3ef0103fabc404d", "review_state": "NEEDS_REVIEW", "suggestion_count": 1, "suggestion_issue_codes": [], "suggestion_skip_codes": ["NO_DISPLAY_VOCABULARY"]}
+{"contract_version": "1.0.0-draft", "error_code": "INVALID_LISTING_INPUT", "event": "request_error", "request_id": "953057637bfe487c", "status": 422}
+1626 other None HIGH_PRIORITY
+21954 accessories black HIGH_PRIORITY
+3821 footwear None HIGH_PRIORITY
+44016 personal care black NEEDS_REVIEW
+50613 apparel grey_silver NEEDS_REVIEW
+.
+1 passed in 3.90s

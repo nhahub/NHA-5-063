@@ -1,0 +1,13 @@
+﻿draft_id,seller_title,language,purpose,source_product_id,candidate_author,admission_status,human_review
+AR-DRAFT-01,قميص سماوي,ar,simple type/color,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+AR-DRAFT-02,حقيبة ظهر خضراء,ar,Arabic inflection review,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+AR-DRAFT-03,فستان كحلي,ar,color synonym,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+AR-DRAFT-04,ساعة فضية,ar,color synonym,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+AR-DRAFT-05,حذاء بني,ar,footwear,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+AR-DRAFT-06,مزيل العرق أبيض,ar,personal care,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+EN-DRAFT-01,Lavender jacket,en,color synonym,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+EN-DRAFT-02,Beige backpack,en,accessory,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+EN-DRAFT-03,Black sneakers,en,footwear,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+EN-DRAFT-04,White football,en,other,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+MIX-DRAFT-01,شنطة Purple,mixed,mixed script,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING
+MIX-DRAFT-02,Navy قميص,mixed,mixed script,,AI_DRAFT_FOR_M1_OWNER_REVIEW,NOT_ADMITTED,PENDING

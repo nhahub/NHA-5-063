@@ -1,0 +1,9 @@
+{
+  "mapping/target_labels.csv": true,
+  "mapping/master_category_mapping.csv": true,
+  "mapping/rare_groups.csv": true,
+  "mapping/colour_mapping.csv": true,
+  "mapping/subcategory_to_group.csv": true,
+  "mapping/article_to_group.csv": true,
+  "mapping/category_mapping.csv": true
+}

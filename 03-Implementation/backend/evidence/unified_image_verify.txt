@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "splits": {
+    "train": 30743,
+    "val": 6467,
+    "test": 6460
+  },
+  "total": 43670,
+  "cross_split_exact_sha256_groups": 0
+}

@@ -1,0 +1,42 @@
+...................................................................F..F. [ 10%]
+........................................................................ [ 21%]
+........................................................................ [ 32%]
+........................................................................ [ 43%]
+........................................................................ [ 54%]
+........................................................................ [ 64%]
+........................................................................ [ 75%]
+........................................................................ [ 86%]
+........................................................................ [ 97%]
+.................                                                        [100%]
+=================================== FAILURES ===================================
+__________________ test_examples_are_stable_and_deterministic __________________
+
+    def test_examples_are_stable_and_deterministic():
+        r = subprocess.run([sys.executable, "scripts/generate_examples.py", "--check"], cwd=ROOT, capture_output=True, text=True)
+>       assert r.returncode == 0, r.stdout + r.stderr
+E       AssertionError: DRIFT: api/assess_response_stub.json
+E         DRIFT: api/assess_response_cv_unavailable.json
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/opt/pyvenv/bin/python', 'scripts/generate_examples.py', '--check'], returncode=1, stdout='DRIFT: api/assess_response_stub.json\nDRIFT: api/assess_response_cv_unavailable.json\n', stderr='').returncode
+
+tests/test_contract_examples.py:66: AssertionError
+_____________________ test_check_mode_never_rewrites_files _____________________
+
+    def test_check_mode_never_rewrites_files():
+        before = _digest()
+        r = subprocess.run([sys.executable, "scripts/generate_examples.py", "--check"], cwd=ROOT, capture_output=True, text=True)
+>       assert r.returncode == 0 and _digest() == before
+E       AssertionError: assert (1 == 0)
+E        +  where 1 = CompletedProcess(args=['/opt/pyvenv/bin/python', 'scripts/generate_examples.py', '--check'], returncode=1, stdout='DRIFT: api/assess_response_stub.json\nDRIFT: api/assess_response_cv_unavailable.json\n', stderr='').returncode
+
+tests/test_contract_validation_script.py:22: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_contract_examples.py::test_examples_are_stable_and_deterministic - AssertionError: DRIFT: api/assess_response_stub.json
+  DRIFT: api/assess_response_cv_unavailable.json
+  
+assert 1 == 0
+ +  where 1 = CompletedProcess(args=['/opt/pyvenv/bin/python', 'scripts/generate_examples.py', '--check'], returncode=1, stdout='DRIFT: api/assess_response_stub.json\nDRIFT: api/assess_response_cv_unavailable.json\n', stderr='').returncode
+FAILED tests/test_contract_validation_script.py::test_check_mode_never_rewrites_files - AssertionError: assert (1 == 0)
+ +  where 1 = CompletedProcess(args=['/opt/pyvenv/bin/python', 'scripts/generate_examples.py', '--check'], returncode=1, stdout='DRIFT: api/assess_response_stub.json\nDRIFT: api/assess_response_cv_unavailable.json\n', stderr='').returncode
+2 failed, 663 passed in 16.07s

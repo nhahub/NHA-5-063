@@ -1,0 +1,367 @@
+{
+  "status": "PASS",
+  "purpose": "single operator-supplied real CV integration smoke; not accuracy metrics",
+  "health": {
+    "status": "ok",
+    "service": "smartlisting-copilot-backend",
+    "contract_version": "1.0.0-draft",
+    "contract_status": "DRAFT (not frozen / not approved)",
+    "mode": "REAL",
+    "banner": "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "providers": {
+      "cv": {
+        "name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      },
+      "nlp": {
+        "name": "real_nlp_catalog",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      },
+      "mismatch": {
+        "name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "available": true
+      }
+    },
+    "storage": {
+      "kind": "SqliteRepository",
+      "durable": true
+    },
+    "application_status": "ok",
+    "provider_readiness": {
+      "cv": "REAL_REGISTERED_NOT_PROBED",
+      "nlp": "REAL_REGISTERED_NOT_PROBED",
+      "mismatch": "REAL_REGISTERED_NOT_PROBED"
+    },
+    "real_integrations": {
+      "cv": "REGISTERED_NOT_VERIFIED",
+      "nlp": "REGISTERED_NOT_VERIFIED",
+      "mismatch": "REGISTERED_NOT_VERIFIED",
+      "database": "CONNECTED"
+    },
+    "checks_performed": [
+      "application process responding",
+      "providers registered",
+      "provider modes read from metadata",
+      "database SELECT 1 connectivity"
+    ],
+    "not_checked": [
+      "model weights / inference",
+      "image storage"
+    ]
+  },
+  "upload": {
+    "image_path_or_upload_ref": "upload://446ecdb1a67673e7517ac9dc574e1f06e0c83b09f1aff7c60df0ba8e96b7b64d.jpg",
+    "sha256": "446ecdb1a67673e7517ac9dc574e1f06e0c83b09f1aff7c60df0ba8e96b7b64d",
+    "format": "JPEG",
+    "width": 60,
+    "height": 80,
+    "mean_luminance": 206.012,
+    "edge_variance": 4225.539,
+    "image_flags": [],
+    "quality_threshold_status": "NOT_APPROVED"
+  },
+  "assessment": {
+    "mode": "REAL",
+    "banner": "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "contract_version": "1.0.0-draft",
+    "review_policy_status": "PROPOSED",
+    "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+    "evidence_flags": [
+      "NLP_DETAIL_TYPE_SHIRT"
+    ],
+    "execution": {
+      "request_id": "c2a0c9e144bb41ae",
+      "contract_version": "1.0.0-draft",
+      "mode": "REAL",
+      "duration_ms": 94.632,
+      "steps": [
+        {
+          "name": "validate_input",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "cv",
+          "status": "OK",
+          "duration_ms": 85.905,
+          "error_code": null
+        },
+        {
+          "name": "nlp",
+          "status": "OK",
+          "duration_ms": 31.124,
+          "error_code": null
+        },
+        {
+          "name": "mismatch",
+          "status": "OK",
+          "duration_ms": 2.215,
+          "error_code": null
+        },
+        {
+          "name": "policy",
+          "status": "OK",
+          "duration_ms": 0.0,
+          "error_code": null
+        },
+        {
+          "name": "suggestions",
+          "status": "OK",
+          "duration_ms": 0.742,
+          "error_code": null
+        }
+      ]
+    },
+    "provider_status": {
+      "cv": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      },
+      "nlp": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      },
+      "mismatch": {
+        "status": "OK",
+        "mode": "REAL",
+        "is_stub": false,
+        "error_code": null
+      }
+    },
+    "policy": {
+      "policy_id": "INTERIM-PROPOSED-0",
+      "policy_status": "PROPOSED",
+      "rules_applied": [
+        {
+          "rule_id": "INV-MISMATCH-NEVER-READY",
+          "category": "APPROVED_INVARIANT",
+          "effect": "review required"
+        },
+        {
+          "rule_id": "PROV-CRITICAL-OUTRANKS",
+          "category": "PROVISIONAL",
+          "effect": "-> HIGH_PRIORITY"
+        },
+        {
+          "rule_id": "Q-01-SINGLE-MAJOR",
+          "category": "UNRESOLVED",
+          "effect": "-> NEEDS_REVIEW (temporary default)"
+        },
+        {
+          "rule_id": "Q-02-MIXED-SEVERITY",
+          "category": "UNRESOLVED",
+          "effect": "rule MAX_SEVERITY (temporary default)"
+        }
+      ]
+    },
+    "visual_evidence": {
+      "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+      "predicted_type": "accessories",
+      "predicted_color": "black",
+      "type_state": "PREDICTED",
+      "color_state": "PREDICTED",
+      "type_confidence": 0.9981,
+      "color_confidence": 0.7597,
+      "clip_type": null,
+      "image_flags": [],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds"
+      }
+    },
+    "text_claims": {
+      "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+      "claimed_type": "apparel",
+      "claimed_color": "blue",
+      "source_spans": [
+        {
+          "attribute": "PRODUCT_TYPE",
+          "text": "shirt",
+          "start": 5,
+          "end": 10,
+          "source_field": "title"
+        },
+        {
+          "attribute": "COLOR",
+          "text": "Blue",
+          "start": 0,
+          "end": 4,
+          "source_field": "title"
+        }
+      ],
+      "language_tag": "en",
+      "extraction_flags": [
+        "DETAIL_TYPE_SHIRT"
+      ],
+      "provider_meta": {
+        "provider_name": "real_nlp_catalog",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic bilingual title parser plus M2 exact canonical-group lexicon; no image inference"
+      }
+    },
+    "mismatch_report": {
+      "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+      "attributes": [
+        {
+          "name": "PRODUCT_TYPE",
+          "status": "MISMATCH",
+          "reason_code": "TYPE_CONFLICT",
+          "severity": "CRITICAL",
+          "confidence": 0.9981,
+          "image_value": "accessories",
+          "text_value": "apparel"
+        },
+        {
+          "name": "COLOR",
+          "status": "MISMATCH",
+          "reason_code": "COLOR_CONFLICT",
+          "severity": "MAJOR",
+          "confidence": 0.7597,
+          "image_value": "black",
+          "text_value": "blue"
+        }
+      ],
+      "rule_version": "day6-cc89b9419c8d-c2c4cbd96b",
+      "provider_meta": {
+        "provider_name": "real_mismatch",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+      }
+    },
+    "assessment": {
+      "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+      "mismatch_report": {
+        "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+        "attributes": [
+          {
+            "name": "PRODUCT_TYPE",
+            "status": "MISMATCH",
+            "reason_code": "TYPE_CONFLICT",
+            "severity": "CRITICAL",
+            "confidence": 0.9981,
+            "image_value": "accessories",
+            "text_value": "apparel"
+          },
+          {
+            "name": "COLOR",
+            "status": "MISMATCH",
+            "reason_code": "COLOR_CONFLICT",
+            "severity": "MAJOR",
+            "confidence": 0.7597,
+            "image_value": "black",
+            "text_value": "blue"
+          }
+        ],
+        "rule_version": "day6-cc89b9419c8d-c2c4cbd96b",
+        "provider_meta": {
+          "provider_name": "real_mismatch",
+          "mode": "REAL",
+          "is_stub": false,
+          "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+        }
+      },
+      "overall_severity": "CRITICAL",
+      "inconsistency_level": "MULTI_ATTRIBUTE",
+      "review_state": "HIGH_PRIORITY",
+      "evidence_flags": [
+        "NLP_DETAIL_TYPE_SHIRT"
+      ],
+      "assessed_at": "2026-11-30T21:55:26.454170Z",
+      "mode": "REAL"
+    },
+    "suggested_fixes": [
+      {
+        "suggestion_id": "SUG-233f8e9122a12b243e8b",
+        "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+        "field": "COLOR",
+        "original_text": "Blue shirt",
+        "proposed_text": "Black shirt",
+        "reason_code": "COLOR_CONFLICT",
+        "template_id": "COLOR_CONFLICT_REPLACE_V1",
+        "status": "PROPOSED"
+      },
+      {
+        "suggestion_id": "SUG-da1e4b8fa7b79d85555c",
+        "listing_id": "REAL-SMOKE-93312a8fb15842cb",
+        "field": "PRODUCT_TYPE",
+        "original_text": "Blue shirt",
+        "proposed_text": "Review: the title says product type 'apparel', but the image evidence suggests 'accessories'. Please verify the product type.",
+        "reason_code": "TYPE_CONFLICT",
+        "template_id": "TYPE_CONFLICT_REVIEW_V1",
+        "status": "PROPOSED"
+      }
+    ],
+    "provider_issues": [],
+    "suggestion_views": [
+      {
+        "suggestion_id": "SUG-233f8e9122a12b243e8b",
+        "field": "COLOR",
+        "kind": "REPLACEMENT",
+        "template_id": "COLOR_CONFLICT_REPLACE_V1",
+        "template_version": "1",
+        "reason_code": "COLOR_CONFLICT",
+        "status": "PROPOSED",
+        "requires_seller_decision": true,
+        "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+      },
+      {
+        "suggestion_id": "SUG-da1e4b8fa7b79d85555c",
+        "field": "PRODUCT_TYPE",
+        "kind": "REVIEW_NOTE",
+        "template_id": "TYPE_CONFLICT_REVIEW_V1",
+        "template_version": "1",
+        "reason_code": "TYPE_CONFLICT",
+        "status": "PROPOSED",
+        "requires_seller_decision": true,
+        "explanation": "Review note: the title product type and the image evidence disagree."
+      }
+    ],
+    "suggestion_skipped": [
+      {
+        "field": "PRODUCT_TYPE",
+        "code": "REPLACEMENT_POLICY_DISABLED",
+        "detail": "title replacement for this attribute is disabled by default; review note proposed"
+      }
+    ],
+    "suggestion_issues": [],
+    "suggestion_policy": {
+      "config_id": "SUGGEST-INTERIM-0",
+      "status": "PROPOSED",
+      "min_confidence": 0.7,
+      "allow_type_replacement": false,
+      "suggest_missing_attribute": false,
+      "blocking_image_flags": [
+        "BLUR",
+        "BLURRY",
+        "IMAGE_BLUR",
+        "IMAGE_BLURRY",
+        "IMAGE_LOW_BRIGHTNESS",
+        "IMAGE_LOW_RESOLUTION",
+        "IMAGE_TOO_BRIGHT",
+        "IMAGE_UNREADABLE",
+        "LOW_BRIGHTNESS",
+        "LOW_RESOLUTION"
+      ]
+    },
+    "storage": {
+      "kind": "SqliteRepository",
+      "durable": true
+    }
+  }
+}

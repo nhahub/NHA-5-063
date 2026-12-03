@@ -1,0 +1,9 @@
+{
+  "status": "PENDING_APPROVAL",
+  "validation_only": true,
+  "thresholds": {},
+  "approved_by": "",
+  "approved_at": "",
+  "validation_manifest_sha256": "",
+  "model_versions": {}
+}

@@ -1,0 +1,108 @@
+{
+  "source": "packaged real image 50613.jpg",
+  "mode": "REAL",
+  "optional_readers": "disabled to isolate scope fix",
+  "packaged_image_results": [
+    {
+      "title": "Grey shirt",
+      "seller_category": "apparel",
+      "visual": {
+        "predicted_type": "apparel",
+        "type_confidence": 0.9999,
+        "predicted_color": "grey_silver",
+        "color_confidence": 0.8252
+      },
+      "type_finding": {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 0.9999,
+        "image_value": "apparel",
+        "text_value": "apparel"
+      },
+      "color_finding": {
+        "name": "COLOR",
+        "status": "MATCH",
+        "reason_code": "COLOR_MATCH",
+        "severity": "NONE",
+        "confidence": 0.8252,
+        "image_value": "grey_silver",
+        "text_value": "grey_silver"
+      },
+      "review_state": "READY",
+      "consistency": "100",
+      "flags": [
+        "NLP_DETAIL_TYPE_SHIRT"
+      ]
+    },
+    {
+      "title": "Grey running shoes",
+      "seller_category": "footwear",
+      "visual": {
+        "predicted_type": "apparel",
+        "type_confidence": 0.9999,
+        "predicted_color": "grey_silver",
+        "color_confidence": 0.8252
+      },
+      "type_finding": {
+        "name": "PRODUCT_TYPE",
+        "status": "MISMATCH",
+        "reason_code": "TYPE_CONFLICT",
+        "severity": "CRITICAL",
+        "confidence": 0.9999,
+        "image_value": "apparel",
+        "text_value": "footwear"
+      },
+      "color_finding": {
+        "name": "COLOR",
+        "status": "MATCH",
+        "reason_code": "COLOR_MATCH",
+        "severity": "NONE",
+        "confidence": 0.8252,
+        "image_value": "grey_silver",
+        "text_value": "grey_silver"
+      },
+      "review_state": "HIGH_PRIORITY",
+      "consistency": "50",
+      "flags": [
+        "IMAGE_SELLER_CATEGORY_CONFLICT",
+        "NLP_DETAIL_TYPE_SHOES"
+      ]
+    },
+    {
+      "title": "Grey shirt",
+      "seller_category": "footwear",
+      "visual": {
+        "predicted_type": "apparel",
+        "type_confidence": 0.9999,
+        "predicted_color": "grey_silver",
+        "color_confidence": 0.8252
+      },
+      "type_finding": {
+        "name": "PRODUCT_TYPE",
+        "status": "MATCH",
+        "reason_code": "TYPE_MATCH",
+        "severity": "NONE",
+        "confidence": 0.9999,
+        "image_value": "apparel",
+        "text_value": "apparel"
+      },
+      "color_finding": {
+        "name": "COLOR",
+        "status": "MATCH",
+        "reason_code": "COLOR_MATCH",
+        "severity": "NONE",
+        "confidence": 0.8252,
+        "image_value": "grey_silver",
+        "text_value": "grey_silver"
+      },
+      "review_state": "NEEDS_REVIEW",
+      "consistency": "100",
+      "flags": [
+        "IMAGE_SELLER_CATEGORY_CONFLICT",
+        "NLP_DETAIL_TYPE_SHIRT"
+      ]
+    }
+  ]
+}

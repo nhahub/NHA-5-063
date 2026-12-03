@@ -1,0 +1,330 @@
+PASS: Mismatch Provider Imported Successfully
+
+Title: Beautiful Blue Shirt
+Type: shirt
+Color: blue
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='Shirt' start=15 end=20 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='Blue' start=10 end=14 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Beautiful Blue Shirt'
+After ListingInput: 'Beautiful Blue Shirt'
+
+Title: Red Dress for Women
+Type: dress
+Color: red
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='Dress' start=4 end=9 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='Red' start=0 end=3 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Red Dress for Women'
+After ListingInput: 'Red Dress for Women'
+
+Title: قميص أزرق
+Type: shirt
+Color: blue
+Language: ar
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='قميص' start=0 end=4 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='أزرق' start=5 end=9 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'قميص أزرق'
+After ListingInput: 'قميص أزرق'
+
+Title: فستان أحمر
+Type: dress
+Color: red
+Language: ar
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='فستان' start=0 end=5 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='أحمر' start=6 end=10 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'فستان أحمر'
+After ListingInput: 'فستان أحمر'
+
+Title: Black Jacket
+Type: jacket
+Color: black
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='Jacket' start=6 end=12 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='Black' start=0 end=5 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Black Jacket'
+After ListingInput: 'Black Jacket'
+
+Title: تيشيرت بينك
+Type: tshirt
+Color: pink
+Language: ar
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='تيشيرت' start=0 end=6 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='بينك' start=7 end=11 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'تيشيرت بينك'
+After ListingInput: 'تيشيرت بينك'
+
+Title: فُسْتَان أَحْمَر
+Type: dress
+Color: red
+Language: ar
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='فُسْتَان' start=0 end=8 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='أَحْمَر' start=9 end=16 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'فُسْتَان أَحْمَر'
+After ListingInput: 'فُسْتَان أَحْمَر'
+
+Title:   قَمِيص     أَزْرَق  
+Type: shirt
+Color: blue
+Language: ar
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='قَمِيص' start=2 end=8 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='أَزْرَق' start=13 end=20 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: '  قَمِيص     أَزْرَق  '
+After ListingInput: '  قَمِيص     أَزْرَق  '
+
+Title:    BEAUTIFUL    BLUE    SHIRT   
+Type: shirt
+Color: blue
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='SHIRT' start=24 end=29 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='BLUE' start=16 end=20 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: '   BEAUTIFUL    BLUE    SHIRT   '
+After ListingInput: '   BEAUTIFUL    BLUE    SHIRT   '
+
+Title: Beautiful Purple Shirt
+Type: shirt
+Color: purple
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='Shirt' start=17 end=22 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='Purple' start=10 end=16 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Beautiful Purple Shirt'
+After ListingInput: 'Beautiful Purple Shirt'
+
+Title: Red and Blue Dress
+Type: dress
+Color: None
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='Dress' start=13 end=18 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Red and Blue Dress'
+After ListingInput: 'Red and Blue Dress'
+
+Title: Unknown Product
+Type: None
+Color: None
+Language: en
+Before ListingInput: 'Unknown Product'
+After ListingInput: 'Unknown Product'
+
+Title: فستان Red
+Type: dress
+Color: red
+Language: mixed
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='فستان' start=0 end=5 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='Red' start=6 end=9 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'فستان Red'
+After ListingInput: 'فستان Red'
+
+Title: RED   SHIRT
+Type: shirt
+Color: red
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='SHIRT' start=6 end=11 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='RED' start=0 end=3 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'RED   SHIRT'
+After ListingInput: 'RED   SHIRT'
+
+Title: BLUE
+Type: None
+Color: blue
+Language: en
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='BLUE' start=0 end=4 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'BLUE'
+After ListingInput: 'BLUE'
+
+Title: BLACK JACKET
+Type: jacket
+Color: black
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='JACKET' start=6 end=12 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='BLACK' start=0 end=5 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'BLACK JACKET'
+After ListingInput: 'BLACK JACKET'
+
+Title: Nice summer dress
+Type: dress
+Color: None
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='dress' start=12 end=17 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'Nice summer dress'
+After ListingInput: 'Nice summer dress'
+
+Title: Beautiful item
+Type: None
+Color: None
+Language: en
+Before ListingInput: 'Beautiful item'
+After ListingInput: 'Beautiful item'
+
+Title: red blue shirt
+Type: shirt
+Color: None
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='shirt' start=9 end=14 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: 'red blue shirt'
+After ListingInput: 'red blue shirt'
+
+Title: shirtless
+Type: None
+Color: None
+Language: en
+Before ListingInput: 'shirtless'
+After ListingInput: 'shirtless'
+
+Title:    BLUE   SHIRT   
+Type: shirt
+Color: blue
+Language: en
+Span: attribute=<AttributeName.PRODUCT_TYPE: 'PRODUCT_TYPE'> text='SHIRT' start=10 end=15 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Span: attribute=<AttributeName.COLOR: 'COLOR'> text='BLUE' start=3 end=7 source_field=<SourceField.TITLE: 'title'>
+Correct position: True
+Before ListingInput: '   BLUE   SHIRT   '
+After ListingInput: '   BLUE   SHIRT   '
+blue shirt
+red dress
+قميص ازرق
+black jacket
+فستان احمر
+
+--- Normalization Tests ---
+Original: RED   SHIRT
+Normalized: red shirt
+Old normalization: red shirt
+Positions: [(0, 1), (1, 2), (2, 3), (3, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 11)]
+Original: فُسْتَان أَحْمَر
+Normalized: فستان احمر
+Old normalization: فستان احمر
+Positions: [(0, 2), (2, 4), (4, 6), (6, 7), (7, 8), (8, 9), (9, 11), (11, 13), (13, 15), (15, 16)]
+
+--- Empty Title Validation Test ---
+Pass: Empty title was rejected
+
+--- Color Mismatch Tests ---
+MATCH - COLOR_MATCH
+MISMATCH - COLOR_CONFLICT
+MISSING - TEXT_CLAIM_ABSENT
+UNDETERMINED - IMAGE_PREDICTION_UNKNOWN
+UNDETERMINED - LOW_CONFIDENCE
+UNDETERMINED - PROVIDER_FAILURE
+
+--- Product Type Mismatch Test ---
+MISMATCH
+TYPE_CONFLICT
+
+--- Mismatch Report Test ---
+Listing ID: L100
+Rule Version: 1.0.0-draft
+Attribute: PRODUCT_TYPE
+Status: MATCH
+Reason: TYPE_MATCH
+Severity: NONE
+--------------------
+Attribute: COLOR
+Status: MISMATCH
+Reason: COLOR_CONFLICT
+Severity: MAJOR
+--------------------
+
+--- Mismatch Report Assertions ---
+PASS: Mismatch Report Test
+
+--- Automated Color Tests ---
+PASS: Color Test 1
+PASS: Color Test 2
+PASS: Color Test 3
+PASS: Color Test 4
+PASS: Color Test 5
+PASS: Color Test 6
+PASS: Color Test 7
+PASS: Color Test 8
+PASS: Color Test 9
+PASS: Color Test 10
+PASS: All 10 Color Tests
+
+--- Automated Product Type Tests ---
+PASS: Product Type Test 1
+PASS: Product Type Test 2
+PASS: Product Type Test 3
+PASS: Product Type Test 4
+PASS: Product Type Test 5
+PASS: Product Type Test 6
+PASS: Product Type Test 7
+PASS: Product Type Test 8
+PASS: Product Type Test 9
+PASS: Product Type Test 10
+PASS: All 10 Product Type Tests
+
+--- Listing ID Validation Test ---
+PASS: Different listing IDs were rejected
+
+--- Automated NLP and Source Span Tests ---
+PASS: NLP and Source Span Test 1
+PASS: NLP and Source Span Test 2
+PASS: NLP and Source Span Test 3
+PASS: NLP and Source Span Test 4
+PASS: NLP and Source Span Test 5
+PASS: NLP and Source Span Test 6
+PASS: NLP and Source Span Test 7
+PASS: NLP and Source Span Test 8
+PASS: NLP and Source Span Test 9
+PASS: NLP and Source Span Test 10
+PASS: NLP and Source Span Test 11
+PASS: NLP and Source Span Test 12
+PASS: NLP and Source Span Test 13
+PASS: NLP and Source Span Test 14
+PASS: NLP and Source Span Test 15
+PASS: NLP and Source Span Test 16
+PASS: NLP and Source Span Test 17
+PASS: All 17 NLP and Source Span Tests
+
+--- ALL AUTOMATED TESTS PASSED ---
+
+--- Advanced NLP Tests ---
+PASS: Advanced NLP Test 1
+PASS: Advanced NLP Test 2
+PASS: Advanced NLP Test 3
+PASS: Advanced NLP Test 4
+PASS: Advanced NLP Test 5
+PASS: Advanced NLP Test 6
+PASS: Advanced NLP Test 7
+PASS: Advanced NLP Test 8
+PASS: Advanced NLP Test 9
+PASS: Advanced NLP Test 10
+PASS: All 10 Advanced NLP Tests
+
+--- Provider Metadata Tests ---
+PASS: NLP Provider Metadata
+PASS: Mismatch Provider Metadata
+
+--- ALL ADVANCED TESTS PASSED ---
+integrated parser exit=0

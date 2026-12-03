@@ -1,0 +1,62 @@
+{
+  "mode": "REAL_NLP + MOCK CV + SQLite",
+  "sample_count": 15,
+  "measurement": "instrumented API assessment pipeline timings; not full UI/wall clock; stages overlap; no real CV inference",
+  "stages": [
+    {
+      "stage": "total",
+      "n": 15,
+      "min_ms": 3.146,
+      "mean_ms": 4.5694,
+      "median_ms": 3.736,
+      "max_ms": 13.622,
+      "p95_nearest_rank_ms": 13.622
+    },
+    {
+      "stage": "cv",
+      "n": 15,
+      "min_ms": 0.517,
+      "mean_ms": 1.2390666666666665,
+      "median_ms": 0.895,
+      "max_ms": 3.42,
+      "p95_nearest_rank_ms": 3.42
+    },
+    {
+      "stage": "nlp",
+      "n": 15,
+      "min_ms": 1.615,
+      "mean_ms": 2.9155333333333333,
+      "median_ms": 2.289,
+      "max_ms": 9.965,
+      "p95_nearest_rank_ms": 9.965
+    },
+    {
+      "stage": "mismatch",
+      "n": 13,
+      "min_ms": 0.389,
+      "mean_ms": 0.5237692307692308,
+      "median_ms": 0.464,
+      "max_ms": 1.218,
+      "p95_nearest_rank_ms": 1.218
+    },
+    {
+      "stage": "policy",
+      "n": 15,
+      "min_ms": 0.0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "max_ms": 0.0,
+      "p95_nearest_rank_ms": 0.0
+    },
+    {
+      "stage": "suggestions",
+      "n": 15,
+      "min_ms": 0.012,
+      "mean_ms": 0.06286666666666667,
+      "median_ms": 0.015,
+      "max_ms": 0.28,
+      "p95_nearest_rank_ms": 0.28
+    }
+  ],
+  "approved_numeric_thresholds": null
+}

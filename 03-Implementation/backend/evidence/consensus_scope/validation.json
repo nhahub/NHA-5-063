@@ -1,0 +1,108 @@
+{
+  "split": "validation",
+  "rows": 6467,
+  "catalog_color_rows": 6406,
+  "comparison_threshold": 0.7,
+  "baseline": {
+    "accepted": 3891,
+    "correct": 3463,
+    "coverage": 0.6073993131439276,
+    "selective_accuracy": 0.8900025700334104
+  },
+  "fresh_original_and_flip_inferred": 2515,
+  "runtime_eligible": 2472,
+  "saved_vs_live_argmax_agreement": 1.0,
+  "max_saved_vs_live_probability_delta": 7.271766662597656e-06,
+  "rules": [
+    {
+      "rule": "three paths agree, runtime-eligible",
+      "added": 1095,
+      "added_correct": 660,
+      "added_accuracy": 0.6027397260273972,
+      "coverage": 0.7783328129878239,
+      "selective_accuracy": 0.8269153630164461
+    },
+    {
+      "rule": "agree, TTA>=0.50, CLIP>=0.80",
+      "added": 143,
+      "added_correct": 103,
+      "added_accuracy": 0.7202797202797203,
+      "coverage": 0.6297221354979706,
+      "selective_accuracy": 0.8839861179970253
+    },
+    {
+      "rule": "agree, TTA>=0.60, CLIP>=0.80",
+      "added": 76,
+      "added_correct": 58,
+      "added_accuracy": 0.7631578947368421,
+      "coverage": 0.6192631907586638,
+      "selective_accuracy": 0.8875724729014368
+    },
+    {
+      "rule": "agree, TTA>=0.70, CLIP>=0.80",
+      "added": 24,
+      "added_correct": 21,
+      "added_accuracy": 0.875,
+      "coverage": 0.611145800811739,
+      "selective_accuracy": 0.8899106002554279
+    },
+    {
+      "rule": "agree, TTA>=0.50, CLIP>=0.90",
+      "added": 52,
+      "added_correct": 38,
+      "added_accuracy": 0.7307692307692307,
+      "coverage": 0.6155167030908524,
+      "selective_accuracy": 0.8879026122241948
+    },
+    {
+      "rule": "agree, TTA>=0.60, CLIP>=0.90",
+      "added": 28,
+      "added_correct": 21,
+      "added_accuracy": 0.75,
+      "coverage": 0.6117702154230409,
+      "selective_accuracy": 0.8890022965042103
+    },
+    {
+      "rule": "agree, TTA>=0.70, CLIP>=0.90",
+      "added": 9,
+      "added_correct": 8,
+      "added_accuracy": 0.8888888888888888,
+      "coverage": 0.6088042460193569,
+      "selective_accuracy": 0.89
+    },
+    {
+      "rule": "agree, TTA>=0.50, CLIP>=0.95",
+      "added": 22,
+      "added_correct": 19,
+      "added_accuracy": 0.8636363636363636,
+      "coverage": 0.610833593506088,
+      "selective_accuracy": 0.8898543317147968
+    },
+    {
+      "rule": "agree, TTA>=0.60, CLIP>=0.95",
+      "added": 14,
+      "added_correct": 13,
+      "added_accuracy": 0.9285714285714286,
+      "coverage": 0.6095847642834842,
+      "selective_accuracy": 0.8901408450704226
+    },
+    {
+      "rule": "agree, TTA>=0.70, CLIP>=0.95",
+      "added": 5,
+      "added_correct": 4,
+      "added_accuracy": 0.8,
+      "coverage": 0.608179831408055,
+      "selective_accuracy": 0.8898870636550308
+    },
+    {
+      "rule": "agree, TTA>=0.70, CLIP>=0.97",
+      "added": 2,
+      "added_correct": 2,
+      "added_accuracy": 1.0,
+      "coverage": 0.6077115204495785,
+      "selective_accuracy": 0.8900590804007192
+    }
+  ],
+  "source": "frozen MobileNet original and mirror; saved aligned CLIP validation predictions (same fixed color prompts); no live CLIP or test tuning",
+  "limitations": "Catalog labels, not visual gold. CNN and TTA correlated. Baseline does not include quality gates; rescue candidates use runtime eligibility. Rules exploratory, not independently validated; no automatic promotion."
+}

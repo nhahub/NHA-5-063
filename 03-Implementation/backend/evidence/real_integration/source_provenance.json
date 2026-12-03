@@ -1,0 +1,26 @@
+{
+  "archives": {
+    "SmartListing_Unified_Latest_Backend(2).zip": "c4333e99929985f741c6aa6cb06027d035ab65a2418293a47835c5dbcdf4d04c",
+    "SmartListing_FINAL_PreCV_PreFrontend_Release.zip": "21cd2d2976e254e23e219e5261b0306d78bf0e2bc8c6cdd7d309304f97be6908",
+    "member3 (2)(2).zip": "8dc8fc8f7b7964a81f75b30f9dbc1bad15ec2ed80935369ae7dd13e3acbc6d14"
+  },
+  "original_m3_python_files_verified": [
+    "calibrate.py",
+    "config.py",
+    "clip_baseline.py",
+    "torch_utils.py",
+    "audit_data.py",
+    "latency.py",
+    "cv_infer.py",
+    "quality.py",
+    "metrics.py",
+    "color_rules_eval.py",
+    "data.py",
+    "color.py",
+    "train_transfer.py",
+    "__init__.py",
+    "evaluate.py"
+  ],
+  "baseline_decision": "697-test PreCV release used to preserve secure upload, REAL provider loader, threshold config, newer NLP and evaluation gates; latest uploaded backend is older implementation. No live/demo DB bundled.",
+  "cv_artifacts": "full_training only; no retraining or threshold changes"
+}

@@ -1,0 +1,958 @@
+                                                                                     "type":  "string",
+                                                                                     "title":  "Listing Id"
+                                                                                 }
+                                                                  }
+                                                              ],
+                                               "responses":  {
+                                                                 "200":  {
+                                                                             "description":  "Successful Response",
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "$ref":  "#/components/schemas/ListingResponse"
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         }
+                                                                         },
+                                                                 "404":  {
+                                                                             "description":  "LISTING_NOT_FOUND",
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         }
+                                                                         },
+                                                                 "503":  {
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         },
+                                                                             "description":  "Service Unavailable"
+                                                                         },
+                                                                 "422":  {
+                                                                             "description":  "Validation Error",
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "$ref":  "#/components/schemas/HTTPValidationError"
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         }
+                                                                         }
+                                                             }
+                                           }
+                               },
+    "/review-queue":  {
+                          "get":  {
+                                      "tags":  [
+                                                   "listings"
+                                               ],
+                                      "summary":  "Review queue â persistent with SQLite; preview with STUB storage",
+                                      "description":  "Assessed listings whose review_state is NEEDS_REVIEW or HIGH_PRIORITY, from the configured repository (READY excluded). Filters: `state`; `sort` = priority (default) | severity | oldest | newest; `limit` 1..200; `offset` \u003e= 0. Ordering is deterministic (ties broken by assessed_at then listing_id). Items include suggested_fixes + suggestion_views. Storage durability is reported separately; states, ranking and policy are PROVISIONAL.",
+                                      "operationId":  "review_queue_review_queue_get",
+                                      "parameters":  [
+                                                         {
+                                                             "name":  "state",
+                                                             "in":  "query",
+                                                             "required":  false,
+                                                             "schema":  {
+                                                                            "anyOf":  [
+                                                                                          {
+                                                                                              "$ref":  "#/components/schemas/ReviewState"
+                                                                                          },
+                                                                                          {
+                                                                                              "type":  "null"
+                                                                                          }
+                                                                                      ],
+                                                                            "title":  "State"
+                                                                        }
+                                                         },
+                                                         {
+                                                             "name":  "sort",
+                                                             "in":  "query",
+                                                             "required":  false,
+                                                             "schema":  {
+                                                                            "$ref":  "#/components/schemas/QueueSort",
+                                                                            "default":  "priority"
+                                                                        }
+                                                         },
+                                                         {
+                                                             "name":  "limit",
+                                                             "in":  "query",
+                                                             "required":  false,
+                                                             "schema":  {
+                                                                            "type":  "integer",
+                                                                            "default":  50,
+                                                                            "title":  "Limit"
+                                                                        }
+                                                         },
+                                                         {
+                                                             "name":  "offset",
+                                                             "in":  "query",
+                                                             "required":  false,
+                                                             "schema":  {
+                                                                            "type":  "integer",
+                                                                            "default":  0,
+                                                                            "title":  "Offset"
+                                                                        }
+                                                         }
+                                                     ],
+                                      "responses":  {
+                                                        "200":  {
+                                                                    "description":  "Successful Response",
+                                                                    "content":  {
+                                                                                    "application/json":  {
+                                                                                                             "schema":  {
+                                                                                                                            "$ref":  "#/components/schemas/QueueResponse"
+                                                                                                                        }
+                                                                                                         }
+                                                                                }
+                                                                },
+                                                        "422":  {
+                                                                    "description":  "Validation error (stable error code in body)",
+                                                                    "content":  {
+                                                                                    "application/json":  {
+                                                                                                             "schema":  {
+                                                                                                                            "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                        }
+                                                                                                         }
+                                                                                }
+                                                                },
+                                                        "503":  {
+                                                                    "content":  {
+                                                                                    "application/json":  {
+                                                                                                             "schema":  {
+                                                                                                                            "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                        }
+                                                                                                         }
+                                                                                },
+                                                                    "description":  "Service Unavailable"
+                                                                }
+                                                    }
+                                  }
+                      },
+    "/listings/{listing_id}/decisions":  {
+                                             "get":  {
+                                                         "tags":  [
+                                                                      "listings"
+                                                                  ],
+                                                         "summary":  "Read persisted seller decisions and effective suggestion statuses",
+                                                         "operationId":  "decision_history_listings__listing_id__decisions_get",
+                                                         "parameters":  [
+                                                                            {
+                                                                                "name":  "listing_id",
+                                                                                "in":  "path",
+                                                                                "required":  true,
+                                                                                "schema":  {
+                                                                                               "type":  "string",
+                                                                                               "title":  "Listing Id"
+                                                                                           }
+                                                                            }
+                                                                        ],
+                                                         "responses":  {
+                                                                           "200":  {
+                                                                                       "description":  "Successful Response",
+                                                                                       "content":  {
+                                                                                                       "application/json":  {
+                                                                                                                                "schema":  {
+                                                                                                                                               "$ref":  "#/components/schemas/DecisionHistoryResponse"
+                                                                                                                                           }
+                                                                                                                            }
+                                                                                                   }
+                                                                                   },
+                                                                           "404":  {
+                                                                                       "description":  "LISTING_NOT_FOUND",
+                                                                                       "content":  {
+                                                                                                       "application/json":  {
+                                                                                                                                "schema":  {
+                                                                                                                                               "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                           }
+                                                                                                                            }
+                                                                                                   }
+                                                                                   },
+                                                                           "503":  {
+                                                                                       "content":  {
+                                                                                                       "application/json":  {
+                                                                                                                                "schema":  {
+                                                                                                                                               "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                           }
+                                                                                                                            }
+                                                                                                   },
+                                                                                       "description":  "Service Unavailable"
+                                                                                   },
+                                                                           "422":  {
+                                                                                       "description":  "Validation Error",
+                                                                                       "content":  {
+                                                                                                       "application/json":  {
+                                                                                                                                "schema":  {
+                                                                                                                                               "$ref":  "#/components/schemas/HTTPValidationError"
+                                                                                                                                           }
+                                                                                                                            }
+                                                                                                   }
+                                                                                   }
+                                                                       }
+                                                     },
+                                             "post":  {
+                                                          "tags":  [
+                                                                       "listings"
+                                                                   ],
+                                                          "summary":  "Seller decision â SQLite persists; STUB storage returns 501",
+                                                          "description":  "Order of checks: body validation (422 INVALID_SELLER_DECISION) -\u003e path/body listing_id (422) -\u003e listing exists (404 LISTING_NOT_FOUND) -\u003e suggestion exists (404 SUGGESTION_NOT_FOUND) -\u003e not already decided (409 SUGGESTION_ALREADY_DECIDED) -\u003e EDIT must change the text (422) -\u003e SQLite 201 or STUB storage **501 PERSISTENCE_NOT_IMPLEMENTED**. The 501 body\u0027s `details[0]` states the decision was valid and the suggestion status it WOULD get; With STUB storage nothing is saved. SQLite records an append-only decision; neither mode publishes or changes the original listing.",
+                                                          "operationId":  "post_decision_listings__listing_id__decisions_post",
+                                                          "parameters":  [
+                                                                             {
+                                                                                 "name":  "listing_id",
+                                                                                 "in":  "path",
+                                                                                 "required":  true,
+                                                                                 "schema":  {
+                                                                                                "type":  "string",
+                                                                                                "title":  "Listing Id"
+                                                                                            }
+                                                                             }
+                                                                         ],
+                                                          "requestBody":  {
+                                                                              "required":  true,
+                                                                              "content":  {
+                                                                                              "application/json":  {
+                                                                                                                       "schema":  {
+                                                                                                                                      "$ref":  "#/components/schemas/SellerDecision"
+                                                                                                                                  }
+                                                                                                                   }
+                                                                                          }
+                                                                          },
+                                                          "responses":  {
+                                                                            "201":  {
+                                                                                        "description":  "Successful Response",
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/DecisionResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    }
+                                                                                    },
+                                                                            "422":  {
+                                                                                        "description":  "Validation error (stable error code in body)",
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    }
+                                                                                    },
+                                                                            "404":  {
+                                                                                        "description":  "LISTING_NOT_FOUND",
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    }
+                                                                                    },
+                                                                            "501":  {
+                                                                                        "description":  "PERSISTENCE_NOT_IMPLEMENTED â nothing was saved",
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    }
+                                                                                    },
+                                                                            "409":  {
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    },
+                                                                                        "description":  "Conflict"
+                                                                                    },
+                                                                            "503":  {
+                                                                                        "content":  {
+                                                                                                        "application/json":  {
+                                                                                                                                 "schema":  {
+                                                                                                                                                "$ref":  "#/components/schemas/ErrorResponse"
+                                                                                                                                            }
+                                                                                                                             }
+                                                                                                    },
+                                                                                        "description":  "Service Unavailable"
+                                                                                    }
+                                                                        }
+                                                      }
+                                         }
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $upload = Invoke-RestMethod `
+>>   -Uri "http://127.0.0.1:8000/uploads/images" `
+>>   -Method Post `
+>>   -ContentType "image/jpeg" `
+>>   -InFile ".\test_product.jpg"
+Invoke-RestMethod : Cannot find path 
+'C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend\test_product.jpg' because it does not 
+exist.
+At line:1 char:11
++ $upload = Invoke-RestMethod `
++           ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\[redacted]\D...est_product.jpg:String) [Invoke-RestMethod], ItemNotFoundException         
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.InvokeRestMethodCommand                                            
+                                                                                                                                            
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend>                                  
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $upload | ConvertTo-Json -Depth 20
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $upload = Invoke-RestMethod `
+>>   -Uri "http://127.0.0.1:8000/uploads/images" `
+>>   -Method Post `
+>>   -ContentType "image/jpeg" `
+>>   -InFile ".\test_product.jpg"
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $upload | ConvertTo-Json -Depth 20
+{
+    "image_path_or_upload_ref":  "upload://e94fdf56bc4bec0ca5f5d15ccc34bfe7602cb636cc521b226664af35888bfffe.jpg",
+    "sha256":  "e94fdf56bc4bec0ca5f5d15ccc34bfe7602cb636cc521b226664af35888bfffe",
+    "format":  "JPEG",
+    "width":  800,
+    "height":  533,
+    "mean_luminance":  229.384,
+    "edge_variance":  870.548,
+    "image_flags":  [
+
+                    ],
+    "quality_threshold_status":  "NOT_APPROVED"
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $api = Invoke-RestMethod -Uri "http://127.0.0.1:8000/openapi.json"
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $api.components.schemas.ListingInput | ConvertTo-Json -Depth 20
+{
+    "properties":  {
+                       "listing_id":  {
+                                          "type":  "string",
+                                          "maxLength":  64,
+                                          "minLength":  1,
+                                          "pattern":  "^[A-Za-z0-9][A-Za-z0-9._:\\-]*$",
+                                          "title":  "Listing Id"
+                                      },
+                       "product_id":  {
+                                          "type":  "string",
+                                          "maxLength":  64,
+                                          "minLength":  1,
+                                          "pattern":  "^[A-Za-z0-9][A-Za-z0-9._:\\-]*$",
+                                          "title":  "Product Id"
+                                      },
+                       "image_path_or_upload_ref":  {
+                                                        "type":  "string",
+                                                        "maxLength":  512,
+                                                        "minLength":  1,
+                                                        "title":  "Image Path Or Upload Ref"
+                                                    },
+                       "seller_title":  {
+                                            "type":  "string",
+                                            "maxLength":  300,
+                                            "minLength":  1,
+                                            "title":  "Seller Title"
+                                        },
+                       "seller_description":  {
+                                                  "anyOf":  [
+                                                                {
+                                                                    "type":  "string",
+                                                                    "maxLength":  2000
+                                                                },
+                                                                {
+                                                                    "type":  "null"
+                                                                }
+                                                            ],
+                                                  "title":  "Seller Description"
+                                              },
+                       "seller_category":  {
+                                               "anyOf":  [
+                                                             {
+                                                                 "type":  "string",
+                                                                 "maxLength":  100,
+                                                                 "minLength":  1
+                                                             },
+                                                             {
+                                                                 "type":  "null"
+                                                             }
+                                                         ],
+                                               "title":  "Seller Category"
+                                           }
+                   },
+    "additionalProperties":  false,
+    "type":  "object",
+    "required":  [
+                     "listing_id",
+                     "product_id",
+                     "image_path_or_upload_ref",
+                     "seller_title"
+                 ],
+    "title":  "ListingInput",
+    "description":  "Seller submission. Demo references remain opaque; REAL mode requires a verified local upload reference. seller_description is OPTIONAL **provisionally** (FRS confirmation pending)."
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $body = @{
+>>     listing_id = "REAL-TEST-001"
+>>     product_id = "PRODUCT-001"
+>>     image_path_or_upload_ref = $upload.image_path_or_upload_ref
+>>     seller_title = "Men Red Running Shoes"
+>>     seller_description = $null
+>>     seller_category = "footwear"
+>> } | ConvertTo-Json
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $result = Invoke-RestMethod `
+>>     -Uri "http://127.0.0.1:8000/assess" `
+>>     -Method Post `
+>>     -ContentType "application/json" `
+>>     -Body $body
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $result | ConvertTo-Json -Depth 30
+{
+    "mode":  "REAL",
+    "banner":  "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "contract_version":  "1.0.0-draft",
+    "review_policy_status":  "PROPOSED",
+    "listing_id":  "REAL-TEST-001",
+    "evidence_flags":  [
+                           "NLP_DETAIL_TYPE_SHOES"
+                       ],
+    "execution":  {
+                      "request_id":  "7425bc96fb704ef2",
+                      "contract_version":  "1.0.0-draft",
+                      "mode":  "REAL",
+                      "duration_ms":  166.769,
+                      "steps":  [
+                                    {
+                                        "name":  "validate_input",
+                                        "status":  "OK",
+                                        "duration_ms":  0.0,
+                                        "error_code":  null
+                                    },
+                                    {
+                                        "name":  "cv",
+                                        "status":  "OK",
+                                        "duration_ms":  162.465,
+                                        "error_code":  null
+                                    },
+                                    {
+                                        "name":  "nlp",
+                                        "status":  "OK",
+                                        "duration_ms":  12.647,
+                                        "error_code":  null
+                                    },
+                                    {
+                                        "name":  "mismatch",
+                                        "status":  "OK",
+                                        "duration_ms":  1.83,
+                                        "error_code":  null
+                                    },
+                                    {
+                                        "name":  "policy",
+                                        "status":  "OK",
+                                        "duration_ms":  0.0,
+                                        "error_code":  null
+                                    },
+                                    {
+                                        "name":  "suggestions",
+                                        "status":  "OK",
+                                        "duration_ms":  0.196,
+                                        "error_code":  null
+                                    }
+                                ]
+                  },
+    "provider_status":  {
+                            "cv":  {
+                                       "status":  "OK",
+                                       "mode":  "REAL",
+                                       "is_stub":  false,
+                                       "error_code":  null
+                                   },
+                            "nlp":  {
+                                        "status":  "OK",
+                                        "mode":  "REAL",
+                                        "is_stub":  false,
+                                        "error_code":  null
+                                    },
+                            "mismatch":  {
+                                             "status":  "OK",
+                                             "mode":  "REAL",
+                                             "is_stub":  false,
+                                             "error_code":  null
+                                         }
+                        },
+    "policy":  {
+                   "policy_id":  "INTERIM-PROPOSED-0",
+                   "policy_status":  "PROPOSED",
+                   "rules_applied":  [
+                                         {
+                                             "rule_id":  "INV-MISMATCH-NEVER-READY",
+                                             "category":  "APPROVED_INVARIANT",
+                                             "effect":  "review required"
+                                         },
+                                         {
+                                             "rule_id":  "Q-01-SINGLE-MAJOR",
+                                             "category":  "UNRESOLVED",
+                                             "effect":  "-\u003e NEEDS_REVIEW (temporary default)"
+                                         }
+                                     ]
+               },
+    "visual_evidence":  {
+                            "listing_id":  "REAL-TEST-001",
+                            "predicted_type":  "footwear",
+                            "predicted_color":  "blue",
+                            "type_state":  "PREDICTED",
+                            "color_state":  "PREDICTED",
+                            "type_confidence":  0.9639,
+                            "color_confidence":  0.9698,
+                            "clip_type":  null,
+                            "image_flags":  [
+
+                                            ],
+                            "model_version":  "cv-ebf284f0+thr-ab7d0b5c",
+                            "provider_meta":  {
+                                                  "provider_name":  "m3_mobilenet_v3_small",
+                                                  "mode":  "REAL",
+                                                  "is_stub":  false,
+                                                  "note":  "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds"
+                                              }
+                        },
+    "text_claims":  {
+                        "listing_id":  "REAL-TEST-001",
+                        "claimed_type":  "footwear",
+                        "claimed_color":  "red",
+                        "source_spans":  [
+                                             {
+                                                 "attribute":  "PRODUCT_TYPE",
+                                                 "text":  "Shoes",
+                                                 "start":  16,
+                                                 "end":  21,
+                                                 "source_field":  "title"
+                                             },
+                                             {
+                                                 "attribute":  "COLOR",
+                                                 "text":  "Red",
+                                                 "start":  4,
+                                                 "end":  7,
+                                                 "source_field":  "title"
+                                             }
+                                         ],
+                        "language_tag":  "en",
+                        "extraction_flags":  [
+                                                 "DETAIL_TYPE_SHOES"
+                                             ],
+                        "provider_meta":  {
+                                              "provider_name":  "real_nlp_catalog",
+                                              "mode":  "REAL",
+                                              "is_stub":  false,
+                                              "note":  "M1 deterministic bilingual title parser plus M2 exact canonical-group lexicon; no image inference"
+                                          }
+                    },
+    "mismatch_report":  {
+                            "listing_id":  "REAL-TEST-001",
+                            "attributes":  [
+                                               {
+                                                   "name":  "PRODUCT_TYPE",
+                                                   "status":  "MATCH",
+                                                   "reason_code":  "TYPE_MATCH",
+                                                   "severity":  "NONE",
+                                                   "confidence":  0.9639,
+                                                   "image_value":  "footwear",
+                                                   "text_value":  "footwear"
+                                               },
+                                               {
+                                                   "name":  "COLOR",
+                                                   "status":  "MISMATCH",
+                                                   "reason_code":  "COLOR_CONFLICT",
+                                                   "severity":  "MAJOR",
+                                                   "confidence":  0.9698,
+                                                   "image_value":  "blue",
+                                                   "text_value":  "red"
+                                               }
+                                           ],
+                            "rule_version":  "day6-cc89b9419c8d-c2c4cbd96b",
+                            "provider_meta":  {
+                                                  "provider_name":  "real_mismatch",
+                                                  "mode":  "REAL",
+                                                  "is_stub":  false,
+                                                  "note":  "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+                                              }
+                        },
+    "assessment":  {
+                       "listing_id":  "REAL-TEST-001",
+                       "mismatch_report":  {
+                                               "listing_id":  "REAL-TEST-001",
+                                               "attributes":  [
+                                                                  {
+                                                                      "name":  "PRODUCT_TYPE",
+                                                                      "status":  "MATCH",
+                                                                      "reason_code":  "TYPE_MATCH",
+                                                                      "severity":  "NONE",
+                                                                      "confidence":  0.9639,
+                                                                      "image_value":  "footwear",
+                                                                      "text_value":  "footwear"
+                                                                  },
+                                                                  {
+                                                                      "name":  "COLOR",
+                                                                      "status":  "MISMATCH",
+                                                                      "reason_code":  "COLOR_CONFLICT",
+                                                                      "severity":  "MAJOR",
+                                                                      "confidence":  0.9698,
+                                                                      "image_value":  "blue",
+                                                                      "text_value":  "red"
+                                                                  }
+                                                              ],
+                                               "rule_version":  "day6-cc89b9419c8d-c2c4cbd96b",
+                                               "provider_meta":  {
+                                                                     "provider_name":  "real_mismatch",
+                                                                     "mode":  "REAL",
+                                                                     "is_stub":  false,
+                                                                     "note":  "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+                                                                 }
+                                           },
+                       "overall_severity":  "MAJOR",
+                       "inconsistency_level":  "SINGLE_ATTRIBUTE",
+                       "review_state":  "NEEDS_REVIEW",
+                       "evidence_flags":  [
+                                              "NLP_DETAIL_TYPE_SHOES"
+                                          ],
+                       "assessed_at":  "2026-11-30T22:44:06.428943Z",
+                       "mode":  "REAL"
+                   },
+    "suggested_fixes":  [
+                            {
+                                "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                "listing_id":  "REAL-TEST-001",
+                                "field":  "COLOR",
+                                "original_text":  "Men Red Running Shoes",
+                                "proposed_text":  "Men Blue Running Shoes",
+                                "reason_code":  "COLOR_CONFLICT",
+                                "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                "status":  "PROPOSED"
+                            }
+                        ],
+    "provider_issues":  [
+
+                        ],
+    "suggestion_views":  [
+                             {
+                                 "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                 "field":  "COLOR",
+                                 "kind":  "REPLACEMENT",
+                                 "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                 "template_version":  "1",
+                                 "reason_code":  "COLOR_CONFLICT",
+                                 "status":  "PROPOSED",
+                                 "requires_seller_decision":  true,
+                                 "explanation":  "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+                             }
+                         ],
+    "suggestion_skipped":  [
+
+                           ],
+    "suggestion_issues":  [
+
+                          ],
+    "suggestion_policy":  {
+                              "config_id":  "SUGGEST-INTERIM-0",
+                              "status":  "PROPOSED",
+                              "min_confidence":  0.7,
+                              "allow_type_replacement":  false,
+                              "suggest_missing_attribute":  false,
+                              "blocking_image_flags":  [
+                                                           "BLUR",
+                                                           "BLURRY",
+                                                           "IMAGE_BLUR",
+                                                           "IMAGE_BLURRY",
+                                                           "IMAGE_LOW_BRIGHTNESS",
+                                                           "IMAGE_LOW_RESOLUTION",
+                                                           "IMAGE_TOO_BRIGHT",
+                                                           "IMAGE_UNREADABLE",
+                                                           "LOW_BRIGHTNESS",
+                                                           "LOW_RESOLUTION"
+                                                       ]
+                          },
+    "storage":  {
+                    "kind":  "SqliteRepository",
+                    "durable":  true
+                }
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> Invoke-RestMethod `
+>>     -Uri "http://127.0.0.1:8000/listings/REAL-TEST-001" |
+>>     ConvertTo-Json -Depth 30
+{
+    "mode":  "REAL",
+    "banner":  "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "listing":  {
+                    "listing_id":  "REAL-TEST-001",
+                    "product_id":  "PRODUCT-001",
+                    "image_path_or_upload_ref":  "upload://e94fdf56bc4bec0ca5f5d15ccc34bfe7602cb636cc521b226664af35888bfffe.jpg",
+                    "seller_title":  "Men Red Running Shoes",
+                    "seller_description":  null,
+                    "seller_category":  "footwear"
+                },
+    "assessment":  {
+                       "listing_id":  "REAL-TEST-001",
+                       "mismatch_report":  {
+                                               "listing_id":  "REAL-TEST-001",
+                                               "attributes":  [
+                                                                  {
+                                                                      "name":  "PRODUCT_TYPE",
+                                                                      "status":  "MATCH",
+                                                                      "reason_code":  "TYPE_MATCH",
+                                                                      "severity":  "NONE",
+                                                                      "confidence":  0.9639,
+                                                                      "image_value":  "footwear",
+                                                                      "text_value":  "footwear"
+                                                                  },
+                                                                  {
+                                                                      "name":  "COLOR",
+                                                                      "status":  "MISMATCH",
+                                                                      "reason_code":  "COLOR_CONFLICT",
+                                                                      "severity":  "MAJOR",
+                                                                      "confidence":  0.9698,
+                                                                      "image_value":  "blue",
+                                                                      "text_value":  "red"
+                                                                  }
+                                                              ],
+                                               "rule_version":  "day6-cc89b9419c8d-c2c4cbd96b",
+                                               "provider_meta":  {
+                                                                     "provider_name":  "real_mismatch",
+                                                                     "mode":  "REAL",
+                                                                     "is_stub":  false,
+                                                                     "note":  "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+                                                                 }
+                                           },
+                       "overall_severity":  "MAJOR",
+                       "inconsistency_level":  "SINGLE_ATTRIBUTE",
+                       "review_state":  "NEEDS_REVIEW",
+                       "evidence_flags":  [
+                                              "NLP_DETAIL_TYPE_SHOES"
+                                          ],
+                       "assessed_at":  "2026-11-30T22:44:06.428943Z",
+                       "mode":  "REAL"
+                   },
+    "suggested_fixes":  [
+                            {
+                                "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                "listing_id":  "REAL-TEST-001",
+                                "field":  "COLOR",
+                                "original_text":  "Men Red Running Shoes",
+                                "proposed_text":  "Men Blue Running Shoes",
+                                "reason_code":  "COLOR_CONFLICT",
+                                "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                "status":  "PROPOSED"
+                            }
+                        ],
+    "suggestion_views":  [
+                             {
+                                 "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                 "field":  "COLOR",
+                                 "kind":  "REPLACEMENT",
+                                 "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                 "template_version":  "1",
+                                 "reason_code":  "COLOR_CONFLICT",
+                                 "status":  "PROPOSED",
+                                 "requires_seller_decision":  true,
+                                 "explanation":  "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+                             }
+                         ],
+    "storage":  {
+                    "kind":  "SqliteRepository",
+                    "durable":  true
+                }
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> Invoke-RestMethod `
+>>     -Uri "http://127.0.0.1:8000/review-queue" |
+>>     ConvertTo-Json -Depth 30
+{
+    "mode":  "REAL",
+    "banner":  "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+    "queue_status":  "SQLITE_DURABLE",
+    "note":  "Persistent review queue; provider and policy limitations still apply.",
+    "review_policy_status":  "PROPOSED",
+    "state_filter":  null,
+    "total":  1,
+    "total_matching":  1,
+    "limit":  50,
+    "offset":  0,
+    "sort":  "priority",
+    "has_more":  false,
+    "scan_truncated":  false,
+    "items":  [
+                  {
+                      "mode":  "REAL",
+                      "banner":  "REAL PROVIDERS REGISTERED - no model-evaluation claim; see provider metadata.",
+                      "listing":  {
+                                      "listing_id":  "REAL-TEST-001",
+                                      "product_id":  "PRODUCT-001",
+                                      "image_path_or_upload_ref":  "upload://e94fdf56bc4bec0ca5f5d15ccc34bfe7602cb636cc521b226664af35888bfffe.jpg",
+                                      "seller_title":  "Men Red Running Shoes",
+                                      "seller_description":  null,
+                                      "seller_category":  "footwear"
+                                  },
+                      "assessment":  {
+                                         "listing_id":  "REAL-TEST-001",
+                                         "mismatch_report":  {
+                                                                 "listing_id":  "REAL-TEST-001",
+                                                                 "attributes":  [
+                                                                                    {
+                                                                                        "name":  "PRODUCT_TYPE",
+                                                                                        "status":  "MATCH",
+                                                                                        "reason_code":  "TYPE_MATCH",
+                                                                                        "severity":  "NONE",
+                                                                                        "confidence":  0.9639,
+                                                                                        "image_value":  "footwear",
+                                                                                        "text_value":  "footwear"
+                                                                                    },
+                                                                                    {
+                                                                                        "name":  "COLOR",
+                                                                                        "status":  "MISMATCH",
+                                                                                        "reason_code":  "COLOR_CONFLICT",
+                                                                                        "severity":  "MAJOR",
+                                                                                        "confidence":  0.9698,
+                                                                                        "image_value":  "blue",
+                                                                                        "text_value":  "red"
+                                                                                    }
+                                                                                ],
+                                                                 "rule_version":  "day6-cc89b9419c8d-c2c4cbd96b",
+                                                                 "provider_meta":  {
+                                                                                       "provider_name":  "real_mismatch",
+                                                                                       "mode":  "REAL",
+                                                                                       "is_stub":  false,
+                                                                                       "note":  "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+                                                                                   }
+                                                             },
+                                         "overall_severity":  "MAJOR",
+                                         "inconsistency_level":  "SINGLE_ATTRIBUTE",
+                                         "review_state":  "NEEDS_REVIEW",
+                                         "evidence_flags":  [
+                                                                "NLP_DETAIL_TYPE_SHOES"
+                                                            ],
+                                         "assessed_at":  "2026-11-30T22:44:06.428943Z",
+                                         "mode":  "REAL"
+                                     },
+                      "suggested_fixes":  [
+                                              {
+                                                  "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                                  "listing_id":  "REAL-TEST-001",
+                                                  "field":  "COLOR",
+                                                  "original_text":  "Men Red Running Shoes",
+                                                  "proposed_text":  "Men Blue Running Shoes",
+                                                  "reason_code":  "COLOR_CONFLICT",
+                                                  "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                                  "status":  "PROPOSED"
+                                              }
+                                          ],
+                      "suggestion_views":  [
+                                               {
+                                                   "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+                                                   "field":  "COLOR",
+                                                   "kind":  "REPLACEMENT",
+                                                   "template_id":  "COLOR_CONFLICT_REPLACE_V1",
+                                                   "template_version":  "1",
+                                                   "reason_code":  "COLOR_CONFLICT",
+                                                   "status":  "PROPOSED",
+                                                   "requires_seller_decision":  true,
+                                                   "explanation":  "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+                                               }
+                                           ],
+                      "storage":  {
+                                      "kind":  "SqliteRepository",
+                                      "durable":  true
+                                  }
+                  }
+              ],
+    "storage":  {
+                    "kind":  "SqliteRepository",
+                    "durable":  true
+                }
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $api.components.schemas.SellerDecision |
+>>     ConvertTo-Json -Depth 20
+{
+    "properties":  {
+                       "decision_id":  {
+                                           "type":  "string",
+                                           "maxLength":  64,
+                                           "minLength":  1,
+                                           "pattern":  "^[A-Za-z0-9][A-Za-z0-9._:\\-]*$",
+                                           "title":  "Decision Id"
+                                       },
+                       "listing_id":  {
+                                          "type":  "string",
+                                          "maxLength":  64,
+                                          "minLength":  1,
+                                          "pattern":  "^[A-Za-z0-9][A-Za-z0-9._:\\-]*$",
+                                          "title":  "Listing Id"
+                                      },
+                       "suggestion_id":  {
+                                             "type":  "string",
+                                             "maxLength":  64,
+                                             "minLength":  1,
+                                             "pattern":  "^[A-Za-z0-9][A-Za-z0-9._:\\-]*$",
+                                             "title":  "Suggestion Id"
+                                         },
+                       "choice":  {
+                                      "$ref":  "#/components/schemas/DecisionChoice"
+                                  },
+                       "edited_text":  {
+                                           "anyOf":  [
+                                                         {
+                                                             "type":  "string",
+                                                             "maxLength":  300,
+                                                             "minLength":  1
+                                                         },
+                                                         {
+                                                             "type":  "null"
+                                                         }
+                                                     ],
+                                           "title":  "Edited Text"
+                                       },
+                       "decided_at":  {
+                                          "type":  "string",
+                                          "format":  "date-time",
+                                          "title":  "Decided At"
+                                      }
+                   },
+    "additionalProperties":  false,
+    "type":  "object",
+    "required":  [
+                     "decision_id",
+                     "listing_id",
+                     "suggestion_id",
+                     "choice",
+                     "decided_at"
+                 ],
+    "title":  "SellerDecision",
+    "description":  "Human decision. EDIT requires edited_text; ACCEPT/IGNORE must not carry it."
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> $decision = @{
+>>     decision_id = "DEC-REAL-001"
+>>     listing_id = "REAL-TEST-001"
+>>     suggestion_id = "SUG-e8e08cb803adc69fbce4"
+>>     choice = "ACCEPT"
+>>     edited_text = $null
+>>     decided_at = (Get-Date).ToUniversalTime().ToString("o")
+>> } | ConvertTo-Json
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> Invoke-RestMethod `
+>>     -Uri "http://127.0.0.1:8000/listings/REAL-TEST-001/decisions" `
+>>     -Method Post `
+>>     -ContentType "application/json" `
+>>     -Body $decision |
+>>     ConvertTo-Json -Depth 30
+{
+    "decision_id":  "DEC-REAL-001",
+    "listing_id":  "REAL-TEST-001",
+    "suggestion_id":  "SUG-e8e08cb803adc69fbce4",
+    "choice":  "ACCEPT",
+    "suggestion_status":  "ACCEPTED",
+    "persisted":  true,
+    "published":  false,
+    "replay":  false
+}
+(.venv) PS C:\Users\[redacted]\Downloads\SmartListing_REAL_Multimodal_QA_Rechecked\smartlisting-copilot\backend> 

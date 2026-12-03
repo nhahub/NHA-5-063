@@ -1,0 +1,18 @@
+usage: smoke_real_cv.py [-h] --image IMAGE --title TITLE
+                        --expected-type EXPECTED_TYPE
+                        --expected-color EXPECTED_COLOR
+                        --model-version MODEL_VERSION [--port PORT]
+                        --output OUTPUT
+
+Run one explicitly supplied real image against a locally running REAL-mode
+server. Not a metric evaluation.
+
+options:
+  -h, --help            show this help message and exit
+  --image IMAGE
+  --title TITLE
+  --expected-type EXPECTED_TYPE
+  --expected-color EXPECTED_COLOR
+  --model-version MODEL_VERSION
+  --port PORT
+  --output OUTPUT

@@ -1,0 +1,18 @@
+{
+  "error": {
+    "code": "PERSISTENCE_NOT_IMPLEMENTED",
+    "message": "Seller decision persistence is not implemented yet; nothing was saved.",
+    "details": [
+      {
+        "decision_valid": true,
+        "persisted": false,
+        "published": false,
+        "replay": false,
+        "suggestion_id": "SUG-d3285651794547e71938",
+        "would_set_suggestion_status": "EDITED"
+      }
+    ],
+    "planned_for": "2026-11-27 (M4 route + M2 SQLite repository)",
+    "request_id": "demo-req-0001"
+  }
+}

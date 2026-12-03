@@ -1,0 +1,421 @@
+>>         'coverage': covered / n,
+>>         'undetermined_rate': unknown / n,
+>>         'accuracy': (tp + tn) / n,
+>>         'covered_accuracy': (tp + tn) / covered if covered else None,
+>>         'tp': tp,
+>>         'fp': fp,
+>>         'fn': fn,
+>>         'tn': tn,
+>>         'precision': pr if covered else None,
+>>         'recall': re if covered else None,
+>>         'f1': (2 * pr * re / (pr + re) if pr + re else 0.0)
+>>               if covered else None,
+>>         'false_positive_rate': fp / (fp + tn) if fp + tn else None,
+>>         'confusion_matrix': [[tn, fp], [fn, tp]]
+>>     }
+>> 
+>> 
+>> """
+>> 
+>> p.write_text(
+>>     source[:start] + replacement + source[end:],
+>>     encoding="utf-8"
+>> )
+>> 
+>> print("Binary metrics patch applied successfully")
+>> '@ | python -
+Binary metrics patch applied successfully
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> @'
+>> import pytest
+>> from metrics import binary_metrics
+>> 
+>> 
+>> def test_lowercase_labels():
+>>     r = binary_metrics(
+>>         ["match", "mismatch"],
+>>         ["match", "mismatch"]
+>>     )
+>>     assert r["accuracy"] == 1.0
+>>     assert r["tp"] == 1
+>>     assert r["tn"] == 1
+>> 
+>> 
+>> def test_undetermined_is_not_match():
+>>     r = binary_metrics(
+>>         ["MATCH", "MISMATCH"],
+>>         ["UNDETERMINED", "MISMATCH"]
+>>     )
+>>     assert r["tn"] == 0
+>>     assert r["coverage"] == 0.5
+>>     assert r["undetermined_rate"] == 0.5
+>>     assert r["accuracy"] == 0.5
+>>     assert r["covered_accuracy"] == 1.0
+>> 
+>> 
+>> def test_all_undetermined():
+>>     r = binary_metrics(
+>>         ["MATCH", "MISMATCH"],
+>>         ["UNDETERMINED", "UNDETERMINED"]
+>>     )
+>>     assert r["coverage"] == 0.0
+>>     assert r["accuracy"] == 0.0
+>>     assert r["covered_accuracy"] is None
+>> 
+>> 
+>> def test_invalid_prediction():
+>>     with pytest.raises(ValueError):
+>>         binary_metrics(["MATCH"], ["UNKNOWN_LABEL"])
+>> 
+>> 
+>> def test_ambiguous_ground_truth():
+>>     with pytest.raises(ValueError):
+>>         binary_metrics(["UNDETERMINED"], ["MATCH"])
+>> '@ | Set-Content qa\evaluation\test_metrics_regression.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q qa/evaluation/test_independent_evaluation.py qa/evaluation/test_master5_protocol.py qa/evaluation/test_cv_type_manifest_gate.py qa/evaluation/test_metrics_regression.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_patched_tests.txt
+......................                                                   [100%]
+22 passed in 2.37s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all = Import-Csv manual_visual_review.csv
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Human Approval Status:"
+Human Approval Status:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object human_approval |
+>> Select-Object Name, Count
+
+Name    Count
+----    -----
+PENDING    60
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Manual Image Leakage:"
+Manual Image Leakage:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object cross_split_exact_duplicate |
+>> Select-Object Name, Count
+
+Name  Count
+----  -----
+False    60
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Review Admission:"
+Review Admission:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object proposed_admission |
+>> Select-Object Name, Count
+
+Name            Count
+----            -----
+HOLD               24
+CANDIDATE_ADMIT    36
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all = Import-Csv manual_visual_review.csv
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Select-Object `
+>> manual_case_id, `
+>> source_product_id, `
+>> split, `
+>> seller_title, `
+>> image_ref, `
+>> @{Name="predicted_category_verdict";Expression={""}}, `
+>> @{Name="predicted_color_verdict";Expression={""}}, `
+>> @{Name="model_version";Expression={""}}, `
+>> @{Name="is_stub";Expression={""}} |
+>> Export-Csv evaluation\manual_predictions_template.csv `
+>> -NoTypeInformation -Encoding UTF8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Get-FileHash manual_visual_review.csv, `
+>> evaluation\category_evaluation.csv, `
+>> evaluation\color_evaluation.csv, `
+>> evaluation\full_listing_evaluation.csv `
+>> -Algorithm SHA256 |
+>> Export-Csv evidence\candidate_ground_truth_hashes.csv `
+>> -NoTypeInformation -Encoding UTF8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Prediction Template Cases:"
+Prediction Template Cases:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> (Import-Csv evaluation\manual_predictions_template.csv).Count
+60
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Ground Truth Hashes:"
+Ground Truth Hashes:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> (Import-Csv evidence\candidate_ground_truth_hashes.csv).Count
+4
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import csv
+>> from collections import Counter
+>> from pathlib import Path
+>> 
+>> 
+>> def validate_ground_truth(rows):
+>>     if not rows:
+>>         raise ValueError("Empty ground truth")
+>> 
+>>     ids = set()
+>> 
+>>     for row in rows:
+>>         case_id = row["manual_case_id"]
+>> 
+>>         if not case_id or case_id in ids:
+>>             raise ValueError("Invalid or duplicate case ID")
+>> 
+>>         ids.add(case_id)
+>> 
+>>         if row["split"].lower() != "test":
+>>             raise ValueError("Non-test case: " + case_id)
+>> 
+>>         if row["cross_split_exact_duplicate"].lower() != "false":
+>>             raise ValueError("Image leakage: " + case_id)
+>> 
+>>         if row["human_approval"].upper() != "APPROVED":
+>>             raise ValueError("Pending approval: " + case_id)
+>> 
+>>         if not row.get("reviewer_id", "").strip():
+>>             raise ValueError("Missing reviewer: " + case_id)
+>> 
+>>         if row["reviewer_id"] == row.get("author_id"):
+>>             raise ValueError("Independent reviewer required: " + case_id)
+>> 
+>>     return True
+>> 
+>> 
+>> def main():
+>>     path = Path("manual_visual_review.csv")
+>> 
+>>     with path.open(encoding="utf-8-sig", newline="") as f:
+>>         rows = list(csv.DictReader(f))
+>> 
+>>     print("Total cases:", len(rows))
+>>     print("Approval:", dict(Counter(
+>>         r["human_approval"] for r in rows
+>>     )))
+>> 
+>>     try:
+>>         validate_ground_truth(rows)
+>>     except ValueError as exc:
+>>         print("EVALUATION BLOCKED:", exc)
+>>         raise SystemExit(2)
+>> 
+>>     print("GROUND TRUTH GATE PASSED")
+>> 
+>> 
+>> if __name__ == "__main__":
+>>     main()
+>> '@ | Set-Content .\m6_engine_temp\qa\evaluation\manual_gate.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\m6_engine_temp\qa\evaluation\manual_gate.py
+Total cases: 60
+Approval: {'PENDING': 60}
+EVALUATION BLOCKED: Pending approval: MAN-000001
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import pytest
+>> from manual_gate import validate_ground_truth
+>> 
+>> 
+>> def valid_case():
+>>     return {
+>>         "manual_case_id": "TEST-001",
+>>         "split": "test",
+>>         "cross_split_exact_duplicate": "False",
+>>         "human_approval": "APPROVED",
+>>         "reviewer_id": "TEST_REVIEWER",
+>>         "author_id": "TEST_AUTHOR"
+>>     }
+>> 
+>> 
+>> def test_approved_case():
+>>     assert validate_ground_truth([valid_case()])
+>> 
+>> 
+>> def test_pending_approval():
+>>     row = valid_case()
+>>     row["human_approval"] = "PENDING"
+>>     with pytest.raises(ValueError, match="Pending approval"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_image_leakage():
+>>     row = valid_case()
+>>     row["cross_split_exact_duplicate"] = "True"
+>>     with pytest.raises(ValueError, match="Image leakage"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_same_reviewer_and_author():
+>>     row = valid_case()
+>>     row["reviewer_id"] = row["author_id"]
+>>     with pytest.raises(ValueError, match="Independent reviewer"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_missing_reviewer():
+>>     row = valid_case()
+>>     row["reviewer_id"] = ""
+>>     with pytest.raises(ValueError, match="Missing reviewer"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_non_test_split():
+>>     row = valid_case()
+>>     row["split"] = "train"
+>>     with pytest.raises(ValueError, match="Non-test case"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_duplicate_case():
+>>     with pytest.raises(ValueError, match="duplicate"):
+>>         validate_ground_truth([valid_case(), valid_case()])
+>> 
+>> 
+>> def test_empty_ground_truth():
+>>     with pytest.raises(ValueError, match="Empty ground truth"):
+>>         validate_ground_truth([])
+>> '@ | Set-Content .\m6_engine_temp\qa\evaluation\test_manual_gate.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `                                                                                                                                      
+>> qa/evaluation/test_cv_type_manifest_gate.py `                                                                                                                                 
+>> qa/evaluation/test_metrics_regression.py `                                                                                                                                    
+>> qa/evaluation/test_manual_gate.py 2>&1 |                                                                                                                                      
+>> Tee-Object -FilePath ..\evidence\m6_gate_tests.txt                                                                                                                            
+..............................                                           [100%]
+30 passed in 1.99s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive -Path "$HOME\Downloads\SmartListing_M6_Manual_Adapter.zip" -DestinationPath ".\m6_engine_temp\qa\evaluation" -Force
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\m6_engine_temp\qa\evaluation\manual_evaluate.py
+Candidate category: 57
+Candidate color: 36
+Candidate full listing: 36
+Cross-split exact duplicate groups (global): 334
+PREPARATION ONLY - no model metrics
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `
+>> qa/evaluation/test_cv_type_manifest_gate.py `
+>> qa/evaluation/test_metrics_regression.py `
+>> qa/evaluation/test_manual_gate.py `
+>> qa/evaluation/test_manual_evaluate.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_final_evaluation_tests.txt
+.......................................                                  [100%]
+39 passed in 0.67s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $items = @(
+>>     ".\m6_engine_temp\qa",
+>>     ".\evaluation",
+>>     ".\evidence",
+>>     ".\manual_visual_review.csv",
+>>     ".\candidate_evaluation_subset.csv",
+>>     ".\held_cases.csv",
+>>     ".\mapping_discrepancies.csv",
+>>     ".\normalization_changes.csv",                                                                                                                                            
+>>     ".\test_duplicate_flags.csv",                                                                                                                                             
+>>     ".\reproduce_image_audit.py",                                                                                                                                             
+>>     ".\README.md",                                                                                                                                                            
+>>     ".\audit.json",                                                                                                                                                           
+>>     ".\visual_sheet_*.jpg"                                                                                                                                                    
+>> )                                                                                                                                                                             
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review>                                                                                          
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Compress-Archive -Path $items `                                                          
+>> -DestinationPath "$HOME\Downloads\SmartListing_M2_M6_Day6_Prepared.zip" `                                                                                                     
+>> -Force                                                                                                                                                                        
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive `                                                                         
+>> -Path "$HOME\Downloads\SmartListing_M2_M6_Clean_Dataset_Handoff.zip" `                                                                                                        
+>> -DestinationPath ".\clean_handoff" -Force                                                                                                                                     
+Expand-Archive : The path 'C:\Users\PCCV\Downloads\SmartListing_M2_M6_Clean_Dataset_Handoff.zip' either does not exist or is not a valid file system path.                       
+At line:1 char:1
++ Expand-Archive `
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\PCCV\D...set_Handoff.zip:String) [Expand-Archive], InvalidOperationException
+    + FullyQualifiedErrorId : ArchiveCmdletPathNotFound,Expand-Archive
+ 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $zip = Get-ChildItem "$HOME\Downloads" -Filter "SmartListing_M2_M6_Clean_Dataset_Handoff*.zip" |                                                                                                                                                                          
+>> Sort-Object LastWriteTime -Descending |                                                                                                                                       
+>> Select-Object -First 1                                                                                                                                                        
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review>                                                                                          
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> if ($zip) {                                                                              
+>>     Expand-Archive -Path $zip.FullName -DestinationPath ".\clean_handoff" -Force
+>>     Copy-Item .\clean_handoff\prepare_clean_splits.py .
+>>     python prepare_clean_splits.py --input . --output clean_dataset --images
+>> } else {
+>>     Write-Host "ZIP NOT FOUND"
+>> }
+{
+  "policy": "quarantine all cross-split exact byte duplicate groups, no reassignment",
+  "splits": {
+    "train": {
+      "before": 31093,
+      "removed": 350,
+      "after": 30743,
+      "classes_before": {
+        "apparel": 14952,
+        "footwear": 6484,
+        "accessories": 7904,
+        "personal care": 1659,
+        "other": 94
+      },
+      "classes_after": {
+        "apparel": 14620,
+        "footwear": 6484,
+        "accessories": 7889,
+        "personal care": 1656,
+        "other": 94
+      }
+    },
+    "val": {
+      "before": 6663,
+      "removed": 196,
+      "after": 6467,
+      "classes_before": {
+        "accessories": 1669,
+        "personal care": 345,
+        "apparel": 3254,
+        "footwear": 1375,
+        "other": 20
+      },
+      "classes_after": {
+        "accessories": 1663,
+        "personal care": 344,
+        "apparel": 3066,
+        "footwear": 1374,
+        "other": 20
+      }
+    },
+    "test": {
+      "before": 6663,
+      "removed": 203,
+      "after": 6460,
+      "classes_before": {
+        "apparel": 3186,
+        "accessories": 1701,
+        "footwear": 1360,
+        "personal care": 399,
+        "other": 17
+      },
+      "classes_after": {
+        "apparel": 2995,
+        "accessories": 1693,
+        "footwear": 1359,
+        "personal care": 397,
+        "other": 16
+      }
+    }
+  },
+  "original_cross_split_groups": 334,
+  "remaining_cross_split_groups": 0,
+  "quarantined_rows": 749,
+  "manual_ids_quarantined": [],
+  "images_written": true,
+  "requires_retraining_and_validation_recalibration": true,
+  "near_duplicate_audit_performed": false
+}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 

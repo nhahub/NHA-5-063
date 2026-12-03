@@ -1,0 +1,120 @@
+[
+  {
+    "id": "review-01",
+    "topics": [
+      "uncertain",
+      "color",
+      "category"
+    ],
+    "source": "M4 review policy · uncertainty",
+    "text": "If a detail cannot be confirmed, check it yourself before changing your listing."
+  },
+  {
+    "id": "review-02",
+    "topics": [
+      "color"
+    ],
+    "source": "M4 review policy · visual evidence",
+    "text": "A likely color is a helpful clue, not proof of the product color."
+  },
+  {
+    "id": "review-03",
+    "topics": [
+      "category"
+    ],
+    "source": "Seller category guidance",
+    "text": "Check that the selected category describes the actual product."
+  },
+  {
+    "id": "photo-01",
+    "topics": [
+      "photo",
+      "uncertain",
+      "color"
+    ],
+    "source": "Photo guidance · image quality",
+    "text": "Use a sharp photo with even lighting and a plain background, showing the product clearly."
+  },
+  {
+    "id": "photo-02",
+    "topics": [
+      "photo"
+    ],
+    "source": "Photo guidance · image quality",
+    "text": "For cosmetics, show the product shade clearly rather than only the packaging."
+  },
+  {
+    "id": "correction-01",
+    "topics": [
+      "correction"
+    ],
+    "source": "Seller approval workflow",
+    "text": "Compare the suggested title with the actual product and accept or edit it only if it is correct."
+  },
+  {
+    "id": "correction-02",
+    "topics": [
+      "correction",
+      "privacy"
+    ],
+    "source": "Seller approval workflow",
+    "text": "Saving a suggestion records your decision; it does not publish or overwrite the original listing."
+  },
+  {
+    "id": "correction-03",
+    "topics": [
+      "correction"
+    ],
+    "source": "Reassessment workflow",
+    "text": "After saving a title correction, check the saved title again to compare the results."
+  },
+  {
+    "id": "score-01",
+    "topics": [
+      "score",
+      "ready"
+    ],
+    "source": "Consistency score v1",
+    "text": "The score measures agreement on product type and color only, not overall listing quality."
+  },
+  {
+    "id": "score-02",
+    "topics": [
+      "score"
+    ],
+    "source": "Consistency score v1",
+    "text": "Each of the two details contributes 50 points; an unresolved detail leaves a range of possible scores."
+  },
+  {
+    "id": "ready-01",
+    "topics": [
+      "ready"
+    ],
+    "source": "M4 review policy · scope",
+    "text": "No detected difference does not guarantee that every detail in the listing is correct."
+  },
+  {
+    "id": "service-01",
+    "topics": [
+      "service"
+    ],
+    "source": "Service failure policy",
+    "text": "If part of the check is unavailable, retry the analysis; this is not evidence that the listing is wrong."
+  },
+  {
+    "id": "report-01",
+    "topics": [
+      "report"
+    ],
+    "source": "Quality report workflow",
+    "text": "Prepare a quality report after checking the listing and any saved decisions."
+  },
+  {
+    "id": "scope-01",
+    "topics": [
+      "scope"
+    ],
+    "source": "Assessment scope",
+    "text": "Product type and color are the only assessed attributes; no claim about other product details is made."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "approved_counts": {
+    "category": 52,
+    "color": 32,
+    "full_listing": 32
+  },
+  "manifest_rows": 43670,
+  "mapping_bytes_unchanged": true,
+  "synthetic_rows": 9608,
+  "freeze_status": "PENDING",
+  "real_model_metrics": null
+}

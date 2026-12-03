@@ -1,0 +1,23 @@
+[server]
+maxUploadSize = 10
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+# SmartListing Copilot uses a fixed Light theme.
+[theme]
+base = "light"
+primaryColor = "#1f5c4d"
+backgroundColor = "#f4f5f2"
+secondaryBackgroundColor = "#f7f8f5"
+textColor = "#1b241f"
+borderColor = "#c9cfc4"
+redColor = "#a02922"
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true

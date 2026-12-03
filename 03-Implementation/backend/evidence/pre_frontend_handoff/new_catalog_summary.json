@@ -1,0 +1,32 @@
+{
+  "status": "TECHNICAL_DIAGNOSTIC_NOT_HUMAN_GOLD",
+  "sample_size": 50,
+  "seed": 20261201,
+  "manual_case_overlap": 0,
+  "model_test_split_previously_evaluated": true,
+  "provider_failures": 0,
+  "stored_readbacks": 50,
+  "metadata_agreement_only": {
+    "cv_type": {
+      "total": 50,
+      "exact_metadata_agreement": 42,
+      "null": 0
+    },
+    "nlp_type": {
+      "total": 50,
+      "exact_metadata_agreement": 17,
+      "null": 17
+    },
+    "cv_color": {
+      "total": 50,
+      "exact_metadata_agreement": 25,
+      "null": 14
+    },
+    "nlp_color": {
+      "total": 50,
+      "exact_metadata_agreement": 32,
+      "null": 17
+    }
+  },
+  "limitations": "Stratified up to 10 per class; not representative, source labels not independently visually verified, source titles not independently claim-annotated, no tuning, not official accuracy or independent test certification."
+}

@@ -1,0 +1,816 @@
+{
+  "mapping": {
+    "version": "cc89b9419c8d",
+    "categories": [
+      "accessories",
+      "apparel",
+      "footwear",
+      "other",
+      "personal care"
+    ],
+    "color_families": [
+      "beige_nude",
+      "black",
+      "blue",
+      "brown",
+      "gold",
+      "green",
+      "grey_silver",
+      "multi",
+      "orange",
+      "pink",
+      "purple",
+      "red",
+      "unknown",
+      "white",
+      "yellow"
+    ],
+    "ambiguous_type_keys": {
+      "belts": [
+        "accessories",
+        "apparel"
+      ],
+      "clutches": [
+        "accessories",
+        "other"
+      ],
+      "handbags": [
+        "accessories",
+        "other"
+      ],
+      "laptop bag": [
+        "accessories",
+        "other"
+      ],
+      "perfume and body mist": [
+        "accessories",
+        "personal care"
+      ],
+      "scarves": [
+        "accessories",
+        "other"
+      ],
+      "t shirt": [
+        "accessories",
+        "apparel"
+      ],
+      "ties": [
+        "accessories",
+        "other"
+      ],
+      "tshirt": [
+        "accessories",
+        "apparel"
+      ],
+      "tshirts": [
+        "accessories",
+        "apparel"
+      ],
+      "wallets": [
+        "accessories",
+        "other"
+      ],
+      "wristbands": [
+        "accessories",
+        "other"
+      ]
+    },
+    "ambiguous_color_keys": {},
+    "composite_conflicts": {},
+    "duplicate_category_rows": 0,
+    "duplicate_color_rows": 0
+  },
+  "splits": {
+    "train": {
+      "rows": 31093,
+      "unique_ids": 31093,
+      "duplicate_ids": 0,
+      "blank_ids": 0,
+      "master_5_distribution": {
+        "accessories": 7904,
+        "apparel": 14952,
+        "footwear": 6484,
+        "other": 94,
+        "personal care": 1659
+      },
+      "colour_family_distribution": {
+        "beige_nude": 684,
+        "black": 6980,
+        "blue": 4853,
+        "brown": 2656,
+        "gold": 582,
+        "green": 1876,
+        "grey_silver": 3022,
+        "multi": 282,
+        "orange": 509,
+        "pink": 1408,
+        "purple": 1262,
+        "red": 2119,
+        "unknown": 5,
+        "white": 4251,
+        "yellow": 604
+      },
+      "blank_image_refs": 0,
+      "blank_original_colors": 0,
+      "issue_counts": {},
+      "issue_examples": []
+    },
+    "val": {
+      "rows": 6663,
+      "unique_ids": 6663,
+      "duplicate_ids": 0,
+      "blank_ids": 0,
+      "master_5_distribution": {
+        "accessories": 1669,
+        "apparel": 3254,
+        "footwear": 1375,
+        "other": 20,
+        "personal care": 345
+      },
+      "colour_family_distribution": {
+        "beige_nude": 139,
+        "black": 1510,
+        "blue": 1015,
+        "brown": 533,
+        "gold": 118,
+        "green": 397,
+        "grey_silver": 638,
+        "multi": 63,
+        "orange": 98,
+        "pink": 302,
+        "purple": 296,
+        "red": 476,
+        "unknown": 1,
+        "white": 935,
+        "yellow": 142
+      },
+      "blank_image_refs": 0,
+      "blank_original_colors": 0,
+      "issue_counts": {
+        "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING": 3
+      },
+      "issue_examples": [
+        {
+          "product_id": "57699",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Face Scrub and Exfoliator",
+            "Skin",
+            "Personal Care",
+            "personal care",
+            "skin"
+          ],
+          "color_fields": [
+            "Cream",
+            "white"
+          ]
+        },
+        {
+          "product_id": "43285",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Backpacks",
+            "Free Gifts",
+            "Free Items",
+            "other",
+            "other - other"
+          ],
+          "color_fields": [
+            "Black",
+            "black"
+          ]
+        },
+        {
+          "product_id": "40826",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Cushion Covers",
+            "Home Furnishing",
+            "Home",
+            "other",
+            "other - other"
+          ],
+          "color_fields": [
+            "Yellow",
+            "yellow"
+          ]
+        }
+      ]
+    },
+    "test": {
+      "rows": 6663,
+      "unique_ids": 6663,
+      "duplicate_ids": 0,
+      "blank_ids": 0,
+      "master_5_distribution": {
+        "accessories": 1701,
+        "apparel": 3186,
+        "footwear": 1360,
+        "other": 17,
+        "personal care": 399
+      },
+      "colour_family_distribution": {
+        "beige_nude": 128,
+        "black": 1466,
+        "blue": 1032,
+        "brown": 543,
+        "gold": 109,
+        "green": 424,
+        "grey_silver": 675,
+        "multi": 49,
+        "orange": 118,
+        "pink": 307,
+        "purple": 273,
+        "red": 484,
+        "unknown": 2,
+        "white": 924,
+        "yellow": 129
+      },
+      "blank_image_refs": 0,
+      "blank_original_colors": 0,
+      "issue_counts": {
+        "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING": 3
+      },
+      "issue_examples": [
+        {
+          "product_id": "44016",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Body Wash and Scrub",
+            "Bath and Body",
+            "Personal Care",
+            "personal care",
+            "personal care - other"
+          ],
+          "color_fields": [
+            "Silver",
+            "grey_silver"
+          ]
+        },
+        {
+          "product_id": "12529",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Flip Flops",
+            "Sandal",
+            "Footwear",
+            "footwear",
+            "sandals and flip flops"
+          ],
+          "color_fields": [
+            "Black",
+            "black"
+          ]
+        },
+        {
+          "product_id": "37701",
+          "issues": [
+            "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING"
+          ],
+          "category_fields": [
+            "Backpacks",
+            "Free Gifts",
+            "Free Items",
+            "other",
+            "other - other"
+          ],
+          "color_fields": [
+            "Blue",
+            "blue"
+          ]
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "split": "val",
+      "duplicate_ids": 0,
+      "row_issues": {
+        "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING": 3
+      }
+    },
+    {
+      "split": "test",
+      "duplicate_ids": 0,
+      "row_issues": {
+        "COMPOSITE_CATEGORY_MAPPING_DISAGREES_OR_MISSING": 3
+      }
+    }
+  ],
+  "split_overlaps": {
+    "train/val": 0,
+    "train/test": 0,
+    "val/test": 0
+  },
+  "limitations": [
+    "Metadata only; image files unavailable, near-duplicate image leakage and freeze approval cannot be established.",
+    "Synthetic fixtures are never included in model metrics. Manual set is not assumed admitted or final.",
+    "multi and unknown are preserved dataset labels; runtime marks them uncertain. No row removed."
+  ],
+  "total_rows": 44419,
+  "total_unique_ids": 44419,
+  "observed_categories": [
+    "accessories",
+    "apparel",
+    "footwear",
+    "other",
+    "personal care"
+  ],
+  "observed_colors": [
+    "beige_nude",
+    "black",
+    "blue",
+    "brown",
+    "gold",
+    "green",
+    "grey_silver",
+    "multi",
+    "orange",
+    "pink",
+    "purple",
+    "red",
+    "unknown",
+    "white",
+    "yellow"
+  ],
+  "metadata_split_status": "REVIEW_SOURCE_ISSUES",
+  "synthetic": {
+    "rows": 9765,
+    "unique_fixture_ids": 9765,
+    "split_distribution": {
+      "test": 1462,
+      "train": 6839,
+      "val": 1464
+    },
+    "fixture_type_distribution": {
+      "synthetic_match": 3554,
+      "synthetic_mismatch": 6211
+    },
+    "mismatch_type_distribution": {
+      "": 3554,
+      "category_cross_master": 1579,
+      "category_cross_master+color_claim_wrong": 660,
+      "category_same_master": 1080,
+      "category_same_master+color_claim_wrong": 228,
+      "color_claim_wrong": 1776,
+      "color_family_wrong": 888
+    },
+    "issue_counts": {},
+    "not_applicable_fields": {
+      "COLOR_NOT_GENERATED": 3104,
+      "CATEGORY_NOT_GENERATED": 3109
+    },
+    "purpose": "deterministic behavior tests only; same-master detailed differences outside five-class comparison"
+  },
+  "manual": {
+    "rows": 60,
+    "unique_case_ids": 60,
+    "unique_source_ids": 60,
+    "issue_counts": {
+      "MISSING_ADMISSION_STATUS": 60,
+      "MISSING_FINAL_LABEL": 60,
+      "TRUE_CANONICAL_GROUP_DISAGREEMENT": 12,
+      "TRUE_BASECOLOUR_DISAGREEMENT": 14,
+      "TRUE_COLOUR_FAMILY_DISAGREEMENT": 12,
+      "TRUE_MASTER_5_DISAGREEMENT": 18
+    },
+    "metadata_disagreements": [
+      {
+        "case_id": "MAN-000003",
+        "source_id": "45093",
+        "field": "canonical_group",
+        "manual": "bra",
+        "metadata": "innerwear"
+      },
+      {
+        "case_id": "MAN-000004",
+        "source_id": "18812",
+        "field": "canonical_group",
+        "manual": "accessories",
+        "metadata": "small accessories"
+      },
+      {
+        "case_id": "MAN-000006",
+        "source_id": "50302",
+        "field": "baseColour",
+        "manual": "Grey Melange",
+        "metadata": "Brown"
+      },
+      {
+        "case_id": "MAN-000006",
+        "source_id": "50302",
+        "field": "colour_family",
+        "manual": "grey_silver",
+        "metadata": "brown"
+      },
+      {
+        "case_id": "MAN-000007",
+        "source_id": "28035",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000008",
+        "source_id": "18735",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000008",
+        "source_id": "18735",
+        "field": "baseColour",
+        "manual": "Multi",
+        "metadata": "Purple"
+      },
+      {
+        "case_id": "MAN-000008",
+        "source_id": "18735",
+        "field": "colour_family",
+        "manual": "multi",
+        "metadata": "purple"
+      },
+      {
+        "case_id": "MAN-000009",
+        "source_id": "42738",
+        "field": "canonical_group",
+        "manual": "sandals and flip flops",
+        "metadata": "closed shoes"
+      },
+      {
+        "case_id": "MAN-000010",
+        "source_id": "46302",
+        "field": "baseColour",
+        "manual": "Black",
+        "metadata": "White"
+      },
+      {
+        "case_id": "MAN-000010",
+        "source_id": "46302",
+        "field": "colour_family",
+        "manual": "black",
+        "metadata": "white"
+      },
+      {
+        "case_id": "MAN-000011",
+        "source_id": "2634",
+        "field": "colour_family",
+        "manual": "beige_node",
+        "metadata": "beige_nude"
+      },
+      {
+        "case_id": "MAN-000012",
+        "source_id": "9910",
+        "field": "baseColour",
+        "manual": "Magenta",
+        "metadata": "Pink"
+      },
+      {
+        "case_id": "MAN-000014",
+        "source_id": "55191",
+        "field": "baseColour",
+        "manual": "Turquoise blue",
+        "metadata": "Blue"
+      },
+      {
+        "case_id": "MAN-000016",
+        "source_id": "44962",
+        "field": "master_5",
+        "manual": "accessories",
+        "metadata": "other"
+      },
+      {
+        "case_id": "MAN-000016",
+        "source_id": "44962",
+        "field": "canonical_group",
+        "manual": "watches",
+        "metadata": "free gifts"
+      },
+      {
+        "case_id": "MAN-000017",
+        "source_id": "10603",
+        "field": "canonical_group",
+        "manual": "accessories",
+        "metadata": "headwear"
+      },
+      {
+        "case_id": "MAN-000018",
+        "source_id": "31886",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000019",
+        "source_id": "57953",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000022",
+        "source_id": "46914",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000023",
+        "source_id": "33968",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000024",
+        "source_id": "24760",
+        "field": "canonical_group",
+        "manual": "sandals and flip flops",
+        "metadata": "heels"
+      },
+      {
+        "case_id": "MAN-000026",
+        "source_id": "33643",
+        "field": "baseColour",
+        "manual": "Navy blue",
+        "metadata": "Navy Blue"
+      },
+      {
+        "case_id": "MAN-000027",
+        "source_id": "8258",
+        "field": "baseColour",
+        "manual": "Multi",
+        "metadata": "Orange"
+      },
+      {
+        "case_id": "MAN-000027",
+        "source_id": "8258",
+        "field": "colour_family",
+        "manual": "multi",
+        "metadata": "orange"
+      },
+      {
+        "case_id": "MAN-000029",
+        "source_id": "36836",
+        "field": "colour_family",
+        "manual": "Blue",
+        "metadata": "blue"
+      },
+      {
+        "case_id": "MAN-000030",
+        "source_id": "18718",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000032",
+        "source_id": "27752",
+        "field": "master_5",
+        "manual": "other",
+        "metadata": "accessories"
+      },
+      {
+        "case_id": "MAN-000032",
+        "source_id": "27752",
+        "field": "canonical_group",
+        "manual": "other",
+        "metadata": "small accessories"
+      },
+      {
+        "case_id": "MAN-000033",
+        "source_id": "39031",
+        "field": "master_5",
+        "manual": "accessories",
+        "metadata": "other"
+      },
+      {
+        "case_id": "MAN-000033",
+        "source_id": "39031",
+        "field": "canonical_group",
+        "manual": "watches",
+        "metadata": "free gifts"
+      },
+      {
+        "case_id": "MAN-000036",
+        "source_id": "35086",
+        "field": "baseColour",
+        "manual": "Grey",
+        "metadata": "White"
+      },
+      {
+        "case_id": "MAN-000036",
+        "source_id": "35086",
+        "field": "colour_family",
+        "manual": "grey_silver",
+        "metadata": "white"
+      },
+      {
+        "case_id": "MAN-000037",
+        "source_id": "22454",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000037",
+        "source_id": "22454",
+        "field": "baseColour",
+        "manual": "Pink",
+        "metadata": "Red"
+      },
+      {
+        "case_id": "MAN-000037",
+        "source_id": "22454",
+        "field": "colour_family",
+        "manual": "pink",
+        "metadata": "red"
+      },
+      {
+        "case_id": "MAN-000038",
+        "source_id": "49917",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000040",
+        "source_id": "56622",
+        "field": "canonical_group",
+        "manual": "skin care",
+        "metadata": "skin"
+      },
+      {
+        "case_id": "MAN-000042",
+        "source_id": "54967",
+        "field": "master_5",
+        "manual": "personal care",
+        "metadata": "other"
+      },
+      {
+        "case_id": "MAN-000042",
+        "source_id": "54967",
+        "field": "canonical_group",
+        "manual": "fragrance",
+        "metadata": "free gifts"
+      },
+      {
+        "case_id": "MAN-000044",
+        "source_id": "10505",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000046",
+        "source_id": "52946",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000046",
+        "source_id": "52946",
+        "field": "baseColour",
+        "manual": "Multi",
+        "metadata": "Magenta"
+      },
+      {
+        "case_id": "MAN-000046",
+        "source_id": "52946",
+        "field": "colour_family",
+        "manual": "multi",
+        "metadata": "pink"
+      },
+      {
+        "case_id": "MAN-000048",
+        "source_id": "55896",
+        "field": "baseColour",
+        "manual": "Mustard",
+        "metadata": "Yellow"
+      },
+      {
+        "case_id": "MAN-000050",
+        "source_id": "16937",
+        "field": "master_5",
+        "manual": "accessories",
+        "metadata": "other"
+      },
+      {
+        "case_id": "MAN-000050",
+        "source_id": "16937",
+        "field": "canonical_group",
+        "manual": "eyewear",
+        "metadata": "free gifts"
+      },
+      {
+        "case_id": "MAN-000050",
+        "source_id": "16937",
+        "field": "baseColour",
+        "manual": "Brown",
+        "metadata": "Red"
+      },
+      {
+        "case_id": "MAN-000050",
+        "source_id": "16937",
+        "field": "colour_family",
+        "manual": "brown",
+        "metadata": "red"
+      },
+      {
+        "case_id": "MAN-000052",
+        "source_id": "29461",
+        "field": "master_5",
+        "manual": "accessories",
+        "metadata": "other"
+      },
+      {
+        "case_id": "MAN-000052",
+        "source_id": "29461",
+        "field": "canonical_group",
+        "manual": "watches",
+        "metadata": "free gifts"
+      },
+      {
+        "case_id": "MAN-000056",
+        "source_id": "25972",
+        "field": "master_5",
+        "manual": "apperal",
+        "metadata": "apparel"
+      },
+      {
+        "case_id": "MAN-000057",
+        "source_id": "2653",
+        "field": "baseColour",
+        "manual": "Teal",
+        "metadata": "Grey"
+      },
+      {
+        "case_id": "MAN-000057",
+        "source_id": "2653",
+        "field": "colour_family",
+        "manual": "blue",
+        "metadata": "grey_silver"
+      },
+      {
+        "case_id": "MAN-000059",
+        "source_id": "17392",
+        "field": "baseColour",
+        "manual": "Multi",
+        "metadata": "Red"
+      },
+      {
+        "case_id": "MAN-000059",
+        "source_id": "17392",
+        "field": "colour_family",
+        "manual": "multi",
+        "metadata": "red"
+      }
+    ],
+    "category_verdicts": {
+      "match": 37,
+      "mismatch": 23
+    },
+    "color_verdicts": {
+      "match": 34,
+      "mismatch": 26
+    },
+    "admission_status": {
+      "": 60
+    },
+    "final_labels": {
+      "": 60
+    },
+    "labellers": {
+      "M2": 60
+    },
+    "status": "PENDING_INDEPENDENT_REVIEW_AND_ADMISSION",
+    "evaluation": "BLOCKED: no approved final labels, no verified real CV predictions, no signed threshold freeze"
+  },
+  "file_sha256": {
+    "manual_test_set/Manual Test Set - M2 Working.csv": "e29d3dbc202d7f0428e5d265319ac0f3fb3b31712b9dc54c5a895a224b7f1c16",
+    "mapping/article_to_group.csv": "c2aeadd4364c1c172badbffa08e576c615bbb23b7c832a0e5f990071a1f8e9b1",
+    "mapping/category_mapping.csv": "c77c282c325831d4ca71c54fabfc3dc1cdf3886fadd6ce98ec0385b157768e21",
+    "mapping/colour_mapping.csv": "785d001998615497b9c96b35f096916e2b4d067b7066751ddc92e1d55d1a8d6f",
+    "mapping/master_category_mapping.csv": "25a6ad830e869d9a8d0e75afc68f5678424f237fddb857af6e79d419cc05eef0",
+    "mapping/rare_groups.csv": "a1b430225dbe65a86ae66605dc33bc094c74145f57d052b7d9a2e3923cfb83e5",
+    "mapping/subcategory_to_group.csv": "950863f6f262acbd2aa0f5d12c0395d3655abdb25d0c6e3c59b389e68814f3f1",
+    "mapping/target_labels.csv": "012af5182ad14639bcb6110f87583f811546e04ce02e1270c66b2a49ec380d9a",
+    "processed/Synthetic Match.csv": "45f60587a9e39f91b730dbc9c829811ff96eb329cfc136c7bae54dd4c54e85e1",
+    "processed/test.csv": "b2caaf6d8933d064a81418c73300b64146a62453d697933e629d3d8a40922ad2",
+    "processed/train.csv": "3aea565183060599939ebaa2e4a84743e8956e41324d3ed85a3e2f56156e5e90",
+    "processed/val.csv": "cb338b0588c14437266e148483c0f05bb7cc497913ea7ec58758278bc07deff3"
+  }
+}

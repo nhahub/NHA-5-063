@@ -1,0 +1,56 @@
+[
+  {
+    "file": "test_provider_conformance_nlp.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/test_provider_conformance_nlp.py"
+    ],
+    "preserved_sha256": "2461314c7556de07be0c5c5cfc71ba8576e49acbc11fab2351cbdcadc854334b",
+    "matches_source": true,
+    "active_sha256": null
+  },
+  {
+    "file": "test_my_nlp.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/test_my_nlp.py"
+    ],
+    "preserved_sha256": "60eba875caa2bed3d41f077eaf91c61cfcbff58c9e2ee8a4fc749811cb555e0b",
+    "matches_source": true,
+    "active_sha256": null
+  },
+  {
+    "file": "app/lexicons/colors.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/app/lexicons/colors.py"
+    ],
+    "preserved_sha256": "aef88a5b745ac85adbffabad3884d740ad8e1dbddafc58f75a6689ee6103fd3b",
+    "matches_source": true,
+    "active_sha256": "cc660f59ab7f3b0337c9b0074e9dca624e04612e361add693fa0c057353fe859"
+  },
+  {
+    "file": "app/lexicons/clothes.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/app/lexicons/clothes.py"
+    ],
+    "preserved_sha256": "c2213133abb8a7f7c5f5dc6a1865f779d6fe07684ca8212578880866b91f249c",
+    "matches_source": true,
+    "active_sha256": "0aeffa8cc367fd5568ca870b9fd3a05b7430fb1696ba398ddc6473f168e9c594"
+  },
+  {
+    "file": "app/providers/real_nlp.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/app/providers/real_nlp.py"
+    ],
+    "preserved_sha256": "5f94a13bb1d02b74ea7116634d1a9b2b44bcfd3d0faafda95a1ba8a31c1f126c",
+    "matches_source": true,
+    "active_sha256": "1d264b276c7e4b2b9f8466c092856ce4767a57224b164664bea3d9e767d937ae"
+  },
+  {
+    "file": "app/providers/real_mismatch_nlp.py",
+    "source_matches": [
+      "smartlisting-copilot-day5/smartlisting-copilot-day5/smartlisting-copilot/backend/app/providers/real_mismatch_nlp.py"
+    ],
+    "preserved_sha256": "ec2cb5f6617506ad30a5a5b1bdcc1e3d40d4e99cf6f0d0b1f1faab10defb50e8",
+    "matches_source": true,
+    "active_sha256": "ec2cb5f6617506ad30a5a5b1bdcc1e3d40d4e99cf6f0d0b1f1faab10defb50e8"
+  }
+]

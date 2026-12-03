@@ -1,0 +1,13 @@
+{
+  "source": "smartlisting-copilot-day6-real-nlp-sqlite-qa-integrated (2).zip",
+  "source_sha256": "f7657bb077cf820166432345fd045f50af0d450851534faf6f278dbe657c73ae",
+  "base": "SmartListing_Unified_PreCV_M4_Core.zip",
+  "active_app_identical_to_upload": true,
+  "decisions": [
+    "Latest Windows smoke script adopted, with JSON traceback retained.",
+    "Windows evidence and SQLite backup retained separately.",
+    "Approved clean splits, mapping, metrics, manifests and approval retained from unified baseline.",
+    "Excluded venv, caches, active demo database and WAL/SHM.",
+    "Clean image archives remain external; real CV and Streamlit pending."
+  ]
+}

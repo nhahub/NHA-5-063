@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Black",
+    "visual": {
+      "listing_id": "FALLBACK-0",
+      "predicted_type": "footwear",
+      "predicted_color": "black",
+      "type_state": "PREDICTED",
+      "color_state": "PREDICTED",
+      "type_confidence": 0.9989,
+      "color_confidence": 0.6579,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_UNAVAILABLE",
+        "IMAGE_EXPERIMENTAL_ELIGIBLE",
+        "IMAGE_EXPERIMENTAL_TTA_1_BLACK_07079",
+        "IMAGE_EXPERIMENTAL_TTA_2_GREY_SILVER_02617",
+        "IMAGE_EXPERIMENTAL_TTA_3_BROWN_00183"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "review_state": "NEEDS_REVIEW",
+    "provider_issues": []
+  },
+  {
+    "title": "Blue",
+    "visual": {
+      "listing_id": "FALLBACK-1",
+      "predicted_type": "footwear",
+      "predicted_color": "black",
+      "type_state": "PREDICTED",
+      "color_state": "PREDICTED",
+      "type_confidence": 0.9989,
+      "color_confidence": 0.6579,
+      "clip_type": null,
+      "image_flags": [
+        "IMAGE_EXPERIMENTAL_CLIP_UNAVAILABLE",
+        "IMAGE_EXPERIMENTAL_ELIGIBLE",
+        "IMAGE_EXPERIMENTAL_TTA_1_BLACK_07079",
+        "IMAGE_EXPERIMENTAL_TTA_2_GREY_SILVER_02617",
+        "IMAGE_EXPERIMENTAL_TTA_3_BROWN_00183"
+      ],
+      "model_version": "cv-ebf284f0+thr-ab7d0b5c",
+      "provider_meta": {
+        "provider_name": "m3_mobilenet_v3_small",
+        "mode": "REAL",
+        "is_stub": false,
+        "note": "Member 3 MobileNetV3-Small dual-head model; frozen weights and validation thresholds; runtime dark-product recheck v1"
+      }
+    },
+    "review_state": "NEEDS_REVIEW",
+    "provider_issues": []
+  }
+]

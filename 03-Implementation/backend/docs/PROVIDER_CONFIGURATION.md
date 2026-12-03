@@ -1,0 +1,5 @@
+> **Historical snapshot.** For current implementation and status, see `docs/CV_INTEGRATION_HANDOFF.md`. Prior counts, configuration, labels and proposed policies below are not current release claims.
+
+# Provider configuration
+
+`SMARTLISTING_PROVIDER_MODE=REAL_NLP` selects real lexicon NLP + real deterministic canonical mismatch, CV stays explicitly MOCK. `STUB` is the backward-compatible default for historical fixtures. `SMARTLISTING_STORAGE_MODE=SQLITE` selects actual durable SQLite; `SMARTLISTING_SQLITE_PATH` selects the file. The default legacy memory store is only for explicit stub/test workflows; SQLite failure is not silently replaced by memory. Set both variables for the Day 6 demo. Health reports individual modes. Overall response mode stays STUB because CV is mocked; mixed-provider banner makes this explicit. No fake REAL CV provider is configured. Provider failures are controlled review/error paths, not successful comparisons. See README for exact commands. Direct application-factory dependency injection remains available to future M3 providers.

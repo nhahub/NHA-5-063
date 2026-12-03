@@ -1,0 +1,544 @@
+{
+  "decisions": [
+    {
+      "request": {
+        "decision_id": "SMOKE-ACCEPT",
+        "listing_id": "DEMO-LST-002",
+        "suggestion_id": "SUG-c30ac791d2e4aae99156",
+        "choice": "ACCEPT",
+        "decided_at": "2026-11-28T23:34:32.419135+00:00"
+      },
+      "http_status": 201,
+      "response": {
+        "decision_id": "SMOKE-ACCEPT",
+        "listing_id": "DEMO-LST-002",
+        "suggestion_id": "SUG-c30ac791d2e4aae99156",
+        "choice": "ACCEPT",
+        "suggestion_status": "ACCEPTED",
+        "persisted": true,
+        "published": false,
+        "replay": false
+      },
+      "replay_status": 201,
+      "replay_response": {
+        "decision_id": "SMOKE-ACCEPT",
+        "listing_id": "DEMO-LST-002",
+        "suggestion_id": "SUG-c30ac791d2e4aae99156",
+        "choice": "ACCEPT",
+        "suggestion_status": "ACCEPTED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "conflict_status": 409,
+      "conflict_response": {
+        "error": {
+          "code": "SUGGESTION_ALREADY_DECIDED",
+          "message": "This suggestion already has a different decision",
+          "details": null,
+          "planned_for": null,
+          "request_id": "d759847123cf4043"
+        }
+      },
+      "invalid_edit_status": null,
+      "checks": {
+        "decision 201": true,
+        "persisted": true,
+        "not published": true,
+        "terminal status": true,
+        "replay": true,
+        "conflict 409": true,
+        "EDIT invalid 422": true
+      },
+      "result": "PASS"
+    },
+    {
+      "request": {
+        "decision_id": "SMOKE-EDIT",
+        "listing_id": "DEMO-AR-002",
+        "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+        "choice": "EDIT",
+        "decided_at": "2026-11-28T23:34:32.424383+00:00",
+        "edited_text": "فستان أزرق"
+      },
+      "http_status": 201,
+      "response": {
+        "decision_id": "SMOKE-EDIT",
+        "listing_id": "DEMO-AR-002",
+        "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+        "choice": "EDIT",
+        "suggestion_status": "EDITED",
+        "persisted": true,
+        "published": false,
+        "replay": false
+      },
+      "replay_status": 201,
+      "replay_response": {
+        "decision_id": "SMOKE-EDIT",
+        "listing_id": "DEMO-AR-002",
+        "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+        "choice": "EDIT",
+        "suggestion_status": "EDITED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "conflict_status": 409,
+      "conflict_response": {
+        "error": {
+          "code": "SUGGESTION_ALREADY_DECIDED",
+          "message": "This suggestion already has a different decision",
+          "details": null,
+          "planned_for": null,
+          "request_id": "cf10ea7020f04527"
+        }
+      },
+      "invalid_edit_status": 422,
+      "checks": {
+        "decision 201": true,
+        "persisted": true,
+        "not published": true,
+        "terminal status": true,
+        "replay": true,
+        "conflict 409": true,
+        "EDIT invalid 422": true
+      },
+      "result": "PASS"
+    },
+    {
+      "request": {
+        "decision_id": "SMOKE-IGNORE",
+        "listing_id": "DEMO-UNI-001",
+        "suggestion_id": "SUG-025dc804a8aac10101c8",
+        "choice": "IGNORE",
+        "decided_at": "2026-11-28T23:34:32.429830+00:00"
+      },
+      "http_status": 201,
+      "response": {
+        "decision_id": "SMOKE-IGNORE",
+        "listing_id": "DEMO-UNI-001",
+        "suggestion_id": "SUG-025dc804a8aac10101c8",
+        "choice": "IGNORE",
+        "suggestion_status": "IGNORED",
+        "persisted": true,
+        "published": false,
+        "replay": false
+      },
+      "replay_status": 201,
+      "replay_response": {
+        "decision_id": "SMOKE-IGNORE",
+        "listing_id": "DEMO-UNI-001",
+        "suggestion_id": "SUG-025dc804a8aac10101c8",
+        "choice": "IGNORE",
+        "suggestion_status": "IGNORED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "conflict_status": 409,
+      "conflict_response": {
+        "error": {
+          "code": "SUGGESTION_ALREADY_DECIDED",
+          "message": "This suggestion already has a different decision",
+          "details": null,
+          "planned_for": null,
+          "request_id": "e2b0dd17b58346bd"
+        }
+      },
+      "invalid_edit_status": null,
+      "checks": {
+        "decision 201": true,
+        "persisted": true,
+        "not published": true,
+        "terminal status": true,
+        "replay": true,
+        "conflict 409": true,
+        "EDIT invalid 422": true
+      },
+      "result": "PASS"
+    }
+  ],
+  "reopened": [
+    {
+      "listing_id": "DEMO-LST-002",
+      "http_status": 200,
+      "record": {
+        "mode": "STUB",
+        "banner": "MIXED PROVIDERS - at least one provider is STUB; not real multimodal inference.",
+        "listing": {
+          "listing_id": "DEMO-LST-002",
+          "product_id": "SYNTHETIC-DEMO-LST-002",
+          "image_path_or_upload_ref": "upload://synthetic/DEMO-LST-002.jpg",
+          "seller_title": "  Red   shirt  ",
+          "seller_description": null,
+          "seller_category": null
+        },
+        "assessment": {
+          "listing_id": "DEMO-LST-002",
+          "mismatch_report": {
+            "listing_id": "DEMO-LST-002",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.93,
+                "image_value": "apparel",
+                "text_value": "apparel"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "day6-cc89b9419c8d",
+            "provider_meta": {
+              "provider_name": "real_mismatch",
+              "mode": "REAL",
+              "is_stub": false,
+              "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "IMAGE_DETAIL_TYPE_DRESS",
+            "NLP_DETAIL_TYPE_SHIRT"
+          ],
+          "assessed_at": "2026-11-28T23:34:32.339965Z",
+          "mode": "STUB"
+        },
+        "suggested_fixes": [
+          {
+            "suggestion_id": "SUG-c30ac791d2e4aae99156",
+            "listing_id": "DEMO-LST-002",
+            "field": "COLOR",
+            "original_text": "  Red   shirt  ",
+            "proposed_text": "  Blue   shirt  ",
+            "reason_code": "COLOR_CONFLICT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "status": "PROPOSED"
+          }
+        ],
+        "suggestion_views": [
+          {
+            "suggestion_id": "SUG-c30ac791d2e4aae99156",
+            "field": "COLOR",
+            "kind": "REPLACEMENT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "template_version": "1",
+            "reason_code": "COLOR_CONFLICT",
+            "status": "PROPOSED",
+            "requires_seller_decision": true,
+            "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+          }
+        ],
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "replay_status": 201,
+      "replay": {
+        "decision_id": "SMOKE-ACCEPT",
+        "listing_id": "DEMO-LST-002",
+        "suggestion_id": "SUG-c30ac791d2e4aae99156",
+        "choice": "ACCEPT",
+        "suggestion_status": "ACCEPTED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "history_http_status": 200,
+      "history": {
+        "listing_id": "DEMO-LST-002",
+        "decisions": [
+          {
+            "decision_id": "SMOKE-ACCEPT",
+            "listing_id": "DEMO-LST-002",
+            "suggestion_id": "SUG-c30ac791d2e4aae99156",
+            "choice": "ACCEPT",
+            "edited_text": null,
+            "decided_at": "2026-11-28T23:34:32.419135Z"
+          }
+        ],
+        "effective_status": {
+          "SUG-c30ac791d2e4aae99156": "ACCEPTED"
+        },
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "checks": {
+        "GET after restart": true,
+        "assessment unchanged": true,
+        "title unchanged": true,
+        "decision replay after restart": true,
+        "decision history after restart": true
+      },
+      "result": "PASS"
+    },
+    {
+      "listing_id": "DEMO-AR-002",
+      "http_status": 200,
+      "record": {
+        "mode": "STUB",
+        "banner": "MIXED PROVIDERS - at least one provider is STUB; not real multimodal inference.",
+        "listing": {
+          "listing_id": "DEMO-AR-002",
+          "product_id": "SYNTHETIC-DEMO-AR-002",
+          "image_path_or_upload_ref": "upload://synthetic/DEMO-AR-002.jpg",
+          "seller_title": "  فُسْتَان أَحْمَر  ",
+          "seller_description": null,
+          "seller_category": null
+        },
+        "assessment": {
+          "listing_id": "DEMO-AR-002",
+          "mismatch_report": {
+            "listing_id": "DEMO-AR-002",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "apparel",
+                "text_value": "apparel"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "day6-cc89b9419c8d",
+            "provider_meta": {
+              "provider_name": "real_mismatch",
+              "mode": "REAL",
+              "is_stub": false,
+              "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "IMAGE_DETAIL_TYPE_DRESS",
+            "NLP_DETAIL_TYPE_DRESS"
+          ],
+          "assessed_at": "2026-11-28T23:34:32.398684Z",
+          "mode": "STUB"
+        },
+        "suggested_fixes": [
+          {
+            "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+            "listing_id": "DEMO-AR-002",
+            "field": "COLOR",
+            "original_text": "  فُسْتَان أَحْمَر  ",
+            "proposed_text": "  فُسْتَان أزرق  ",
+            "reason_code": "COLOR_CONFLICT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "status": "PROPOSED"
+          }
+        ],
+        "suggestion_views": [
+          {
+            "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+            "field": "COLOR",
+            "kind": "REPLACEMENT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "template_version": "1",
+            "reason_code": "COLOR_CONFLICT",
+            "status": "PROPOSED",
+            "requires_seller_decision": true,
+            "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+          }
+        ],
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "replay_status": 201,
+      "replay": {
+        "decision_id": "SMOKE-EDIT",
+        "listing_id": "DEMO-AR-002",
+        "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+        "choice": "EDIT",
+        "suggestion_status": "EDITED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "history_http_status": 200,
+      "history": {
+        "listing_id": "DEMO-AR-002",
+        "decisions": [
+          {
+            "decision_id": "SMOKE-EDIT",
+            "listing_id": "DEMO-AR-002",
+            "suggestion_id": "SUG-c7959cd2b450daa6f1d8",
+            "choice": "EDIT",
+            "edited_text": "فستان أزرق",
+            "decided_at": "2026-11-28T23:34:32.424383Z"
+          }
+        ],
+        "effective_status": {
+          "SUG-c7959cd2b450daa6f1d8": "EDITED"
+        },
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "checks": {
+        "GET after restart": true,
+        "assessment unchanged": true,
+        "title unchanged": true,
+        "decision replay after restart": true,
+        "decision history after restart": true
+      },
+      "result": "PASS"
+    },
+    {
+      "listing_id": "DEMO-UNI-001",
+      "http_status": 200,
+      "record": {
+        "mode": "STUB",
+        "banner": "MIXED PROVIDERS - at least one provider is STUB; not real multimodal inference.",
+        "listing": {
+          "listing_id": "DEMO-UNI-001",
+          "product_id": "SYNTHETIC-DEMO-UNI-001",
+          "image_path_or_upload_ref": "upload://synthetic/DEMO-UNI-001.jpg",
+          "seller_title": "Café 👗 Red Dress ✨",
+          "seller_description": null,
+          "seller_category": null
+        },
+        "assessment": {
+          "listing_id": "DEMO-UNI-001",
+          "mismatch_report": {
+            "listing_id": "DEMO-UNI-001",
+            "attributes": [
+              {
+                "name": "PRODUCT_TYPE",
+                "status": "MATCH",
+                "reason_code": "TYPE_MATCH",
+                "severity": "NONE",
+                "confidence": 0.91,
+                "image_value": "apparel",
+                "text_value": "apparel"
+              },
+              {
+                "name": "COLOR",
+                "status": "MISMATCH",
+                "reason_code": "COLOR_CONFLICT",
+                "severity": "MAJOR",
+                "confidence": 0.9,
+                "image_value": "blue",
+                "text_value": "red"
+              }
+            ],
+            "rule_version": "day6-cc89b9419c8d",
+            "provider_meta": {
+              "provider_name": "real_mismatch",
+              "mode": "REAL",
+              "is_stub": false,
+              "note": "M1 deterministic rules with M2 canonical mapping; confidence threshold provisional"
+            }
+          },
+          "overall_severity": "MAJOR",
+          "inconsistency_level": "SINGLE_ATTRIBUTE",
+          "review_state": "NEEDS_REVIEW",
+          "evidence_flags": [
+            "IMAGE_DETAIL_TYPE_DRESS",
+            "NLP_DETAIL_TYPE_DRESS"
+          ],
+          "assessed_at": "2026-11-28T23:34:32.411775Z",
+          "mode": "STUB"
+        },
+        "suggested_fixes": [
+          {
+            "suggestion_id": "SUG-025dc804a8aac10101c8",
+            "listing_id": "DEMO-UNI-001",
+            "field": "COLOR",
+            "original_text": "Café 👗 Red Dress ✨",
+            "proposed_text": "Café 👗 Blue Dress ✨",
+            "reason_code": "COLOR_CONFLICT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "status": "PROPOSED"
+          }
+        ],
+        "suggestion_views": [
+          {
+            "suggestion_id": "SUG-025dc804a8aac10101c8",
+            "field": "COLOR",
+            "kind": "REPLACEMENT",
+            "template_id": "COLOR_CONFLICT_REPLACE_V1",
+            "template_version": "1",
+            "reason_code": "COLOR_CONFLICT",
+            "status": "PROPOSED",
+            "requires_seller_decision": true,
+            "explanation": "Proposed title with the colour word replaced by the colour suggested by the image evidence. A proposal for human review, not a verified fact."
+          }
+        ],
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "replay_status": 201,
+      "replay": {
+        "decision_id": "SMOKE-IGNORE",
+        "listing_id": "DEMO-UNI-001",
+        "suggestion_id": "SUG-025dc804a8aac10101c8",
+        "choice": "IGNORE",
+        "suggestion_status": "IGNORED",
+        "persisted": true,
+        "published": false,
+        "replay": true
+      },
+      "history_http_status": 200,
+      "history": {
+        "listing_id": "DEMO-UNI-001",
+        "decisions": [
+          {
+            "decision_id": "SMOKE-IGNORE",
+            "listing_id": "DEMO-UNI-001",
+            "suggestion_id": "SUG-025dc804a8aac10101c8",
+            "choice": "IGNORE",
+            "edited_text": null,
+            "decided_at": "2026-11-28T23:34:32.429830Z"
+          }
+        ],
+        "effective_status": {
+          "SUG-025dc804a8aac10101c8": "IGNORED"
+        },
+        "storage": {
+          "kind": "SqliteRepository",
+          "durable": true
+        }
+      },
+      "checks": {
+        "GET after restart": true,
+        "assessment unchanged": true,
+        "title unchanged": true,
+        "decision replay after restart": true,
+        "decision history after restart": true
+      },
+      "result": "PASS"
+    }
+  ]
+}

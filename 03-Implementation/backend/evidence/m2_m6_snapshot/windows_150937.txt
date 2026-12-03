@@ -1,0 +1,415 @@
+    for i,l in enumerate(labels):
+        tp=cm[i][i]; fn=sum(cm[i])-tp; fp=sum(row[i] for row in cm)-tp
+        precision=tp/(tp+fp) if tp+fp else 0.0
+        recall=tp/(tp+fn) if tp+fn else 0.0
+        f1=2*precision*recall/(precision+recall) if precision+recall else 0.0
+        per[str(l)]={'precision':precision,'recall':recall,'f1':f1,'support':tp+fn}
+    return {'n':n,'accuracy':correct/n,'macro_f1':sum(v['f1'] for v in per.values())/len(per),
+            'labels':labels,'confusion_matrix':cm,'per_class':per}
+
+def binary_metrics(y_true,y_pred,positive='MISMATCH'):
+    if len(y_true)!=len(y_pred) or not y_true: raise ValueError('Nonempty equal-length arrays required')
+    tp=sum(a==positive and b==positive for a,b in zip(y_true,y_pred))
+    fp=sum(a!=positive and b==positive for a,b in zip(y_true,y_pred))
+    fn=sum(a==positive and b!=positive for a,b in zip(y_true,y_pred))
+    tn=sum(a!=positive and b!=positive for a,b in zip(y_true,y_pred))
+    pr=tp/(tp+fp) if tp+fp else 0.0; re=tp/(tp+fn) if tp+fn else 0.0
+    return {'n':len(y_true),'tp':tp,'fp':fp,'fn':fn,'tn':tn,'precision':pr,'recall':re,
+            'f1':2*pr*re/(pr+re) if pr+re else 0.0,'false_positive_rate':fp/(fp+tn) if fp+tn else None}
+
+def expected_calibration_error(y_true,y_pred,confidences,bins=10):
+    if not (len(y_true)==len(y_pred)==len(confidences)) or not y_true: raise ValueError('Invalid lengths')
+    if bins<1 or any(not 0<=float(c)<=1 for c in confidences): raise ValueError('Invalid confidence')
+    n=len(y_true); result=0.; details=[]
+    for b in range(bins):
+        ids=[i for i,c in enumerate(confidences) if (b/bins<=c<(b+1)/bins or b==bins-1 and c==1)]
+        if not ids: continue
+        acc=sum(y_true[i]==y_pred[i] for i in ids)/len(ids)
+        conf=sum(confidences[i] for i in ids)/len(ids)
+        result+=len(ids)/n*abs(acc-conf)
+        details.append({'bin':b,'count':len(ids),'accuracy':acc,'mean_confidence':conf})
+    return {'ece':result,'bins':details,'n':n}
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python -m pip install pytest
+Collecting pytest
+  Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Collecting colorama>=0.4
+  Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting iniconfig>=2
+  Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting packaging>=24
+  Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Collecting pluggy<2,>=1.6
+  Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting pygments>=2.15
+  Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, colorama, pytest
+Successfully installed colorama-0.4.6 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+
+[notice] A new release of pip available: 22.3 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q qa/evaluation/test_independent_evaluation.py qa/evaluation/test_master5_protocol.py qa/evaluation/test_cv_type_manifest_gate.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_original_tests.txt
+.................                                                        [100%]
+17 passed in 0.64s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> Copy-Item qa\evaluation\metrics.py qa\evaluation\metrics.py.bak
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> Copy-Item qa\evaluation\evaluate_predictions.py qa\evaluation\evaluate_predictions.py.bak
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> @'
+>> from pathlib import Path
+>> 
+>> p = Path("qa/evaluation/metrics.py")
+>> source = p.read_text(encoding="utf-8")
+>> 
+>> start = source.index("def binary_metrics(")
+>> end = source.index("def expected_calibration_error(", start)
+>> 
+>> replacement = """def binary_metrics(y_true, y_pred, positive='MISMATCH'):
+>>     if len(y_true) != len(y_pred) or not y_true:
+>>         raise ValueError('Nonempty equal-length arrays required')
+>> 
+>>     truth = [str(x).strip().upper() for x in y_true]
+>>     pred = [str(x).strip().upper() for x in y_pred]
+>>     positive = positive.strip().upper()
+>> 
+>>     valid = {'MATCH', 'MISMATCH'}
+>> 
+>>     if positive not in valid:
+>>         raise ValueError('Invalid positive label')
+>> 
+>>     if not set(truth).issubset(valid):
+>>         raise ValueError('Ground truth must be determined')
+>> 
+>>     if not set(pred).issubset(valid | {'UNDETERMINED'}):
+>>         raise ValueError('Invalid prediction label')
+>> 
+>>     pairs = [(a, b) for a, b in zip(truth, pred)
+>>              if b in valid]
+>> 
+>>     n = len(truth)
+>>     covered = len(pairs)
+>>     unknown = n - covered
+>> 
+>>     tp = sum(a == positive and b == positive for a, b in pairs)
+>>     fp = sum(a != positive and b == positive for a, b in pairs)
+>>     fn = sum(a == positive and b != positive for a, b in pairs)
+>>     tn = sum(a != positive and b != positive for a, b in pairs)
+>> 
+>>     pr = tp / (tp + fp) if tp + fp else 0.0
+>>     re = tp / (tp + fn) if tp + fn else 0.0
+>> 
+>>     return {
+>>         'n': n,
+>>         'covered': covered,
+>>         'undetermined': unknown,
+>>         'coverage': covered / n,
+>>         'undetermined_rate': unknown / n,
+>>         'accuracy': (tp + tn) / n,
+>>         'covered_accuracy': (tp + tn) / covered if covered else None,
+>>         'tp': tp,
+>>         'fp': fp,
+>>         'fn': fn,
+>>         'tn': tn,
+>>         'precision': pr if covered else None,
+>>         'recall': re if covered else None,
+>>         'f1': (2 * pr * re / (pr + re) if pr + re else 0.0)
+>>               if covered else None,
+>>         'false_positive_rate': fp / (fp + tn) if fp + tn else None,
+>>         'confusion_matrix': [[tn, fp], [fn, tp]]
+>>     }
+>> 
+>> 
+>> """
+>> 
+>> p.write_text(
+>>     source[:start] + replacement + source[end:],
+>>     encoding="utf-8"
+>> )
+>> 
+>> print("Binary metrics patch applied successfully")
+>> '@ | python -
+Binary metrics patch applied successfully
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> @'
+>> import pytest
+>> from metrics import binary_metrics
+>> 
+>> 
+>> def test_lowercase_labels():
+>>     r = binary_metrics(
+>>         ["match", "mismatch"],
+>>         ["match", "mismatch"]
+>>     )
+>>     assert r["accuracy"] == 1.0
+>>     assert r["tp"] == 1
+>>     assert r["tn"] == 1
+>> 
+>> 
+>> def test_undetermined_is_not_match():
+>>     r = binary_metrics(
+>>         ["MATCH", "MISMATCH"],
+>>         ["UNDETERMINED", "MISMATCH"]
+>>     )
+>>     assert r["tn"] == 0
+>>     assert r["coverage"] == 0.5
+>>     assert r["undetermined_rate"] == 0.5
+>>     assert r["accuracy"] == 0.5
+>>     assert r["covered_accuracy"] == 1.0
+>> 
+>> 
+>> def test_all_undetermined():
+>>     r = binary_metrics(
+>>         ["MATCH", "MISMATCH"],
+>>         ["UNDETERMINED", "UNDETERMINED"]
+>>     )
+>>     assert r["coverage"] == 0.0
+>>     assert r["accuracy"] == 0.0
+>>     assert r["covered_accuracy"] is None
+>> 
+>> 
+>> def test_invalid_prediction():
+>>     with pytest.raises(ValueError):
+>>         binary_metrics(["MATCH"], ["UNKNOWN_LABEL"])
+>> 
+>> 
+>> def test_ambiguous_ground_truth():
+>>     with pytest.raises(ValueError):
+>>         binary_metrics(["UNDETERMINED"], ["MATCH"])
+>> '@ | Set-Content qa\evaluation\test_metrics_regression.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q qa/evaluation/test_independent_evaluation.py qa/evaluation/test_master5_protocol.py qa/evaluation/test_cv_type_manifest_gate.py qa/evaluation/test_metrics_regression.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_patched_tests.txt
+......................                                                   [100%]
+22 passed in 2.37s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all = Import-Csv manual_visual_review.csv
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Human Approval Status:"
+Human Approval Status:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object human_approval |
+>> Select-Object Name, Count
+
+Name    Count
+----    -----
+PENDING    60
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Manual Image Leakage:"
+Manual Image Leakage:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object cross_split_exact_duplicate |
+>> Select-Object Name, Count
+
+Name  Count
+----  -----
+False    60
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Review Admission:"
+Review Admission:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Group-Object proposed_admission |
+>> Select-Object Name, Count
+
+Name            Count
+----            -----
+HOLD               24
+CANDIDATE_ADMIT    36
+
+
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all = Import-Csv manual_visual_review.csv
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> $all | Select-Object `
+>> manual_case_id, `
+>> source_product_id, `
+>> split, `
+>> seller_title, `
+>> image_ref, `
+>> @{Name="predicted_category_verdict";Expression={""}}, `
+>> @{Name="predicted_color_verdict";Expression={""}}, `
+>> @{Name="model_version";Expression={""}}, `
+>> @{Name="is_stub";Expression={""}} |
+>> Export-Csv evaluation\manual_predictions_template.csv `
+>> -NoTypeInformation -Encoding UTF8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Get-FileHash manual_visual_review.csv, `
+>> evaluation\category_evaluation.csv, `
+>> evaluation\color_evaluation.csv, `
+>> evaluation\full_listing_evaluation.csv `
+>> -Algorithm SHA256 |
+>> Export-Csv evidence\candidate_ground_truth_hashes.csv `
+>> -NoTypeInformation -Encoding UTF8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Prediction Template Cases:"
+Prediction Template Cases:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> (Import-Csv evaluation\manual_predictions_template.csv).Count
+60
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Write-Host "Ground Truth Hashes:"
+Ground Truth Hashes:
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> (Import-Csv evidence\candidate_ground_truth_hashes.csv).Count
+4
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import csv
+>> from collections import Counter
+>> from pathlib import Path
+>> 
+>> 
+>> def validate_ground_truth(rows):
+>>     if not rows:
+>>         raise ValueError("Empty ground truth")
+>> 
+>>     ids = set()
+>> 
+>>     for row in rows:
+>>         case_id = row["manual_case_id"]
+>> 
+>>         if not case_id or case_id in ids:
+>>             raise ValueError("Invalid or duplicate case ID")
+>> 
+>>         ids.add(case_id)
+>> 
+>>         if row["split"].lower() != "test":
+>>             raise ValueError("Non-test case: " + case_id)
+>> 
+>>         if row["cross_split_exact_duplicate"].lower() != "false":
+>>             raise ValueError("Image leakage: " + case_id)
+>> 
+>>         if row["human_approval"].upper() != "APPROVED":
+>>             raise ValueError("Pending approval: " + case_id)
+>> 
+>>         if not row.get("reviewer_id", "").strip():
+>>             raise ValueError("Missing reviewer: " + case_id)
+>> 
+>>         if row["reviewer_id"] == row.get("author_id"):
+>>             raise ValueError("Independent reviewer required: " + case_id)
+>> 
+>>     return True
+>> 
+>> 
+>> def main():
+>>     path = Path("manual_visual_review.csv")
+>> 
+>>     with path.open(encoding="utf-8-sig", newline="") as f:
+>>         rows = list(csv.DictReader(f))
+>> 
+>>     print("Total cases:", len(rows))
+>>     print("Approval:", dict(Counter(
+>>         r["human_approval"] for r in rows
+>>     )))
+>> 
+>>     try:
+>>         validate_ground_truth(rows)
+>>     except ValueError as exc:
+>>         print("EVALUATION BLOCKED:", exc)
+>>         raise SystemExit(2)
+>> 
+>>     print("GROUND TRUTH GATE PASSED")
+>> 
+>> 
+>> if __name__ == "__main__":
+>>     main()
+>> '@ | Set-Content .\m6_engine_temp\qa\evaluation\manual_gate.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\m6_engine_temp\qa\evaluation\manual_gate.py
+Total cases: 60
+Approval: {'PENDING': 60}
+EVALUATION BLOCKED: Pending approval: MAN-000001
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> @'
+>> import pytest
+>> from manual_gate import validate_ground_truth
+>> 
+>> 
+>> def valid_case():
+>>     return {
+>>         "manual_case_id": "TEST-001",
+>>         "split": "test",
+>>         "cross_split_exact_duplicate": "False",
+>>         "human_approval": "APPROVED",
+>>         "reviewer_id": "TEST_REVIEWER",
+>>         "author_id": "TEST_AUTHOR"
+>>     }
+>> 
+>> 
+>> def test_approved_case():
+>>     assert validate_ground_truth([valid_case()])
+>> 
+>> 
+>> def test_pending_approval():
+>>     row = valid_case()
+>>     row["human_approval"] = "PENDING"
+>>     with pytest.raises(ValueError, match="Pending approval"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_image_leakage():
+>>     row = valid_case()
+>>     row["cross_split_exact_duplicate"] = "True"
+>>     with pytest.raises(ValueError, match="Image leakage"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_same_reviewer_and_author():
+>>     row = valid_case()
+>>     row["reviewer_id"] = row["author_id"]
+>>     with pytest.raises(ValueError, match="Independent reviewer"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_missing_reviewer():
+>>     row = valid_case()
+>>     row["reviewer_id"] = ""
+>>     with pytest.raises(ValueError, match="Missing reviewer"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_non_test_split():
+>>     row = valid_case()
+>>     row["split"] = "train"
+>>     with pytest.raises(ValueError, match="Non-test case"):
+>>         validate_ground_truth([row])
+>> 
+>> 
+>> def test_duplicate_case():
+>>     with pytest.raises(ValueError, match="duplicate"):
+>>         validate_ground_truth([valid_case(), valid_case()])
+>> 
+>> 
+>> def test_empty_ground_truth():
+>>     with pytest.raises(ValueError, match="Empty ground truth"):
+>>         validate_ground_truth([])
+>> '@ | Set-Content .\m6_engine_temp\qa\evaluation\test_manual_gate.py -Encoding utf8
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `                                                                                                                                      
+>> qa/evaluation/test_cv_type_manifest_gate.py `                                                                                                                                 
+>> qa/evaluation/test_metrics_regression.py `                                                                                                                                    
+>> qa/evaluation/test_manual_gate.py 2>&1 |                                                                                                                                      
+>> Tee-Object -FilePath ..\evidence\m6_gate_tests.txt                                                                                                                            
+..............................                                           [100%]
+30 passed in 1.99s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> Expand-Archive -Path "$HOME\Downloads\SmartListing_M6_Manual_Adapter.zip" -DestinationPath ".\m6_engine_temp\qa\evaluation" -Force
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> python .\m6_engine_temp\qa\evaluation\manual_evaluate.py
+Candidate category: 57
+Candidate color: 36
+Candidate full listing: 36
+Cross-split exact duplicate groups (global): 334
+PREPARATION ONLY - no model metrics
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> cd .\m6_engine_temp
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> $env:PYTHONPATH = "$PWD\qa\evaluation"
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> python -m pytest -q `
+>> qa/evaluation/test_independent_evaluation.py `
+>> qa/evaluation/test_master5_protocol.py `
+>> qa/evaluation/test_cv_type_manifest_gate.py `
+>> qa/evaluation/test_metrics_regression.py `
+>> qa/evaluation/test_manual_gate.py `
+>> qa/evaluation/test_manual_evaluate.py 2>&1 |
+>> Tee-Object -FilePath ..\evidence\m6_final_evaluation_tests.txt
+.......................................                                  [100%]
+39 passed in 0.67s
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> 
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review\m6_engine_temp> cd ..
+(.venv) PS C:\Users\PCCV\Downloads\SmartListing_M2_M6_Visual_Audit\M2_M6_visual_review> 

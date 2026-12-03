@@ -1,0 +1,15 @@
+{
+  "integrity": "ok",
+  "foreign_key_violations": [],
+  "counts": {
+    "schema_migrations": 1,
+    "listings": 1,
+    "assessments": 1,
+    "assessment_findings": 2,
+    "assessment_evidence_flags": 2,
+    "suggested_fixes": 0,
+    "assessment_suggested_fixes": 0,
+    "seller_decisions": 0
+  },
+  "note": "Historical demo snapshot from uploaded DB and WAL; not active runtime database."
+}
