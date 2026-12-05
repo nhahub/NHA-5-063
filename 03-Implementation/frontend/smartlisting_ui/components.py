@@ -142,7 +142,7 @@ def analysis_card(
         '<div><p class="sl-eyebrow">Step 2 · Analysis</p>'
         f'<h2 id="sl-analysis-title">{"Analysis complete" if finished else "Analyzing listing…"}</h2>'
         "<p>Comparing what the image shows with what your text claims.</p>"
-        f'<div class="sl-chips"><span class="sl-chip"><b>{esc(title)}</b></span>'
+        f'<div class="sl-chips"><span class="sl-chip"><b data-sl-verbatim>{esc(title)}</b></span>'
         f'<span class="sl-chip">{esc(category)}</span></div></div></div>'
         '<div class="sl-analysis-body">'
         f'<div class="sl-progress-meta"><span>{esc(stage_label)}</span><span>{percent}%</span></div>'
@@ -199,7 +199,8 @@ def listing_card(
         media = '<div class="noimg" role="img" aria-label="Image preview unavailable">Image preview is not available for stored listings.</div>'
 
     def kv(label: str, value: Optional[str]) -> str:
-        return f'<div class="sl-kv"><dt>{esc(label)}</dt><dd>{esc(value) if value else "—"}</dd></div>'
+        verbatim = " data-sl-verbatim" if label in ("Title", "Description") else ""
+        return f'<div class="sl-kv"><dt>{esc(label)}</dt><dd{verbatim}>{esc(value) if value else "—"}</dd></div>'
 
     return (
         '<div class="sl-panel sl-listing"><h2>Submitted listing</h2>'
@@ -270,9 +271,9 @@ def suggested_label() -> str:
 def review_note_pane(note: str, explanation: str, title: str) -> str:
     return (
         '<div class="sl-pane"><div class="sl-pane-label">Review note <span class="sl-tag">not for publishing</span></div>'
-        f'<div class="sl-box">{esc(note)}</div>'
+        f'<div class="sl-box sl-review-note">{esc(note)}</div>'
         f'<p class="sl-fine">{esc(explanation)}</p>'
-        f'<p class="sl-fine">Current title: {esc(title)}</p></div>'
+        f'<p class="sl-fine">Current title: <span data-sl-verbatim>{esc(title)}</span></p></div>'
     )
 
 

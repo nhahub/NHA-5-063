@@ -1,6 +1,8 @@
 """Review queue: listings the service routed to review (FR-019)."""
 from __future__ import annotations
 
+from ..i18n import t, localize_html
+
 from datetime import datetime
 
 import streamlit as st
@@ -43,17 +45,17 @@ def _reasons(result: ResultView) -> str:
 
 def render(state: AppState, client: ApiClient, settings: Settings) -> None:
     st.html(
-        '<section class="sl-hero"><p class="sl-eyebrow">Catalog review</p>'
-        "<h1>Review queue</h1><p>Listings the service routed to a person, most urgent first.</p></section>"
+        localize_html('<section class="sl-hero"><p class="sl-eyebrow">Catalog review</p>'
+        "<h1>Review queue</h1><p>Listings the service routed to a person, most urgent first.</p></section>")
     )
     st.session_state.setdefault(K_STATE, state.queue.state)
     st.session_state.setdefault(K_SORT, state.queue.sort)
 
     with st.container(key="sl_card_queue"):
         filters = st.columns([1, 1, 1.5])
-        filters[0].selectbox("Show", list(_STATES), format_func=_STATES.get, key=K_STATE, on_change=_reset_page, args=(state,))
-        filters[1].selectbox("Sort by", list(_SORTS), format_func=_SORTS.get, key=K_SORT, on_change=_reset_page, args=(state,))
-        filters[2].text_input("Search this page", key=K_SEARCH, placeholder="Listing title or ID")
+        filters[0].selectbox(t("Show"), list(_STATES), format_func=lambda v: t(_STATES[v]), key=K_STATE, on_change=_reset_page, args=(state,))
+        filters[1].selectbox(t("Sort by"), list(_SORTS), format_func=lambda v: t(_SORTS[v]), key=K_SORT, on_change=_reset_page, args=(state,))
+        filters[2].text_input(t("Search this page"), key=K_SEARCH, placeholder=t("Listing title or ID"))
 
         size = settings.queue_page_size
         try:
@@ -65,8 +67,8 @@ def render(state: AppState, client: ApiClient, settings: Settings) -> None:
                 offset=state.queue.page * size,
             )
         except ApiError as exc:
-            st.html(ui.inline_alert("danger", "The queue could not be loaded", exc.seller_message(client.base_url)))
-            st.button("Try again", key="w_queue_retry")
+            st.html(localize_html(ui.inline_alert("danger", "The queue could not be loaded", exc.seller_message(client.base_url))))
+            st.button(t("Try again"), key="w_queue_retry")
             return
 
         items = [(r, parse_listing(item)) for item in body.get("items") or [] for r in [item]]
@@ -81,13 +83,13 @@ def render(state: AppState, client: ApiClient, settings: Settings) -> None:
         if not items:
             title = "No listings match this search" if query else "No resolved reviews yet" if state.queue.state == "RESOLVED" else "Nothing is waiting for review"
             detail = "Try another title or listing ID. Search applies to the currently loaded page." if query else "Listings routed to review will appear here."
-            st.html(ui.empty_state(title, detail))
+            st.html(localize_html(ui.empty_state(title, detail)))
         for _, parsed in items:
             resolved = resolutions.get(parsed.listing_id)
             row, action = st.columns([6, 1], vertical_alignment="center")
             with row:
                 st.html(
-                    ui.queue_row(
+                    localize_html(ui.queue_row(
                         parsed.listing.title,
                         parsed.listing_id,
                         "Resolved" if resolved else QUEUE_LABELS.get(parsed.review_state, parsed.review_state),
@@ -95,15 +97,15 @@ def render(state: AppState, client: ApiClient, settings: Settings) -> None:
                         "None in recheck" if resolved else SEVERITY_LABELS.get(parsed.overall_severity, parsed.overall_severity),
                         "Both checked details agree" if resolved else _reasons(parsed),
                         _when(parsed.assessed_at),
-                    )
+                    ))
                 )
                 if resolved:
                     lo, hi = resolved['before_lower'], resolved['before_upper']
                     before = str(lo) if lo == hi else f'{lo}–{hi}'
-                    st.caption(f"Corrected: {resolved['corrected_title']} · Consistency: {before} → {resolved['after_score']}/100 · Original retained")
+                    st.caption(t(f"Corrected: {resolved['corrected_title']} · Consistency: {before} → {resolved['after_score']}/100 · Original retained"))
             with action:
                 st.button(
-                    "Open",
+                    t("Open"),
                     key=f"w_open_{parsed.listing_id}",
                     on_click=open_stored_listing,
                     args=(client, state, parsed.listing_id, parsed),
@@ -112,11 +114,11 @@ def render(state: AppState, client: ApiClient, settings: Settings) -> None:
         first = state.queue.page * size + 1 if items else 0
         last = state.queue.page * size + len(items)
         with st.container(horizontal=True, vertical_alignment="center"):
-            st.button("Previous", disabled=state.queue.page == 0, on_click=_page, args=(state, -1), key="w_prev")
-            st.button("Next", disabled=not body.get("has_more"), on_click=_page, args=(state, 1), key="w_next")
+            st.button(t("Previous"), disabled=state.queue.page == 0, on_click=_page, args=(state, -1), key="w_prev")
+            st.button(t("Next"), disabled=not body.get("has_more"), on_click=_page, args=(state, 1), key="w_next")
             if items:
-                st.caption(f"Showing {first}–{last} of {total}" + (" · search is limited to this page" if query else ""))
+                st.caption(t(f"Showing {first}–{last} of {total}" + (" · search is limited to this page" if query else "")))
         if body.get("scan_truncated"):
-            st.caption("The service stopped scanning early, so this list may be incomplete.")
+            st.caption(t("The service stopped scanning early, so this list may be incomplete."))
         if body.get("note"):
-            st.caption(str(body["note"]))
+            st.caption(t(str(body["note"])))
