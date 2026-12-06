@@ -149,11 +149,18 @@ def restore_comparison(client, listing_id):
 
 
 
-def report_html(result, history, comparison=None):
+def report_html(result, history, comparison=None, *, locale="en"):
     """Readable seller report; technical audit remains a separate JSON export."""
     from .seller_guide import seller_rows, seller_score, recommend
+    from .i18n import localize_html, t
     display=seller_score(result)
     advice=recommend(result)
+    def verbatim(value, tag=None):
+        value = escape(str(value))
+        if tag:
+            marker = ' data-sl-verbatim' if locale == 'ar' else ''
+            return f'<{tag}{marker}>{value}</{tag}>'
+        return f'<span data-sl-verbatim>{value}</span>' if locale == 'ar' else value
     def cell(v):
         return '<td>'+escape(str(v if v is not None else 'Not reported'))+'</td>'
     rows=''.join('<tr>'+''.join(cell(v) for v in (r.attribute,r.image.text,r.claim.text,r.status_label,r.image.note))+'</tr>' for r in seller_rows(result))
@@ -162,21 +169,24 @@ def report_html(result, history, comparison=None):
         label={'ACCEPT':'Accepted suggestion','EDIT':'Saved an edit','IGNORE':'Ignored suggestion'}.get(choice,'Recorded decision')
         saved=next((x for x in result.suggestions if x.suggestion_id==d.get('suggestion_id')),None)
         wording=d.get('edited_text') if choice=='EDIT' else saved.proposed_text if choice=='ACCEPT' and saved and saved.is_replacement else None
-        return '<li>'+escape(label)+((': '+escape(str(wording))) if wording else '')+'</li>'
+        return '<li>'+escape(t(label,locale))+((': '+verbatim(wording)) if wording else '')+'</li>'
     decisions=''.join(decision_text(d) for d in history.get('decisions',[]))
     compare=''
     if comparison:
         def score(side):
             v=comparison[side+'_score']
             return str(v['lower'])+'/100' if v['lower']==v['upper'] else 'Check incomplete'
-        compare='<h2>Before and after</h2><p>Before: '+escape(comparison['before_title'])+' · '+escape(score('before'))+'</p><p>After: '+escape(comparison['after_title'])+' · '+escape(score('after'))+'</p>'
+        compare='<h2>Before and after</h2><p>Before: '+verbatim(comparison['before_title'])+' · '+escape(score('before'))+'</p><p>After: '+verbatim(comparison['after_title'])+' · '+escape(score('after'))+'</p>'
         if comparison.get('after_provider_failure'):
             compare+='<p>The new check did not finish. Improvement has not been confirmed.</p>'
-    return ('<!doctype html><html lang="en"><meta charset="utf-8"><title>SmartListing quality report</title>'
+    markup = ('<!doctype html><html lang="en"><meta charset="utf-8"><title>SmartListing quality report</title>'
             '<style>body{font:16px system-ui;color:#172e29;max-width:900px;margin:40px auto;padding:20px}h1{font-size:30px}h2{font-size:20px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:9px;text-align:left}small{color:#53635f}@media print{body{margin:0}}</style>'
-            '<h1>SmartListing Copilot · Quality report</h1><p>Listing: '+escape(result.listing_id)+' · '+escape(result.assessed_at)+'</p><h2>'+escape(result.listing.title)+'</h2>'
+            '<h1>SmartListing Copilot · Quality report</h1><p>Listing: '+escape(result.listing_id)+' · '+escape(result.assessed_at)+'</p>'+verbatim(result.listing.title,'h2')+
             '<h2>Product type &amp; color: '+escape(display['label'])+'</h2><p>'+escape(display['detail'])+'</p>'
             '<p>Only type and color are measured. The report is not a guarantee of overall product quality. Nothing was published.</p>'
             '<table><thead><tr><th>Detail</th><th>Photo suggests</th><th>Title says</th><th>Result</th><th>Note</th></tr></thead><tbody>'+rows+'</tbody></table>'
             '<h2>Recommended next step</h2><p>'+escape(advice.headline)+'</p><p>'+escape(advice.explanation)+'</p><p>'+escape(advice.next_step)+'</p>'
-            '<h2>Your saved decisions</h2>' + ('<ul>'+decisions+'</ul>' if decisions else '<p>No decisions recorded.</p>') + compare + '</html>').encode('utf-8')
+            '<h2>Your saved decisions</h2>' + ('<ul>'+decisions+'</ul>' if decisions else '<p>No decisions recorded.</p>') + compare + '</html>')
+    if locale == 'ar':
+        markup = localize_html(markup, 'ar').replace('<html lang="en">', '<html lang="ar" dir="rtl">').replace('text-align:left','text-align:right')
+    return markup.encode('utf-8')

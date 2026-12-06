@@ -12,6 +12,7 @@ st.set_page_config(
 
 from smartlisting_ui import state as S  # noqa: E402
 from smartlisting_ui import theme  # noqa: E402
+from smartlisting_ui.i18n import LANG_KEY, RTL_CSS, set_language  # noqa: E402
 from smartlisting_ui.api import ApiClient  # noqa: E402
 from smartlisting_ui.screens import analysis, analytics, chrome, failure, form, queue, results  # noqa: E402
 from smartlisting_ui.settings import load_settings  # noqa: E402
@@ -28,6 +29,13 @@ def main() -> None:
     state = S.app_state()
 
     theme.inject()
+    with st.container(key="sl_language_control"):
+        locale = st.radio("Language / اللغة", ["en", "ar"],
+            format_func=lambda value: "العربية" if value == "ar" else "English",
+            key=LANG_KEY, horizontal=True, label_visibility="visible")
+    set_language(locale)
+    if locale == "ar":
+        st.html(RTL_CSS)
     status = chrome.service_status(settings)
     chrome.render(state, status)
 
