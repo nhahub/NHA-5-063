@@ -1,0 +1,449 @@
+Product details	بيانات المنتج
+Analysis	التحليل
+Review results	نتائج المراجعة
+Review progress	تقدم المراجعة
+Listing quality control	ضبط جودة بيانات المنتجات
+Make every product listing clearer and more consistent.	اجعل بيانات منتجاتك أوضح وأكثر اتساقًا.
+Check whether your product photo and title agree, then get clear suggestions on what to fix.	تحقق من توافق صورة المنتج مع عنوانه، واحصل على اقتراحات واضحة للتصحيح.
+Service offline	الخدمة غير متاحة
+Live analysis	تحليل مباشر
+Demo mode	وضع العرض التجريبي
+The analysis service is not reachable right now	خدمة التحليل غير متاحة حاليًا
+Ready to check your photo and title	جاهز للتحقق من الصورة والعنوان
+You are viewing demonstration results, not live product checks	هذه نتائج تجريبية وليست فحصًا مباشرًا للمنتجات
+Section	القسم
+Review a listing	مراجعة منتج
+Review queue	قائمة المراجعة
+Quality analytics	تحليلات الجودة
+Product information	معلومات المنتج
+All fields are required.	جميع الحقول مطلوبة.
+Product image	صورة المنتج
+Product image (required)	صورة المنتج (مطلوبة)
+(required)	(مطلوب)
+Product title	عنوان المنتج
+Product description	وصف المنتج
+Seller-stated category	الفئة التي يحددها البائع
+Select category	اختر الفئة
+Accessories	إكسسوارات
+Apparel	ملابس
+Footwear	أحذية
+Personal care	عناية شخصية
+Other	أخرى
+Black	أسود
+White	أبيض
+Grey / silver	رمادي / فضي
+Blue	أزرق
+Brown	بني
+Beige / nude	بيج / لحمي
+Red	أحمر
+Pink	وردي
+Purple	بنفسجي
+Green	أخضر
+Yellow	أصفر
+Orange	برتقالي
+Gold	ذهبي
+Multicolor	متعدد الألوان
+Replace image	استبدال الصورة
+Remove image	إزالة الصورة
+Size unavailable	الحجم غير متاح
+e.g. Men's white running sneakers	مثال: حذاء رياضي أبيض
+Enter seller-authored listing text	أدخل وصف المنتج الذي كتبه البائع
+Saved with the listing. Type and color are currently read from the title.	يُحفظ الوصف مع المنتج. يُستخرج النوع واللون حاليًا من العنوان.
+The five product classes the model was trained on.	الفئات الخمس التي تدرب عليها النموذج.
+Analyze listing →	تحليل المنتج ←
+Fill with sample listing	استخدام منتج تجريبي
+How it works	كيف يعمل النظام؟
+Read the image	قراءة الصورة
+Product type and color supported by the image.	استخراج نوع المنتج ولونه من الصورة.
+Read the listing text	قراءة بيانات المنتج
+Extract the type and color claimed in the title.	استخراج النوع واللون المذكورين في العنوان.
+Compare attributes	مقارنة السمات
+Explain match, mismatch or uncertainty.	توضيح التطابق أو الاختلاف أو عدم اليقين.
+Scope guardrails	نطاق الفحص وحدوده
+Product type and color only	نوع المنتج واللون فقط
+No size, material or price validation	لا يتم التحقق من المقاس أو الخامة أو السعر
+Fashion Product Images Small is the MVP dataset context	مجموعة Fashion Product Images Small هي سياق بيانات النسخة الأولية
+Analysis service not reachable	لا يمكن الاتصال بخدمة التحليل
+You can fill in the form now. Please try again later or contact support if the check is still unavailable.	يمكنك تعبئة النموذج الآن. حاول مجددًا لاحقًا أو تواصل مع الدعم إذا استمرت المشكلة.
+This image is larger than the 10 MB limit. Choose a smaller image.	تتجاوز الصورة الحد المسموح وهو 10 ميجابايت. اختر صورة أصغر.
+Only JPEG and PNG images can be analyzed.	يمكن تحليل صور JPEG وPNG فقط.
+This image cannot be analyzed. Replace it with a readable JPEG or PNG.	تعذر تحليل الصورة. استبدلها بصورة JPEG أو PNG قابلة للقراءة.
+Complete the required field highlighted above.	أكمل الحقل المطلوب الموضح أعلاه.
+Inputs validated	تم التحقق من المدخلات
+Image, title, description and category received.	تم استلام الصورة والعنوان والوصف والفئة.
+Reading the image	قراءة الصورة
+Reading the listing text	قراءة بيانات المنتج
+Type and color claims in the title.	النوع واللون المذكوران في العنوان.
+Comparing supported attributes	مقارنة السمات المدعومة
+Match, mismatch or uncertainty.	تطابق أو اختلاف أو عدم يقين.
+Validating inputs…	جارٍ التحقق من المدخلات…
+Reading the image and the listing text…	جارٍ قراءة الصورة والعنوان…
+Analysis complete	اكتمل التحليل
+Analyzing listing…	جارٍ تحليل المنتج…
+Step 2 · Analysis	الخطوة الثانية · التحليل
+Comparing what the image shows with what your text claims.	نقارن ما تظهره الصورة بما يذكره العنوان.
+Analysis progress	تقدم التحليل
+Duplicate submission is blocked while the analysis runs.	يُمنع تكرار الإرسال أثناء التحليل.
+Done	تم
+In progress	جارٍ التنفيذ
+Waiting	قيد الانتظار
+Failed	تعذر التنفيذ
+Skipped	تم التخطي
+Cancel	إلغاء
+Analysis cancelled. Your entries were kept. The service may still have recorded the request; nothing is published.	تم إلغاء التحليل والاحتفاظ بمدخلاتك. قد تكون الخدمة سجلت الطلب؛ لم يُنشر أي شيء.
+Analysis summary	ملخص التحليل
+Please review this listing	يرجى مراجعة بيانات المنتج
+Review this listing first	يرجى مراجعة هذا المنتج أولًا
+Review needed	تحتاج إلى مراجعة
+We found details that may not match your product photo.	وجدنا تفاصيل قد لا تتوافق مع صورة المنتج.
+Next step	الخطوة التالية
+Review details	مراجعة التفاصيل
+Check before publishing	التحقق قبل النشر
+No difference found	لم نجد اختلافًا
+Your photo and title agree on the details we checked.	تتوافق الصورة والعنوان في التفاصيل التي فحصناها.
+Checked	تم الفحص
+Could not finish the check	تعذر إكمال الفحص
+Try again before making changes.	أعد المحاولة قبل إجراء أي تغييرات.
+A few details need your confirmation	بعض التفاصيل تحتاج إلى تأكيدك
+Please check the highlighted information before making any changes.	تحقق من المعلومات الموضحة قبل إجراء أي تغييرات.
+Check details	تحقق من التفاصيل
+Copilot recommendation	توصية المساعد
+Recommended next step	الخطوة التالية الموصى بها
+What to do next	ماذا تفعل الآن؟
+Review the suggested change	راجع التغيير المقترح
+Check the product details	تحقق من تفاصيل المنتج
+Check both product details	تحقق من نوع المنتج ولونه
+Check which is correct.	تحقق من المعلومة الصحيحة.
+Review the proposed title below and save it only if it describes your actual product. Then check it again.	راجع العنوان المقترح أدناه واحفظه فقط إذا كان يصف منتجك الفعلي، ثم أعد فحصه.
+Check the actual product, correct the title or photo yourself, and run another check.	تحقق من المنتج الفعلي وصحح العنوان أو الصورة بنفسك، ثم أعد الفحص.
+A color-only change would leave the product type mismatch unresolved.	تغيير اللون وحده لا يحل اختلاف نوع المنتج.
+Verify the actual product type and color, correct the title and category or photo, then run another check.	تحقق من النوع واللون الفعليين وصحح العنوان والفئة أو الصورة، ثم أعد الفحص.
+Try the check again	أعد إجراء الفحص
+Part of the check was unavailable. The missing result is not a product error.	تعذر إجراء جزء من الفحص، والنتيجة الناقصة ليست خطأ في المنتج.
+Run the check again before changing your listing.	أعد الفحص قبل تغيير بيانات المنتج.
+Check the category	تحقق من الفئة
+The selected category may not match the photo.	قد لا تتطابق الفئة المختارة مع الصورة.
+Choose the correct category and run another check.	اختر الفئة الصحيحة ثم أعد الفحص.
+Use a clearer product photo	استخدم صورة أوضح للمنتج
+The current photo may make it difficult to check product details.	قد تجعل الصورة الحالية فحص تفاصيل المنتج صعبًا.
+Try a sharp photo with even lighting and a plain background.	استخدم صورة واضحة بإضاءة متوازنة وخلفية بسيطة.
+Your checked details agree	التفاصيل المفحوصة متطابقة
+The photo and title agree on the details we checked.	تتوافق الصورة والعنوان في التفاصيل التي فحصناها.
+Review any remaining product details before publishing elsewhere.	راجع بقية تفاصيل المنتج قبل النشر في أي مكان آخر.
+Check the actual product color. Edit the title only if you can verify it, or try a clearer photo.	تحقق من اللون الفعلي. عدّل العنوان فقط إذا تأكدت منه، أو استخدم صورة أوضح.
+Check the remaining details	تحقق من التفاصيل المتبقية
+Some details could not be confirmed from this photo and title.	تعذر تأكيد بعض التفاصيل من الصورة والعنوان الحاليين.
+Review the actual product and try a clearer photo or more specific title.	راجع المنتج الفعلي واستخدم صورة أوضح أو عنوانًا أدق.
+Part of the analysis could not run	تعذر إجراء جزء من التحليل
+Please try again. A service issue does not mean your listing is wrong.	أعد المحاولة. وجود مشكلة في الخدمة لا يعني أن بيانات المنتج خاطئة.
+Submitted listing	بيانات المنتج المُرسلة
+Title	العنوان
+Description	الوصف
+Image preview unavailable	معاينة الصورة غير متاحة
+Image preview is not available for stored listings.	معاينة الصورة غير متاحة للمنتجات المحفوظة.
+Photo and title check	مقارنة الصورة والعنوان
+We check the product type and color against your title. A possible color still needs your confirmation.	نفحص نوع المنتج ولونه مقارنة بالعنوان. اللون المحتمل لا يزال بحاجة إلى تأكيدك.
+Attribute	السمة
+Photo suggests	ما تشير إليه الصورة
+Your title says	ما يذكره العنوان
+Status	الحالة
+Product type	نوع المنتج
+Color	اللون
+Read from photo	مستخرج من الصورة
+Used in this check	مستخدم في هذا الفحص
+Agrees	متطابق
+Check difference	تحقق من الاختلاف
+Check the color	تحقق من اللون
+Check the product type	تحقق من نوع المنتج
+Please confirm	يرجى التأكيد
+Not in title	غير مذكور في العنوان
+Could not confirm	تعذر التأكيد
+Check the product photo	تحقق من صورة المنتج
+Several possible colors — please confirm	عدة ألوان محتملة — يرجى التأكيد
+Other readings differ — please confirm	تختلف القراءات الأخرى — يرجى التأكيد
+Combined visual estimate — please confirm	تقدير بصري مجمع — يرجى التأكيد
+Likely color — please confirm	لون مرجح — يرجى التأكيد
+Possible color — please confirm	لون محتمل — يرجى التأكيد
+Confirm the color	أكد اللون
+Confirm the product type	أكد نوع المنتج
+Add the color if known	أضف اللون إذا كان معلومًا
+Add the product type if known	أضف نوع المنتج إذا كان معلومًا
+The title does not clearly state this detail.	لا يذكر العنوان هذه المعلومة بوضوح.
+We could not confirm this detail. Please check the photo and title yourself.	تعذر تأكيد هذه المعلومة. تحقق من الصورة والعنوان بنفسك.
+Several colors look possible. Check the actual product or use a clearer photo.	توجد عدة ألوان محتملة. تحقق من المنتج الفعلي أو استخدم صورة أوضح.
+We could not determine the color reliably. Check the actual product or try a clearer photo.	تعذر تحديد اللون بشكل موثوق. تحقق من المنتج الفعلي أو استخدم صورة أوضح.
+Check the selected category	تحقق من الفئة المختارة
+The selected category may not match the photo. Choose the correct product category before relying on this listing.	قد لا تتوافق الفئة المختارة مع الصورة. اختر فئة المنتج الصحيحة قبل الاعتماد على بياناته.
+Check the photo	تحقق من الصورة
+The image was flagged as dark. Check lighting or use a clearer photo.	الصورة مظلمة. تحقق من الإضاءة أو استخدم صورة أوضح.
+The image was flagged as too bright. Check exposure.	الصورة شديدة السطوع. تحقق من التعريض الضوئي.
+The image was flagged as low resolution. Try a larger image.	دقة الصورة منخفضة. استخدم صورة أكبر.
+The image was flagged as blurred. Try a sharper photo.	الصورة غير واضحة. استخدم صورة أكثر حدة.
+The image was flagged as unreadable. Try a valid image file.	تعذرت قراءة الصورة. استخدم ملف صورة صالحًا.
+Listing consistency	اتساق بيانات المنتج
+Product type & color	نوع المنتج واللون
+Check incomplete	الفحص غير مكتمل
+A final score is not available until the remaining details can be checked.	لا تتوفر درجة نهائية حتى يتم التحقق من التفاصيل المتبقية.
+Only the product type and color are checked. This is not a guarantee of overall listing quality.	يتم فحص نوع المنتج واللون فقط. هذه ليست ضمانًا للجودة العامة لبيانات المنتج.
+The two checked details agree, but another review is still needed.	التفصيلان المفحوصان متطابقان، لكن لا تزال هناك حاجة إلى مراجعة إضافية.
+Suggested correction	التصحيح المقترح
+Check the wording against your product. Nothing is published automatically.	تأكد من أن الصياغة تصف منتجك. لا يتم نشر أي شيء تلقائيًا.
+Original	الأصلي
+Suggested	المقترح
+editable	قابل للتعديل
+Suggested title	العنوان المقترح
+Accept suggestion	قبول الاقتراح
+Save edit	حفظ التعديل
+Ignore	تجاهل
+You changed the wording. Use Save edit to keep your version.	غيّرت الصياغة. اختر حفظ التعديل للاحتفاظ بنسختك.
+Compare the new wording with the actual product before saving.	قارن الصياغة الجديدة بالمنتج الفعلي قبل الحفظ.
+Review note	ملاحظة للمراجعة
+not for publishing	ليست للنشر
+Check the product before changing its title.	تحقق من المنتج قبل تغيير عنوانه.
+Acknowledge note	تأكيد الاطلاع
+Dismiss	تجاهل الملاحظة
+Review note acknowledged	تم تأكيد الاطلاع على الملاحظة
+Suggestion accepted	تم قبول الاقتراح
+Your edit was saved	تم حفظ تعديلك
+Suggestion ignored	تم تجاهل الاقتراح
+No change was made to your listing.	لم يتم تغيير بيانات المنتج.
+Nothing was published and your original listing is unchanged.	لم يُنشر أي شيء، وبقيت بيانات المنتج الأصلية دون تغيير.
+Decision not saved	لم يتم حفظ القرار
+No suggestion available	لا يوجد اقتراح متاح
+We need more reliable information before suggesting a change. Check the actual product, then edit the listing if necessary.	نحتاج إلى معلومات أكثر موثوقية قبل اقتراح تعديل. تحقق من المنتج الفعلي ثم عدّل البيانات عند الحاجة.
+Check a saved correction or download your report	إعادة فحص تصحيح محفوظ أو تنزيل التقرير
+Reassess saved title	إعادة تقييم العنوان المحفوظ
+Reassessing the same image with your saved title…	جارٍ إعادة فحص الصورة نفسها باستخدام العنوان المحفوظ…
+Could not check the saved title. Please retry or reopen the listing.	تعذر فحص العنوان المحفوظ. أعد المحاولة أو افتح المنتج مجددًا.
+Before consistency / 100	الاتساق قبل التصحيح / 100
+After consistency / 100	الاتساق بعد التصحيح / 100
+No difference detected	لم يُكتشف اختلاف
+Needs a check	يحتاج إلى فحص
+Review first	يُراجع أولًا
+Review result	نتيجة المراجعة
+The new check could not finish. Improvement has not been confirmed.	تعذر إكمال الفحص الجديد. لم يتم تأكيد التحسن.
+Detail	التفصيل
+Result	النتيجة
+Not stated	غير مذكور
+Both checks are saved. Your original listing remains unchanged, and nothing was published.	تم حفظ الفحصين. بقيت البيانات الأصلية كما هي ولم يُنشر أي شيء.
+After saving a title correction, you can check it again. The report includes your saved decisions and results.	بعد حفظ تصحيح العنوان يمكنك فحصه مجددًا. يتضمن التقرير القرارات والنتائج المحفوظة.
+Prepare / refresh quality report	إعداد / تحديث تقرير الجودة
+Decision history unavailable; report export disabled to avoid an incomplete audit record.	سجل القرارات غير متاح؛ تم تعطيل تصدير التقرير لتجنب سجل تدقيق ناقص.
+Export quality report (HTML)	تصدير تقرير الجودة (HTML)
+Download technical audit (JSON)	تنزيل سجل التدقيق الفني (JSON)
+Need help? Ask Copilot	تحتاج إلى مساعدة؟ اسأل Copilot
+Ask about this product, the suggested correction, your score or the next step.	اسأل عن المنتج أو التصحيح المقترح أو الدرجة أو الخطوة التالية.
+Your conversation stays in this browser session. Questions may be processed by the local language model. Avoid entering sensitive information.	تبقى محادثتك في جلسة المتصفح الحالية. قد يعالج نموذج اللغة المحلي أسئلتك. تجنب إدخال معلومات حساسة.
+Clear conversation	مسح المحادثة
+Try: Why does my title need a change? · What is my score? · How do I check a saved correction?	جرّب: لماذا يحتاج العنوان إلى تعديل؟ · ما درجتي؟ · كيف أعيد فحص التصحيح المحفوظ؟
+Ask Copilot	اسأل Copilot
+What should I change in this listing?	ما الذي ينبغي تعديله في بيانات هذا المنتج؟
+Send	إرسال
+Enter a question about this listing.	أدخل سؤالًا عن هذا المنتج.
+Checking your product and relevant guidance…	جارٍ مراجعة نتائج المنتج والإرشادات ذات الصلة…
+You remain in control. Nothing is published automatically.	أنت صاحب القرار. لا يُنشر أي شيء تلقائيًا.
+Title to review	العنوان المطلوب مراجعته
+Based on this product check and seller guidance.	استنادًا إلى فحص المنتج وإرشادات البائع.
+← Back to queue	العودة إلى قائمة المراجعة →
+← Edit listing	تعديل بيانات المنتج →
+Finish review	إنهاء المراجعة
+Review finished	اكتملت المراجعة
+Nothing was published. The original listing is unchanged.	لم يُنشر أي شيء، وبقيت بيانات المنتج الأصلية كما هي.
+Review another listing	مراجعة منتج آخر
+Back to results	العودة إلى النتائج
+Analysis could not be completed	تعذر إكمال التحليل
+Something went wrong. Your entered fields are preserved.	حدث خطأ. تم الاحتفاظ بالبيانات التي أدخلتها.
+The check could not finish. Your entries are saved in this form. Please try again before changing your listing.	تعذر إكمال الفحص. بياناتك محفوظة في هذا النموذج. أعد المحاولة قبل تغيير بيانات المنتج.
+Return to listing	العودة إلى بيانات المنتج
+Try again	إعادة المحاولة
+Technical details	التفاصيل الفنية
+Technical details (for project team)	التفاصيل الفنية (لفريق المشروع)
+Catalog review	مراجعة الكتالوج
+Listings the service routed to a person, most urgent first.	المنتجات التي أحالتها الخدمة إلى المراجعة البشرية، حسب الأولوية.
+Show	عرض
+Sort by	ترتيب حسب
+Search this page	البحث في هذه الصفحة
+Listing title or ID	عنوان المنتج أو معرفه
+All awaiting review	كل المنتجات المنتظرة للمراجعة
+Needs review	تحتاج إلى مراجعة
+High priority	أولوية عالية
+Resolved after reassessment	تم الحل بعد إعادة التقييم
+All review history	سجل المراجعة الكامل
+Priority	الأولوية
+Severity	شدة الاختلاف
+Oldest first	الأقدم أولًا
+Newest first	الأحدث أولًا
+Check product type	تحقق من نوع المنتج
+Check color	تحقق من اللون
+Confirm details	أكد التفاصيل
+Confirm photo details	أكد تفاصيل الصورة
+Try check again	أعد الفحص
+Check category	تحقق من الفئة
+Confirm product type	أكد نوع المنتج
+Clarify title	وضّح العنوان
+Add missing detail	أضف المعلومة الناقصة
+The queue could not be loaded	تعذر تحميل قائمة المراجعة
+No listings match this search	لا توجد منتجات مطابقة للبحث
+No resolved reviews yet	لا توجد مراجعات تم حلها بعد
+Nothing is waiting for review	لا توجد منتجات تنتظر المراجعة
+Try another title or listing ID. Search applies to the currently loaded page.	جرّب عنوانًا أو معرفًا آخر. البحث يقتصر على الصفحة الحالية.
+Listings routed to review will appear here.	ستظهر هنا المنتجات المحالة إلى المراجعة.
+Resolved	تم الحل
+None in recheck	لا توجد اختلافات في إعادة الفحص
+Both checked details agree	التفصيلان المفحوصان متطابقان
+None	لا يوجد
+Minor	طفيف
+Major	كبير
+Critical	حرج
+Not assigned	غير محدد
+Ready (review label only)	جاهز (تصنيف المراجعة فقط)
+Open	فتح
+Previous	السابق
+Next	التالي
+The service stopped scanning early, so this list may be incomplete.	توقفت الخدمة عن الفحص مبكرًا؛ قد تكون القائمة غير مكتملة.
+Seller quality analytics	تحليلات جودة المنتجات
+Current saved assessments in this service and processing mode. Reassessments are separate listing records. Decisions are recorded actions, not verified corrections.	التقييمات المحفوظة حاليًا في الخدمة ووضع المعالجة. تُعد إعادة التقييم سجلًا مستقلًا. القرارات إجراءات مسجلة وليست تصحيحات مؤكدة.
+Analytics requires SQLite storage.	تتطلب التحليلات تخزين SQLite.
+Saved results	نتائج محفوظة
+Temporary results	نتائج مؤقتة
+Demonstration results, not live product checks.	نتائج تجريبية وليست فحوصات مباشرة.
+Assessed listings	المنتجات المُقيّمة
+Ready	جاهز
+Review required	تحتاج إلى مراجعة
+Mismatch findings	الاختلافات المكتشفة
+No assessments saved in this mode yet.	لا توجد تقييمات محفوظة في هذا الوضع بعد.
+Review states	حالات المراجعة
+Attribute outcomes	نتائج السمات
+Seller-stated categories	الفئات التي يحددها البائع
+Recorded decisions (all history for current listings)	القرارات المسجلة (كامل سجل المنتجات الحالية)
+Difference found	تم اكتشاف اختلاف
+Needs confirmation	تحتاج إلى تأكيد
+Missing detail	تفصيل ناقص
+Accepted	مقبول
+Edited	معدّل
+Ignored	تم تجاهله
+Label	التسمية
+Count	العدد
+No records.	لا توجد سجلات.
+Refresh analytics	تحديث التحليلات
+SmartListing quality report	تقرير جودة SmartListing
+SmartListing Copilot · Quality report	SmartListing Copilot · تقرير الجودة
+Only type and color are measured. The report is not a guarantee of overall product quality. Nothing was published.	يقيس التقرير النوع واللون فقط ولا يضمن الجودة العامة للمنتج. لم يتم نشر أي شيء.
+Title says	ما يذكره العنوان
+Note	ملاحظة
+Your saved decisions	قراراتك المحفوظة
+No decisions recorded.	لم تُسجل قرارات.
+Accepted suggestion	تم قبول الاقتراح
+Saved an edit	تم حفظ تعديل
+Ignored suggestion	تم تجاهل اقتراح
+Recorded decision	قرار مسجل
+Before and after	قبل التصحيح وبعده
+The new check did not finish. Improvement has not been confirmed.	لم يكتمل الفحص الجديد. لم يتم تأكيد التحسن.
+Not reported	غير متاح
+Verify the actual product color before changing the title.	تحقق من اللون الفعلي للمنتج قبل تغيير العنوان.
+Choose the category that describes the actual product, and update the title or photo if needed.	اختر الفئة التي تصف المنتج الفعلي وعدّل العنوان أو الصورة عند الحاجة.
+Part of the check was unavailable. This is not proof of a listing error. Run the check again before changing your listing.	تعذر إجراء جزء من الفحص. هذا ليس دليلًا على خطأ في بيانات المنتج. أعد الفحص قبل إجراء أي تعديل.
+Check the category you selected as well; it may differ from the photo.	تحقق أيضًا من الفئة التي اخترتها؛ فقد تختلف عن الصورة.
+The two checked details agree.	التفصيلان المفحوصان متطابقان.
+Some product details need your confirmation.	بعض تفاصيل المنتج تحتاج إلى تأكيدك.
+Your title does not clearly state the product color.	لا يذكر العنوان لون المنتج بوضوح.
+Several colors are possible. Please confirm the actual color.	توجد عدة ألوان محتملة. يرجى تأكيد اللون الفعلي.
+At least one detail is unresolved. Review the photo and title yourself.	يوجد تفصيل واحد على الأقل لم يُحسم. راجع الصورة والعنوان بنفسك.
+The color could not be determined reliably. Check the actual product or use a clearer photo.	تعذر تحديد اللون بشكل موثوق. تحقق من المنتج الفعلي أو استخدم صورة أوضح.
+The product type could not be confirmed. Check the actual product and choose its correct category.	تعذر تأكيد نوع المنتج. تحقق من المنتج الفعلي واختر فئته الصحيحة.
+This score covers product type and color only.	تغطي هذه الدرجة نوع المنتج واللون فقط.
+The score covers product type and color only.	تغطي الدرجة نوع المنتج واللون فقط.
+Each of the two details contributes 50 points. This is not model accuracy or an overall product-quality rating.	يساهم كل من التفصيلين بـ50 نقطة. هذه ليست دقة النموذج أو تقييمًا عامًا لجودة المنتج.
+There is no confirmed title replacement available. The product type must be verified first. A color-only correction would not resolve the type mismatch. Verify the actual product, correct its title and category or photo, then run another check.	لا يوجد عنوان بديل مؤكد. يجب التحقق من نوع المنتج أولًا. تصحيح اللون وحده لا يحل اختلاف النوع. تحقق من المنتج الفعلي وصحح عنوانه وفئته أو صورته، ثم أعد الفحص.
+No changes are needed for the checked product type and color. Both agree. Review any remaining details before publishing elsewhere.	لا حاجة لتغيير النوع واللون المفحوصين؛ كلاهما متطابق. راجع بقية التفاصيل قبل النشر في مكان آخر.
+No changes are needed for the checked product type and color. Review any remaining details before publishing elsewhere.	لا حاجة لتغيير النوع واللون المفحوصين. راجع بقية التفاصيل قبل النشر في مكان آخر.
+There is no confirmed title replacement available. Check the product and edit the title yourself only when you can verify the details.	لا يوجد عنوان بديل مؤكد. تحقق من المنتج وعدّل العنوان بنفسك فقط عندما تتأكد من التفاصيل.
+There are several proposed changes. Review each one in Suggested correction before saving.	توجد عدة تغييرات مقترحة. راجع كلًا منها في قسم التصحيح المقترح قبل الحفظ.
+You ignored the proposed change. No change was made to your listing.	تجاهلت التغيير المقترح. لم يتم تعديل بيانات المنتج.
+Your correction was recorded in this review. Use Reassess saved title to check the saved wording.	تم تسجيل تصحيحك في هذه المراجعة. اختر إعادة تقييم العنوان المحفوظ لفحص الصياغة.
+Review this suggested title and save it only if it describes your actual product.	راجع العنوان المقترح واحفظه فقط إذا كان يصف منتجك الفعلي.
+A review decision was recorded in this session. Nothing was published.	تم تسجيل قرار مراجعة في هذه الجلسة. لم يُنشر أي شيء.
+A suggestion was ignored in this review. No title was changed.	تم تجاهل اقتراح في هذه المراجعة. لم يتغير أي عنوان.
+No saved correction is shown in this review. Use Accept suggestion or Save edit if the proposed wording is correct.	لا يظهر تصحيح محفوظ في هذه المراجعة. استخدم قبول الاقتراح أو حفظ التعديل إذا كانت الصياغة صحيحة.
+No completed recheck is available for this review. Save a valid correction, then use Reassess saved title.	لا يوجد فحص مكتمل لهذه المراجعة. احفظ تصحيحًا صالحًا ثم اختر إعادة تقييم العنوان المحفوظ.
+The saved-title recheck could not finish. Improvement has not been confirmed. Retry the check.	تعذر إكمال إعادة فحص العنوان المحفوظ. لم يتم تأكيد التحسن. أعد الفحص.
+The comparison is incomplete. Open the saved correction report to check the recorded results.	المقارنة غير مكتملة. افتح تقرير التصحيح المحفوظ لمراجعة النتائج المسجلة.
+The consistency score did not change.	لم تتغير درجة الاتساق.
+Both checked attributes now agree; no type or color difference was detected in the recheck.	السّمتان المفحوصتان متطابقتان الآن؛ لم يُكتشف اختلاف في النوع أو اللون في إعادة الفحص.
+Both checks remain separate. The original listing is unchanged and nothing was published.	يظل الفحصان منفصلين. بيانات المنتج الأصلية لم تتغير ولم يُنشر أي شيء.
+Use a sharp photo with even lighting, a plain background, and the full product visible. Make the actual product color easy to see.	استخدم صورة واضحة بإضاءة متوازنة وخلفية بسيطة يظهر فيها المنتج كاملًا ولونه الفعلي بوضوح.
+For cosmetics, show the product shade, not just its packaging.	بالنسبة لمستحضرات التجميل، أظهر درجة لون المنتج لا العبوة فقط.
+Replace the photo in Product details and run a new check.	استبدل الصورة في بيانات المنتج ثم أجرِ فحصًا جديدًا.
+I cannot publish, delete or overwrite a listing. Only you can save or ignore a proposed correction using the review controls. Nothing is published automatically.	لا يمكنني نشر بيانات المنتج أو حذفها أو استبدالها. أنت وحدك تستطيع حفظ التصحيح أو تجاهله باستخدام أدوات المراجعة. لا يتم النشر تلقائيًا.
+Open Check a saved correction or download your report, select Prepare / refresh quality report, then download the HTML report. It includes the saved decisions and available comparison.	افتح قسم إعادة فحص تصحيح محفوظ أو تنزيل التقرير، واختر إعداد / تحديث تقرير الجودة ثم نزّل تقرير HTML. يتضمن القرارات المحفوظة والمقارنة المتاحة.
+This assistant checks product type and color against your title. It does not verify price, brand, material, size or other product claims.	يفحص المساعد نوع المنتج واللون مقارنة بالعنوان. لا يتحقق من السعر أو العلامة التجارية أو الخامة أو المقاس أو التفاصيل الأخرى.
+I can help with this listing’s photo, title, type, color, consistency score, saved correction or quality report. Ask a question about one of these details.	يمكنني مساعدتك في صورة المنتج أو عنوانه أو نوعه أو لونه أو درجة الاتساق أو التصحيح المحفوظ أو تقرير الجودة. اسأل عن إحدى هذه التفاصيل.
+If a detail cannot be confirmed, check it yourself before changing your listing.	إذا تعذر تأكيد معلومة، تحقق منها بنفسك قبل تعديل بيانات المنتج.
+A likely color is a helpful clue, not proof of the product color.	اللون المرجح مؤشر مفيد وليس إثباتًا للون المنتج.
+Check that the selected category describes the actual product.	تأكد من أن الفئة المختارة تصف المنتج الفعلي.
+Use a sharp photo with even lighting and a plain background, showing the product clearly.	استخدم صورة واضحة بإضاءة متوازنة وخلفية بسيطة يظهر فيها المنتج بوضوح.
+For cosmetics, show the product shade clearly rather than only the packaging.	بالنسبة لمستحضرات التجميل، أظهر درجة لون المنتج بوضوح بدلًا من العبوة وحدها.
+Compare the suggested title with the actual product and accept or edit it only if it is correct.	قارن العنوان المقترح بالمنتج الفعلي واقبله أو عدّله فقط إذا كان صحيحًا.
+Saving a suggestion records your decision; it does not publish or overwrite the original listing.	حفظ الاقتراح يسجل قرارك؛ لا ينشر بيانات المنتج الأصلية ولا يستبدلها.
+After saving a title correction, check the saved title again to compare the results.	بعد حفظ تصحيح العنوان، افحصه مجددًا لمقارنة النتائج.
+The score measures agreement on product type and color only, not overall listing quality.	تقيس الدرجة تطابق نوع المنتج واللون فقط، لا الجودة العامة للبيانات.
+Each of the two details contributes 50 points; an unresolved detail leaves a range of possible scores.	يساهم كل تفصيل بـ50 نقطة؛ وإذا لم يُحسم تفصيل تظهر الدرجة كنطاق محتمل.
+No detected difference does not guarantee that every detail in the listing is correct.	عدم اكتشاف اختلاف لا يضمن صحة كل تفاصيل المنتج.
+If part of the check is unavailable, retry the analysis; this is not evidence that the listing is wrong.	إذا تعذر جزء من الفحص، أعد التحليل؛ فهذا ليس دليلًا على خطأ في بيانات المنتج.
+Prepare a quality report after checking the listing and any saved decisions.	أعد تقرير الجودة بعد فحص بيانات المنتج والقرارات المحفوظة.
+Product type and color are the only assessed attributes; no claim about other product details is made.	نوع المنتج واللون هما السمتان الوحيدتان اللتان تُقيّمان؛ لا يُحكم على بقية التفاصيل.
+The analysis service took too long to respond. Try again in a moment.	استغرقت خدمة التحليل وقتًا طويلًا للرد. أعد المحاولة بعد قليل.
+The analysis service returned a response that could not be read.	أرجعت خدمة التحليل ردًا تعذرت قراءته.
+The image could not be stored. Try again in a moment.	تعذر حفظ الصورة. أعد المحاولة بعد قليل.
+The service could not save the result. Try again in a moment.	تعذر حفظ النتيجة. أعد المحاولة بعد قليل.
+This service runs without durable storage, so the decision was not saved.	تعمل الخدمة دون تخزين دائم، لذلك لم يُحفظ القرار.
+A different decision was already recorded for this suggestion.	تم بالفعل تسجيل قرار مختلف لهذا الاقتراح.
+The listing or suggestion is no longer available.	لم يعد المنتج أو الاقتراح متاحًا.
+The analysis service reported an error.	أبلغت خدمة التحليل عن خطأ.
+Saved comparison could not be loaded. Reopen the listing to retry.	تعذر تحميل المقارنة المحفوظة. افتح المنتج مجددًا لإعادة المحاولة.
+Upload a product image.	ارفع صورة المنتج.
+Enter a product title.	أدخل عنوان المنتج.
+Enter a product description.	أدخل وصف المنتج.
+Select the seller-stated category.	اختر فئة المنتج.
+The photo reading is not confirmed.	قراءة الصورة غير مؤكدة.
+This color is only a candidate, not a confirmed finding.	هذا اللون مجرد احتمال وليس نتيجة مؤكدة.
+Your title does not clearly state a color.	لا يذكر العنوان لونًا بوضوح.
+Current title:	العنوان الحالي:
+Listing:	معرف المنتج:
+Before:	قبل:
+After:	بعد:
+Product type & color:	نوع المنتج واللون:
+JPEG or PNG	JPEG أو PNG
+up to	حتى
+This file could not be read as an image. Replace it with a JPEG or PNG.	تعذرت قراءة الملف كصورة. استبدله بصورة JPEG أو PNG.
+This image has unusually large dimensions. Choose a smaller image.	أبعاد الصورة كبيرة بشكل غير معتاد. اختر صورة أصغر.
+This file could not be read as a valid JPEG or PNG. Replace it with another image.	تعذرت قراءة الملف كصورة JPEG أو PNG صالحة. اختر صورة أخرى.
+Consistent	متطابق
+Possible mismatch	اختلاف محتمل
+Uncertain	غير مؤكد
+No mismatch detected	لم يُكتشف اختلاف
+No mismatch	لا اختلاف
+Review recommended	يوصى بالمراجعة
+High-priority review	مراجعة ذات أولوية عالية
+Manual review recommended	يوصى بالمراجعة اليدوية
+Attributes checked	السمات المفحوصة
+Attribute counts	عدد السمات
+Attribute comparison	مقارنة السمات
+Image-supported	المستخرج من الصورة
+Text claim	المذكور في العنوان
+Listing ID	معرف المنتج
+Mode	وضع التشغيل
+Review policy	سياسة المراجعة
+Assessed at	وقت التقييم
+Request ID	معرف الطلب
+Service time	زمن الخدمة
+Providers	مزودو الخدمة
+Evidence flags	مؤشرات الأدلة
+Service note	ملاحظة الخدمة
+Routing rules applied	قواعد التوجيه المطبقة
+Suggestion diagnostics	تشخيص الاقتراحات
+Guidance uses retrieved local policy cards; the optional language service cannot change the assessment or save decisions.	تستخدم الإرشادات بطاقات سياسة محلية مسترجعة؛ لا يمكن لخدمة اللغة الاختيارية تغيير التقييم أو حفظ القرارات.
+Advisory only. TTA reuses CNN. Scores are not calibrated across models and do not change review routing.	للإرشاد فقط. يعيد TTA استخدام CNN. الدرجات غير معايرة بين النماذج ولا تغير توجيه المراجعة.
+Agent workflow trace	تتبع خطوات المساعد
+Local model timings (ms):	توقيتات النموذج المحلي (مللي ثانية):
+**Visual evidence (experimental paths)**	**الأدلة البصرية (المسارات التجريبية)**
