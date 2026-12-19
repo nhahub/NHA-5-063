@@ -6,6 +6,8 @@ single ``/assess`` response arrives. The final states come from the response's o
 """
 from __future__ import annotations
 
+from ..i18n import t, localize_html
+
 import time
 
 import streamlit as st
@@ -42,7 +44,7 @@ def _draw(slot, state: AppState, phase: str, result: ResultView | None = None) -
     assert sub is not None
     states, percent, label = _states(phase, result)
     slot.html(
-        ui.analysis_card(
+        localize_html(ui.analysis_card(
             thumb_uri=sub.image.preview_uri,
             thumb_alt=f"Submitted product image: {sub.image.name}",
             title=sub.title,
@@ -51,7 +53,7 @@ def _draw(slot, state: AppState, phase: str, result: ResultView | None = None) -
             stage_label=label,
             stages=[(s, n, d) for s, (n, d) in zip(states, _STAGES)],
             finished=phase == "done",
-        )
+        ))
     )
 
 
@@ -61,10 +63,10 @@ def _cancel(state: AppState) -> None:
 
 
 def render(state: AppState, client: ApiClient) -> None:
-    st.html(ui.stepper(2))
+    st.html(localize_html(ui.stepper(2)))
     slot = st.empty()
     _draw(slot, state, "validating")
-    st.button("Cancel", on_click=_cancel, args=(state,), key="w_cancel")
+    st.button(t("Cancel"), on_click=_cancel, args=(state,), key="w_cancel")
 
     def progress(phase: str, result: ResultView | None) -> None:
         _draw(slot, state, phase, result)

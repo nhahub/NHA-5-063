@@ -1,6 +1,8 @@
 """Step 3: review results (design sections 6.5 to 6.7)."""
 from __future__ import annotations
 
+from ..i18n import t, localize_html
+
 from html import escape as esc
 
 import streamlit as st
@@ -56,12 +58,12 @@ def _suggestion(client: ApiClient, state: AppState, suggestion: Suggestion, inde
     if suggestion.is_replacement:
         left, right = st.columns(2, gap="medium")
         with left:
-            st.html(ui.original_pane(original, proposed))
+            st.html(localize_html(ui.original_pane(original, proposed)))
         with right, st.container(key=f"sl_pane_{index}"):
-            st.html(ui.suggested_label())
+            st.html(localize_html(ui.suggested_label()))
             start = state.decided_text.get(suggestion.suggestion_id, proposed)
             st.session_state.setdefault(key, start)
-            text = st.text_input("Suggested title", key=key, disabled=locked, max_chars=300)
+            text = st.text_input(t("Suggested title"), key=key, disabled=locked, max_chars=300)
         unchanged = text.strip() == proposed.strip()
         buttons = (
             ("Accept suggestion", "ACCEPT", "primary", locked or not unchanged),
@@ -69,9 +71,9 @@ def _suggestion(client: ApiClient, state: AppState, suggestion: Suggestion, inde
             ("Ignore", "IGNORE", "secondary", locked),
         )
         if not locked and not unchanged:
-            st.caption("You changed the wording. Use Save edit to keep your version.")
+            st.caption(t("You changed the wording. Use Save edit to keep your version."))
     else:
-        st.html(ui.review_note_pane(proposed, "Check the product before changing its title.", original))
+        st.html(localize_html(ui.review_note_pane(proposed, "Check the product before changing its title.", original)))
         buttons = (
             ("Acknowledge note", "ACCEPT", "primary", locked),
             ("Dismiss", "IGNORE", "secondary", locked),
@@ -80,7 +82,7 @@ def _suggestion(client: ApiClient, state: AppState, suggestion: Suggestion, inde
     with st.container(horizontal=True):
         for label, choice, kind, disabled in buttons:
             st.button(
-                label,
+                t(label),
                 type=kind,
                 disabled=disabled,
                 key=f"w_{choice}_{suggestion.suggestion_id}",
@@ -89,21 +91,21 @@ def _suggestion(client: ApiClient, state: AppState, suggestion: Suggestion, inde
             )
 
     if suggestion.is_replacement:
-        st.caption("Compare the new wording with the actual product before saving.")
+        st.caption(t("Compare the new wording with the actual product before saving."))
     if locked:
-        st.html(_decided_banner(suggestion, status, state.decided_text.get(suggestion.suggestion_id)))
+        st.html(localize_html(_decided_banner(suggestion, status, state.decided_text.get(suggestion.suggestion_id))))
     if suggestion.suggestion_id in state.decision_errors:
-        st.html(ui.inline_alert("danger", "Decision not saved", state.decision_errors[suggestion.suggestion_id]))
+        st.html(localize_html(ui.inline_alert("danger", "Decision not saved", state.decision_errors[suggestion.suggestion_id])))
 
 
 def _suggestions(client: ApiClient, state: AppState, result: ResultView) -> None:
     if result.suggestions:
         with st.container(key="sl_card_suggestions"):
             st.html(
-                ui.card_heading(
+                localize_html(ui.card_heading(
                     "Suggested correction",
                     "Check the wording against your product. Nothing is published automatically.",
-                )
+                ))
             )
             for i, suggestion in enumerate(result.suggestions):
                 if i:
@@ -113,8 +115,8 @@ def _suggestions(client: ApiClient, state: AppState, result: ResultView) -> None
     skipped = [s for s in result.skipped if s.code != "FINDING_NOT_ACTIONABLE"]
     if skipped and outcome(result).kind != "clean":
         st.html(
-            '<div class="sl-panel"><h2>No suggestion available</h2>'
-            '<p class="sl-card-sub">We need more reliable information before suggesting a change. Check the actual product, then edit the listing if necessary.</p></div>'
+            localize_html('<div class="sl-panel"><h2>No suggestion available</h2>'
+            '<p class="sl-card-sub">We need more reliable information before suggesting a change. Check the actual product, then edit the listing if necessary.</p></div>')
         )
 
 
@@ -138,15 +140,15 @@ def _details(result: ResultView) -> None:
     if result.banner:
         rows.append(("Service note", result.banner))
     st.html(
-        '<dl style="margin:0">'
+        localize_html('<dl style="margin:0">'
         + "".join(f'<div class="sl-kv"><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in rows)
-        + "</dl>"
+        + "</dl>")
     )
     if result.rules:
         st.html(
-            '<p class="sl-fine">Routing rules applied</p><ul class="sl-bullets">'
+            localize_html('<p class="sl-fine">Routing rules applied</p><ul class="sl-bullets">'
             + "".join(f"<li><b>{esc(r.rule_id)}</b> · {esc(r.category.lower())} · {esc(r.effect)}</li>" for r in result.rules)
-            + "</ul>"
+            + "</ul>")
         )
 
 # ------------------------------------------------------------------ screen
@@ -168,35 +170,35 @@ def render(state: AppState, client: ApiClient) -> None:
         st.rerun()
         return
 
-    st.html(ui.stepper(3))
+    st.html(localize_html(ui.stepper(3)))
     result_outcome = outcome(result)
-    st.html(ui.banner(seller_outcome(result), [Chip("Next step", "Review details" if result_outcome.kind != "clean" else "Check before publishing")]))
+    st.html(localize_html(ui.banner(seller_outcome(result), [Chip("Next step", "Review details" if result_outcome.kind != "clean" else "Check before publishing")])))
     advice = recommend(result)
-    st.html(ui.guidance_card(advice.headline, advice.explanation, advice.next_step))
+    st.html(localize_html(ui.guidance_card(advice.headline, advice.explanation, advice.next_step)))
 
     if result.has_provider_failure:
         st.html(
-            ui.inline_alert(
+            localize_html(ui.inline_alert(
                 "warning",
                 "Part of the analysis could not run",
                 "Please try again. A service issue does not mean your listing is wrong.",
-            )
+            ))
         )
 
     left, right = st.columns([1, 1.9], gap="medium")
     image = state.image
     with left:
         st.html(
-            ui.listing_card(
+            localize_html(ui.listing_card(
                 image_uri=image.preview_uri if image and image.preview_uri else None,
                 image_name=image.name if image else None,
                 title=result.listing.title,
                 description=result.listing.description,
                 category=CATEGORY_LABELS.get(result.listing.category or "", result.listing.category),
-            )
+            ))
         )
     with right:
-        st.html(ui.comparison(seller_rows(result), seller_notes(result), seller=True))
+        st.html(localize_html(ui.comparison(seller_rows(result), seller_notes(result), seller=True)))
 
     quality.summary(result)
     _suggestions(client, state, result)
@@ -205,18 +207,18 @@ def render(state: AppState, client: ApiClient) -> None:
 
     with st.container(horizontal=True):
         if state.from_queue:
-            st.button("← Back to queue", on_click=_back_to_queue, args=(state,), key="w_backqueue")
+            st.button(t("← Back to queue"), on_click=_back_to_queue, args=(state,), key="w_backqueue")
         else:
-            st.button("← Edit listing", on_click=back_to_form, args=(state,), key="w_edit")
-        st.button("Finish review", type="primary", on_click=_finish, args=(state,), key="w_finish")
+            st.button(t("← Edit listing"), on_click=back_to_form, args=(state,), key="w_edit")
+        st.button(t("Finish review"), type="primary", on_click=_finish, args=(state,), key="w_finish")
 
     if technical_view_enabled():
-        with st.expander("Technical details (for project team)"):
-            st.html(ui.banner(result_outcome, review_chips(result)))
-            st.html(ui.comparison(comparison_rows(result), finding_notes(result)))
-            st.caption(routing_policy_note(result.policy_status))
+        with st.expander(t("Technical details (for project team)")):
+            st.html(localize_html(ui.banner(result_outcome, review_chips(result))))
+            st.html(localize_html(ui.comparison(comparison_rows(result), finding_notes(result))))
+            st.caption(t(routing_policy_note(result.policy_status)))
             quality.technical_summary(result)
             if result.suggestions or result.skipped:
-                st.write("Suggestion diagnostics")
+                st.write(t("Suggestion diagnostics"))
                 st.dataframe([{"Reason":s.reason_code,"Template":s.template_id,"Explanation":s.explanation} for s in result.suggestions]+[{"Reason":s.code,"Template":"—","Explanation":s.detail} for s in result.skipped],hide_index=True)
             _details(result)

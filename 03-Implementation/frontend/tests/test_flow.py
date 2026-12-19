@@ -122,3 +122,34 @@ def test_decision_conflict_is_reported_not_swallowed(mismatch_payload, monkeypat
     monkeypatch.setattr(api.ApiClient, "post_decision", conflict)
     at.button(key="w_IGNORE_SUG-1").click().run()
     assert "SUG-1" in at.session_state["_sl"].decision_errors
+
+
+def test_switch_language_keeps_draft_values():
+    at=app()
+    at.button(key='w_sample').click().run()
+    at.text_input(key='w_title').set_value('تيشيرت أزرق').run()
+    draft=at.session_state['_sl'].draft
+    old=(draft.title,draft.description,draft.category)
+    at.radio(key='sl_display_language').set_value('ar').run()
+    assert not at.exception
+    assert at.text_input(key='w_title').value==old[0]
+    assert at.button(key='w_submit').label=='تحليل المنتج ←'
+    draft=at.session_state['_sl'].draft
+    assert (draft.title,draft.description,draft.category)==old
+    at.radio(key='sl_display_language').set_value('en').run()
+    assert not at.exception and at.button(key='w_submit').label=='Analyze listing →'
+
+
+def test_arabic_result_switch_keeps_assessment_and_decision(mismatch_payload):
+    at=analyzed(mismatch_payload)
+    listing_id=at.session_state['_sl'].result.listing_id
+    at.radio(key='sl_display_language').set_value('ar').run()
+    assert not at.exception
+    assert at.session_state['_sl'].result.listing_id==listing_id
+    assert at.button(key='w_ACCEPT_SUG-1').label=='قبول الاقتراح'
+    at.button(key='w_ACCEPT_SUG-1').click().run()
+    assert Fake.decisions[-1]['choice']=='ACCEPT'
+    at.radio(key='sl_display_language').set_value('en').run()
+    assert not at.exception
+    assert at.session_state['_sl'].effective['SUG-1']=='ACCEPTED'
+    assert at.button(key='w_ACCEPT_SUG-1').disabled

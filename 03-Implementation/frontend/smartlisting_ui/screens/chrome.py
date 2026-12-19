@@ -1,6 +1,8 @@
 """Page chrome: brand header, service badge, section navigation and focus helpers."""
 from __future__ import annotations
 
+from ..i18n import t, localize_html
+
 import json
 from dataclasses import dataclass
 
@@ -65,12 +67,12 @@ def _nav_changed(state: AppState) -> None:
 
 def render(state: AppState, status: ServiceStatus) -> None:
     text, tone = status.badge
-    st.html(ui.header(text, tone, status.banner if technical_view_enabled() else ""))
+    st.html(localize_html(ui.header(t(text), tone, status.banner if technical_view_enabled() else "")))
     st.session_state.setdefault(K_NAV, state.nav)
     st.segmented_control(
-        "Section",
+        t("Section"),
         options=[REVIEW, QUEUE, ANALYTICS],
-        format_func=lambda v: {REVIEW: "Review a listing", QUEUE: "Review queue", ANALYTICS: "Quality analytics"}[v],
+        format_func=lambda v: t({REVIEW: "Review a listing", QUEUE: "Review queue", ANALYTICS: "Quality analytics"}[v]),
         key=K_NAV,
         on_change=_nav_changed,
         args=(state,),
